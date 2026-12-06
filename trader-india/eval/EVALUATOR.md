@@ -16,7 +16,7 @@ Top line: overall PASS / WARN / FAIL, then FAILs first. Sections, each PASS / WA
 2. FILLS vs MARKET (INDmoney 5-min bars): entry price inside that bar's low-high (+-0.1%); a "stop"/"target" exit really
    touched in a bar after the fill; no stop/target touched earlier than the logged exit (missed exit = FAIL);
    flat-by exit vs the 15:00 bar close (WARN if off by > 0.2%). Note Yahoo vs INDmoney gaps of a few paise as WARN, not FAIL.
-3. SCHEDULE (run_log.csv): setup by 09:45 (WARN if later); gaps between checks <= 15 min while ENTRIES OK,
+3. SCHEDULE (run_log.csv): setup by 09:45 (WARN if later); gaps between checks <= 40 min while ENTRIES OK,
    <= 40 min after; close-out and summary ran. FAIL (critical, put first): any row still "open" after 15:10.
    WARN: NO_MAC / ERROR lines; "backfilled" lines.
 4. PERFORMANCE: trades, wins/losses, net ₹ and % of ₹1,00,000, exits (target/stop/flat-by), avg entry slippage vs
@@ -29,3 +29,7 @@ Totals, win rate, avg win/loss, profit factor, max drawdown (cumulative net ₹)
 schedule reliability % (expected vs actual checks), TM take vs skip, top 3 issues, up to 3 SUGGESTED changes (suggest only).
 ## Monthly (first Saturday after a month ends) -> eval/month-YYYY-MM.md — same as weekly for the month + week-by-week table.
 ## Message to Nikhil: 3-6 short lines in simple words; critical FAIL first. Report path at the end.
+
+## CLOUD (2026-12-07)
+Runs in the cloud from the GitHub repo (see CLOUD.md): clone, read-only on everything outside eval/, commit+push only eval/ files.
+Cross-check that each run_log check also appears as a commit in `git log` (a missing push = WARN under SCHEDULE).

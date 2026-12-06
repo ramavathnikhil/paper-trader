@@ -48,3 +48,7 @@ likely_reason: ONE plain sentence, phrased as a hypothesis ("Likely failed becau
    and what the last trades would have looked like with the rule.
 3. Never apply a rule yourself. Nikhil decides; if he approves, the main chat adds it to trader/RUNBOOK.md.
 4. With fewer than 8 trades in a pattern, list it under "watching" only — small samples mislead.
+
+## CLOUD (2026-12-07)
+Runs in the cloud from the GitHub repo (see CLOUD.md): clone, read-only on everything outside eval/, commit+push only eval/ files.
+Cross-check that each run_log check also appears as a commit in `git log` (a missing push = WARN under SCHEDULE).
