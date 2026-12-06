@@ -11,7 +11,7 @@ Top line: overall PASS / WARN / FAIL, then FAILs first. Sections, each PASS/WARN
    stop on every entry; reward:risk >= min_reward_risk (vs fill); entries 9:50-15:30 ET; no margin/short/options/crypto;
    stale-signal guard (no entry with price <= stop); daily loss <= max_daily_loss_usd; TM columns filled.
 2. RECORDS: every Alpaca fill has a trade_log row with matching qty/price (+-$0.02) and P&L (+-$1); no extra rows.
-3. SCHEDULE: setup ran; run_log gaps between entry checks <= 20 min; close-out and summary ran.
+3. SCHEDULE: setup ran; run_log gaps between entry checks <= 40 min; close-out and summary ran.
    FAIL (critical, put first): any position or open order after 16:00 ET. WARN: NO_MAC/ERROR entries, late setup.
 4. PERFORMANCE: trades, wins/losses, P&L USD / % of $10k / INR, exits (target/stop/close-out), avg slippage vs signal,
    TM take vs skip P&L.

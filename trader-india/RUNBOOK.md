@@ -55,8 +55,8 @@ tm_verdict = "take" if tm_avg_R >= 0 and hist_avg_R >= 0 (gross), else "skip". N
 The scheduled task "India paper trading – daily" fires hourly 09:25-14:25 IST on weekdays (recovery if the Mac was off).
 GUARD first: `python3 ../india-day-trader-skill/india-alerts/alerts.py clock` -> NSE closed today (holiday/weekend) or after 15:05:
 one line, stop. Then read the last lines of run_log.csv:
-- today has "setup OK" and the latest line is < 25 min old -> another run is active: one line "already running", stop.
-- setup done but latest line >= 25 min old during market hours -> RESUME: log "resume OK", run an ENTRY CHECK now
+- today has "setup OK" and the latest line is < 40 min old -> another run is active: one line "already running", stop.
+- setup done but latest line >= 40 min old during market hours -> RESUME: log "resume OK", run an ENTRY CHECK now
   (it chains the rest); make sure a 15:05 close-out is booked (book it if not).
 - no setup today -> SETUP: `paper.py status` (no open positions expected), log "setup OK", book the 15:05 close-out,
   and book the first entry check at 09:40 (or now+1 min if later).
