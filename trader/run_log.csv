@@ -1,0 +1,41 @@
+time_ist,time_et,step,status,detail
+2026-12-02 20:00,2026-12-02 09:30,setup,OK,backfilled by main chat: today's session set up at 20:00 IST before the run-log rule existed
+2026-12-02 20:09,2026-12-02 09:39,note,OK,main chat check: today's session active
+2026-12-02 20:46,2026-12-02 10:16,guard,SKIPPED,hourly task: run_log stale but usage_log shows check at 10:06 ET and 10:20-15:20 checks + close-out + summary already booked in main session; not resuming (avoids double orders)
+2026-12-02 21:46,2026-12-02 11:16,guard,SKIPPED,hourly task: 3 trades used (AMD QQQ TSLA) so entry checks stopped per MAX-TRADES; close-out + summary booked in main session; not resuming
+2026-12-02 22:46,2026-12-02 12:16,guard,SKIPPED,hourly task: 3 trades used (AMD QQQ TSLA) so no entry checks per MAX-TRADES; close-out + summary booked in main session; not resuming
+2026-12-03 18:48,2026-12-03 08:18,setup,OK,daily scan hit TSLA; tickers core+EZGO RETO JEM; 23 checks 20:20-01:50 IST + close-out 02:20 + summary 02:30 scheduled
+2026-12-03 20:20,2026-12-03 09:50,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 20:35,2026-12-03 10:05,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 20:50,2026-12-03 10:20,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 21:05,2026-12-03 10:35,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 21:20,2026-12-03 10:50,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 21:35,2026-12-03 11:05,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 21:50,2026-12-03 11:20,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 22:05,2026-12-03 11:35,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 22:20,2026-12-03 11:50,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-03 23:20,2026-12-03 12:50,day,SKIPPED,Nikhil skipped rest of today (Mac was offline 9:50-11:50 ET); no trades; hourly guard: do not resume today
+2026-12-04 20:32,2026-12-04 10:02,setup,OK,setup OK (late start 10:01 ET; folder re-granted); daily hits AMD TSLA; movers GOVX CHPT CBRZ; 11 tickers; 22 checks 10:05-15:20 ET + close 15:50 + summary 16:00 scheduled
+2026-12-04 20:37,2026-12-04 10:07,entry,OK,trade CBRZ (144 @ 12.53, stop 11.84, target 13.71)
+2026-12-04 20:50,2026-12-04 10:20,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-04 21:05,2026-12-04 10:35,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-04 21:20,2026-12-04 10:50,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-04 21:35,2026-12-04 11:05,entry,NO_MAC,Mac unreachable (backfilled)
+2026-12-04 21:40,2026-12-04 11:10,entry,OK,manual status check on request; Mac back; no new breakouts; CBRZ open
+2026-12-04 21:51,2026-12-04 11:21,entry,OK,no new breakouts; CBRZ open -17
+2026-12-04 22:06,2026-12-04 11:36,entry,OK,no new breakouts; CBRZ open -18
+2026-12-04 22:21,2026-12-04 11:51,entry,OK,no new breakouts; CBRZ open -24
+2026-12-04 22:36,2026-12-04 12:06,entry,OK,no new breakouts; CBRZ open -25
+2026-12-04 22:51,2026-12-04 12:21,entry,OK,no new breakouts; CBRZ open -25
+2026-12-04 23:06,2026-12-04 12:36,entry,OK,no new breakouts; CBRZ open -28
+2026-12-04 23:21,2026-12-04 12:51,entry,OK,no new breakouts; CBRZ open -21
+2026-12-04 23:36,2026-12-04 13:06,entry,OK,no new breakouts; CBRZ open -27
+2026-12-04 23:51,2026-12-04 13:21,entry,OK,no new breakouts; CBRZ open -28
+2026-12-05 00:06,2026-12-04 13:36,entry,OK,no new breakouts; CBRZ open -35
+2026-12-05 00:21,2026-12-04 13:51,entry,OK,no new breakouts; CBRZ open -35
+2026-12-05 00:36,2026-12-04 14:06,entry,OK,no new breakouts; CBRZ open -21
+2026-12-05 00:51,2026-12-04 14:21,entry,OK,no new breakouts; CBRZ open -30
+2026-12-05 01:06,2026-12-04 14:36,entry,OK,no new breakouts; CBRZ open -25
+2026-12-05 01:21,2026-12-04 14:51,entry,OK,no new breakouts; CBRZ open -17
+2026-12-05 01:36,2026-12-04 15:06,entry,OK,no new breakouts; CBRZ open +1
+2026-12-05 01:51,2026-12-04 15:21,entry,OK,last check; no new breakouts; CBRZ open +3

@@ -1,0 +1,164 @@
+{
+  "orders": [
+    {
+      "at": "2026-11-30T10:07:02-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "SMMT",
+      "side": "buy",
+      "qty": "108",
+      "price": 18.14,
+      "plain": "BUY 108 SMMT at 18.14"
+    },
+    {
+      "at": "2026-11-30T11:06:32-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "SMMT",
+      "side": "sell",
+      "qty": "108",
+      "price": 20.16,
+      "plain": "SELL 108 SMMT at 20.16"
+    },
+    {
+      "at": "2026-11-30T11:21:11-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "buy",
+      "qty": "11",
+      "price": 658.83,
+      "plain": "BUY 11 QQQ at 658.83"
+    },
+    {
+      "at": "2026-11-30T11:35:42-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": "11",
+      "price": 656.118182,
+      "plain": "SELL 11 QQQ at 656.12"
+    },
+    {
+      "at": "2026-11-30T12:07:53-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": "49",
+      "price": 151.142041,
+      "plain": "BUY 49 NVDA at 151.14"
+    },
+    {
+      "at": "2026-11-30T15:51:42-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": "49",
+      "price": 153.014898,
+      "plain": "SELL 49 NVDA at 153.01"
+    },
+    {
+      "at": "2026-12-01T09:51:51-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "9",
+      "price": 448.17,
+      "plain": "BUY 9 AMD at 448.17"
+    },
+    {
+      "at": "2026-12-01T09:52:04-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "META",
+      "side": "buy",
+      "qty": "8",
+      "price": 641.71,
+      "plain": "BUY 8 META at 641.71"
+    },
+    {
+      "at": "2026-12-01T15:51:18-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "9",
+      "price": 463.91,
+      "plain": "SELL 9 AMD at 463.91"
+    },
+    {
+      "at": "2026-12-01T15:51:18-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "META",
+      "side": "sell",
+      "qty": "8",
+      "price": 650.44,
+      "plain": "SELL 8 META at 650.44"
+    },
+    {
+      "at": "2026-12-02T09:51:48-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "12",
+      "price": 465.64,
+      "plain": "BUY 12 AMD at 465.64"
+    },
+    {
+      "at": "2026-12-02T09:52:03-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "buy",
+      "qty": "5",
+      "price": 668.49,
+      "plain": "BUY 5 QQQ at 668.49"
+    },
+    {
+      "at": "2026-12-02T10:21:25-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": "5",
+      "price": 665.31,
+      "plain": "SELL 5 QQQ at 665.31"
+    },
+    {
+      "at": "2026-12-02T10:21:38-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "buy",
+      "qty": "9",
+      "price": 423.57,
+      "plain": "BUY 9 TSLA at 423.57"
+    },
+    {
+      "at": "2026-12-02T10:23:03-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "12",
+      "price": 457.0625,
+      "plain": "SELL 12 AMD at 457.06"
+    },
+    {
+      "at": "2026-12-04T10:06:49-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "CBRZ",
+      "side": "buy",
+      "qty": "144",
+      "price": 12.5259,
+      "plain": "BUY 144 CBRZ at 12.53"
+    }
+  ]
+}

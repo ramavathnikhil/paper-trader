@@ -1,0 +1,18 @@
+date_ist,ticker,setup,side,signal_entry,my_fill,stop,target,exit_price,exit_reason,shares,pnl_usd,pnl_pct_of_account,usdinr,pnl_inr,notes,tm_target_first_pct,tm_stop_first_pct,tm_avg_R,hist_signals,hist_avg_R,tm_verdict
+2026-11-30 20:36,SMMT,orb 15m,buy,18.32,18.14,17.40,20.16,20.16,target 11:28 ET,108,218.16,2.18,96.47,21046,auto paper; late entry (signal 9:55 ET; filled 10:06 ET); TM avg R -0.068; target-first 0.5% stop-first 15.8%,0.5,15.8,-0.068,31,-0.085,skip
+2026-11-30 21:36,MSFT,orb 15m,buy,495.50,,492.72,501.06,,not placed,0,0,0,,,SKIPPED: last price 492.11 already below stop 492.72 (failed breakout; signal 10:40 ET seen 11:06 ET),21.6,57.2,-0.043,30,-0.030,skip
+2026-11-30 21:51,QQQ,orb 15m,buy,658.75,658.83,656.25,663.75,656.12,stop 11:29 ET,11,-29.83,-0.30,96.47,-2878,auto paper; fresh signal 11:20 ET,25.6,60.7,-0.029,42,-0.098,skip
+2026-11-30 22:37,NVDA,orb 15m,buy,150.74,151.14,149.10,154.56,153.01,close-out 15:51 ET,49,91.77,0.92,96.47,8853,auto paper; signal 11:55 ET filled 12:07 ET; stop tightened 148.83->149.10 to keep max loss <=$100 after higher fill,4.5,38.5,-0.141,28,-0.284,skip
+2026-12-01 20:21,AMD,orb 15m,buy,449.54,448.17,438.63,471.36,463.91,close-out 15:51 ET,9,141.68,1.42,96.47,13668,auto paper; signal 9:50 ET filled 9:51 ET; risk $85.86; usdinr = last logged rate (lookup gave no figure),7.9,44.2,-0.083,37,0.047,skip
+2026-12-01 20:22,META,orb 15m,buy,642.10,641.71,635.48,655.34,650.44,close-out 15:51 ET,8,69.86,0.70,96.47,6739,auto paper; signal 9:50 ET filled 9:52 ET; risk $49.84; cash-limited to 8 sh; usdinr = last logged rate (lookup gave no figure),21.6,53.3,-0.004,29,-0.187,skip
+2026-12-01 20:22,QQQ,orb 15m,buy,664.74,,661.00,672.22,,not placed,0,0,0,,,SKIPPED: budget sized 0 shares (cash $1112.89 minus $1000 buffer),20.5,60.7,-0.114,42,-0.098,skip
+2026-12-01 20:23,SMMT,orb 15m,buy,21.04,,20.20,22.72,,not placed,0,0,0,,,BLOCK: cash buffer (5 sh would leave $1007.69 < 10% buffer),3.7,28.5,-0.048,31,0.011,skip
+2026-12-01 20:23,SPY,orb 15m,buy,737.65,,,,,not placed,0,0,0,,,BLOCK: no cash left after AMD+META (price > $112.89 free cash); pipeline not run,,,,,,
+2026-12-01 20:36,TSLA,orb 15m,buy,420.52,,,,,not placed,0,0,0,,,BLOCK: no free cash (budget $1112.89 minus $1000 buffer < 1 share); pipeline not run,,,,,,
+2026-12-01 20:36,NVDA,orb 15m,buy,159.80,,,,,not placed,0,0,0,,,BLOCK: no free cash (budget $1112.89 minus $1000 buffer < 1 share); pipeline not run,,,,,,
+2026-12-01 21:21,SLGL,orb 15m,buy,196.12,,,,,not placed,0,0,0,,,BLOCK: no free cash (budget $1112.89 minus $1000 buffer < 1 share); pipeline not run,,,,,,
+2026-12-02 20:21,AMD,orb 15m,buy,465.11,465.64,457.31,480.93,457.06,stop,12,-102.93,-1.029,,,PASS; stop tightened 457.20->457.31 by fill-slippage guard,18.3,58.7,-0.098,37,0.027,skip
+2026-12-02 20:21,QQQ,orb 15m,buy,668.28,668.49,665.28,674.28,665.31,stop,5,-15.90,-0.159,,,PASS (size capped by cash buffer),26.8,66.1,-0.093,43,-0.119,skip
+2026-12-02 20:22,SPY,orb 15m,buy,740.31,,,,,not placed,0,0,0,,,BLOCK: no free cash after AMD+QQQ (cash minus $1000 buffer < 1 share); pipeline not run,,,,,,
+2026-12-02 20:51,TSLA,orb 15m,buy,422.18,423.57,418.74,429.06,,open,9,,,,,PASS (late entry: 6 min after trigger; size capped by cash buffer),25.6,58.9,-0.005,34,-0.286,skip
+2026-12-04 20:36,CBRZ,orb 15m,buy,12.33,12.5259,11.84,13.71,,open,144,,,,,PASS (late entry: 16 min after trigger; slippage: stop tightened 11.64->11.84 so risk <= $100; time machine n/a: only 4 sessions of history),,,,,,n/a

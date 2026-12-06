@@ -1,0 +1,146 @@
+{
+  "as_of": "2026-12-03T08:57:19Z",
+  "currency": "INR",
+  "source": "yahoo",
+  "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
+  "prices": {
+    "EICHERMOT": 8218.5,
+    "COALINDIA": 393.8,
+    "BSE": 4143.6,
+    "KOTAKBANK": 515.9,
+    "ONGC": 223.25,
+    "HINDUNILVR": 2157.4,
+    "AXISBANK": 1399.0,
+    "HINDALCO": 915.0,
+    "ADANIPORTS": 1899.0,
+    "LT": 4112.2,
+    "TRENT": 3341.0,
+    "M&M": 3412.7,
+    "MARUTI": 13598.0,
+    "SHRIRAMFIN": 919.65,
+    "MAXHEALTH": 1084.1,
+    "APOLLOHOSP": 9211.5,
+    "TATACONSUM": 1124.6
+  },
+  "detail": {
+    "EICHERMOT": {
+      "exchange": "NSE",
+      "prev_close": 8070.0,
+      "time": "2026-12-01T05:41:53Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T05:41:57Z"
+    },
+    "COALINDIA": {
+      "exchange": "NSE",
+      "prev_close": 390.95,
+      "time": "2026-12-01T05:43:50Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T05:43:53Z"
+    },
+    "BSE": {
+      "exchange": "NSE",
+      "prev_close": 4052.6,
+      "time": "2026-12-01T05:45:09Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T05:45:13Z"
+    },
+    "KOTAKBANK": {
+      "exchange": "NSE",
+      "prev_close": 511.55,
+      "time": "2026-12-01T05:44:59Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T05:45:06Z"
+    },
+    "ONGC": {
+      "exchange": "NSE",
+      "prev_close": 221.0,
+      "time": "2026-12-03T08:57:18Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T08:57:19Z"
+    },
+    "HINDUNILVR": {
+      "exchange": "NSE",
+      "prev_close": 2146.7,
+      "time": "2026-12-01T05:49:35Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T05:49:41Z"
+    },
+    "AXISBANK": {
+      "exchange": "NSE",
+      "prev_close": 1410.4,
+      "time": "2026-12-02T05:57:53Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T05:57:58Z"
+    },
+    "HINDALCO": {
+      "exchange": "NSE",
+      "prev_close": 910.3,
+      "time": "2026-12-02T05:57:56Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T05:57:59Z"
+    },
+    "ADANIPORTS": {
+      "exchange": "NSE",
+      "prev_close": 1867.6,
+      "time": "2026-12-02T05:57:58Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T05:58:00Z"
+    },
+    "LT": {
+      "exchange": "NSE",
+      "prev_close": 4132.4,
+      "time": "2026-12-02T05:58:04Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T05:58:05Z"
+    },
+    "TRENT": {
+      "exchange": "NSE",
+      "prev_close": 3325.0,
+      "time": "2026-12-02T05:58:03Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T05:58:06Z"
+    },
+    "M&M": {
+      "exchange": "NSE",
+      "prev_close": 3422.0,
+      "time": "2026-12-02T05:58:07Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T05:58:10Z"
+    },
+    "MARUTI": {
+      "exchange": "NSE",
+      "prev_close": 13600.0,
+      "time": "2026-12-02T05:58:11Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T05:58:12Z"
+    },
+    "SHRIRAMFIN": {
+      "exchange": "NSE",
+      "prev_close": 920.6,
+      "time": "2026-12-02T06:21:32Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T06:21:33Z"
+    },
+    "MAXHEALTH": {
+      "exchange": "NSE",
+      "prev_close": 1048.0,
+      "time": "2026-12-03T06:59:16Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T06:59:18Z"
+    },
+    "APOLLOHOSP": {
+      "exchange": "NSE",
+      "prev_close": 9108.0,
+      "time": "2026-12-03T06:59:21Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T06:59:22Z"
+    },
+    "TATACONSUM": {
+      "exchange": "NSE",
+      "prev_close": 1112.0,
+      "time": "2026-12-03T06:59:23Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T06:59:26Z"
+    }
+  }
+}

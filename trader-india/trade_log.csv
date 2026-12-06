@@ -1,0 +1,45 @@
+date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,target,flat_by,shares,exit_price,exit_time,exit_reason,pnl_inr,charges_inr,net_pnl_inr,pnl_pct_of_capital,tm_target_first_pct,tm_stop_first_pct,tm_avg_R,tm_avg_R_net,hist_signals,hist_avg_R,tm_verdict,status,notes
+2026-12-01 11:14,EICHERMOT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,test run: R:R 0.74 at 8218.5 (late)
+2026-12-01 11:14,COALINDIA,orb 15m,buy,391.25,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,price 393.80 above target 393.45 (move done)
+2026-12-01 11:15,BAJAJFINSV,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,M&M,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,TITAN,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,AXISBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,HDFCLIFE,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,MARUTI,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,SBILIFE,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,TATACONSUM,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,BAJAJ-AUTO,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,LT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,TCS,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,TMPV,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,CIPLA,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,ASIANPAINT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,BEL,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: back below range high at first India check (11:3x)
+2026-12-01 11:15,KOTAKBANK,orb 15m,buy,516.7,9:35 AM,515.90,11:15,512.5,525.1,15:00,145,521.10,15:05,flat-by 15:00,754.00,55.16,698.84,0.699,16.1,34.7,0.192,0.101,40,0.12,take,closed,auto paper
+2026-12-01 11:15,BSE,orb 15m,buy,4137.0,9:35 AM,4143.60,11:15,4050.0,4311.0,15:00,10,4084.60,15:05,flat-by 15:00,-590.00,43.87,-633.87,-0.634,1.3,18.1,0.004,-0.047,34,0.066,take,closed,auto paper
+2026-12-01 11:19,ONGC,orb 15m,buy,225.05,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.67 at 225.78 (late)
+2026-12-01 11:19,HINDUNILVR,orb 15m,buy,2156.5,9:50 AM,2157.40,11:19,2145.8,2177.9,15:00,34,2161.90,15:05,flat-by 15:00,153.00,43.10,109.90,0.110,28.7,56.0,0.084,-0.035,33,0.072,take,closed,auto paper
+2026-12-02 11:28,AXISBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: 1399 < 1407.4
+2026-12-02 11:28,HINDALCO,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: 915 < 923.95
+2026-12-02 11:28,ADANIPORTS,orb 15m,buy,1889.6,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.48 late
+2026-12-02 11:28,TRENT,orb 15m,buy,3336.3,9:55 AM,3341.00,11:28,3302.1,3404.7,15:00,22,3404.70,12:55,target,1401.40,61.68,1339.72,1.340,7.5,34.8,-0.007,-0.089,35,0.376,skip,closed,auto paper; late start 11:28 (checks not scheduled)
+2026-12-02 11:28,LT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: 4112.2 < 4140
+2026-12-02 11:28,MARUTI,orb 15m,buy,13603.0,10:20 AM,13598.00,11:28,13485.0,13839.0,15:00,5,13563.00,15:05,flat-by 15:00,-175.00,53.48,-228.48,-0.228,4.5,39.3,-0.133,-0.223,37,0.068,skip,closed,auto paper; late start 11:28
+2026-12-02 11:28,M&M,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.48 late
+2026-12-02 11:51,SHRIRAMFIN,orb 15m,buy,920.3,11:30 AM,919.65,11:51,910.5,939.9,15:00,81,915.75,15:05,flat-by 15:00,-315.90,63.75,-379.65,-0.380,5.0,32.6,-0.077,-0.157,32,-0.003,skip,closed,auto paper; fresh signal 11:30
+2026-12-03 12:29,ADANIPORTS,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1909.10 below level 1915.40
+2026-12-03 12:29,DRREDDY,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1377.10 below level 1380.30
+2026-12-03 12:29,SHRIRAMFIN,orb 15m,buy,920.3,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 915.75 below level 922.40
+2026-12-03 12:29,SUNPHARMA,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1889.50 below level 1899.20
+2026-12-03 12:29,ETERNAL,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 373.55 below level 375.30
+2026-12-03 12:29,BAJAJFINSV,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1802.00 below level 1818.80
+2026-12-03 12:29,BEL,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 423.50 below level 425.70
+2026-12-03 12:29,BSE,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 4045.00 below level 4047.60
+2026-12-03 12:29,LT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 4127.70 below level 4140.00
+2026-12-03 12:29,HINDUNILVR,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2152.60 below level 2154.20
+2026-12-03 12:29,MAXHEALTH,orb 15m,buy,1077.4,9:40 AM,1084.10,12:29,1060.4,1111.4,15:00,40,,,,,45.70,,,3.2,22.0,0.041,-0.026,35,-0.032,skip,open,auto paper
+2026-12-03 12:29,APOLLOHOSP,orb 15m,buy,9178.0,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.72 late
+2026-12-03 12:29,TATACONSUM,orb 15m,buy,1121.0,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.84 late
+2026-12-03 14:27,ASIANPAINT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2575.80 below level 2582.10
+2026-12-03 14:27,ONGC,orb 15m,buy,222.5,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.43 late

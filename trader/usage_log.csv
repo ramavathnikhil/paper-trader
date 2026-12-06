@@ -1,0 +1,81 @@
+date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
+2026-11-30,19:53,2,trader-scanner,SPY QQQ AAPL NVDA TSLA AMD MSFT META,900,225,daily scan 19:48
+2026-11-30,19:53,3,trader-news,AAPL TSLA META,14032,3508,headlines only
+2026-11-30,20:21,1,trader-scanner orb,AAPL AEHL AMD META MSFT NVDA QQQ SLGL SMMT SPY TSLA,516,129,entry check
+2026-11-30,20:36,1,trader-scanner orb,tonight_tickers,590,147,entry check
+2026-11-30,20:36,2-6,entry+exit+timemachine+budget+risk,SMMT,4508,1127,pipeline
+2026-11-30,20:51,1,trader-scanner orb,tonight_tickers,590,147,entry check
+2026-11-30,21:05,1,trader-scanner orb,tonight_tickers,590,147,entry check
+2026-11-30,21:36,1,trader-scanner orb,tonight_tickers,658,164,entry check
+2026-11-30,21:36,2-6,entry+exit+timemachine+budget+risk,MSFT,4470,1117,pipeline
+2026-11-30,21:50,1,trader-scanner orb,tonight_tickers,725,181,entry check
+2026-11-30,21:50,2-6,entry+exit+timemachine+budget+risk,QQQ,4358,1089,pipeline
+2026-11-30,22:05,1,trader-scanner orb,tonight_tickers,725,181,entry check
+2026-11-30,22:21,1,trader-scanner orb,tonight_tickers,725,181,entry check
+2026-11-30,22:37,1,trader-scanner orb,tonight_tickers,792,198,entry check
+2026-11-30,22:37,2-6,entry+exit+timemachine+budget+risk,NVDA,4553,1138,pipeline
+2026-12-01,19:46,0,trader-scanner daily,core_tickers,600,150,setup
+2026-12-01,19:46,0,alpaca movers (once),top20,4000,1000,setup
+2026-12-01,20:21,1,trader-scanner orb,tonight_tickers,792,198,entry check
+2026-12-01,20:21,2-6,entry+exit+timemachine+budget+risk,AMD,4392,1098,pipeline
+2026-12-01,20:22,2-6,entry+exit+timemachine+budget+risk,META,4311,1078,pipeline
+2026-12-01,20:22,2-6,entry+exit+timemachine+budget+risk,QQQ,4284,1071,pipeline
+2026-12-01,20:23,2-6,entry+exit+timemachine+budget+risk,SMMT,4595,1149,pipeline
+2026-12-01,20:36,1,trader-scanner orb,tonight_tickers,993,248,entry check
+2026-12-01,20:51,1,trader-scanner orb,tonight_tickers,993,248,entry check
+2026-12-01,21:05,1,trader-scanner orb,tonight_tickers,993,248,entry check
+2026-12-01,21:20,1,trader-scanner orb,tonight_tickers,1062,265,entry check
+2026-12-01,21:36,1,trader-scanner orb,tonight_tickers,1062,265,entry check
+2026-12-01,21:51,1,trader-scanner orb,tonight_tickers,1062,265,entry check
+2026-12-01,22:06,1,trader-scanner orb,tonight_tickers,993,248,entry check
+2026-12-01,22:36,1,trader-scanner orb,tonight_tickers,993,248,entry check (22:20 missed: Mac offline)
+2026-12-01,22:51,1,trader-scanner orb,tonight_tickers,993,248,entry check
+2026-12-01,23:06,1,trader-scanner orb,tonight_tickers,993,248,entry check
+2026-12-01,23:21,1,trader-scanner orb,tonight_tickers,993,248,entry check
+2026-12-01,23:36,1,trader-scanner orb,tonight_tickers,991,247,entry check
+2026-12-01,23:51,1,trader-scanner orb,tonight_tickers,991,247,entry check
+2026-12-02,00:06,1,trader-scanner orb,tonight_tickers,991,247,entry check
+2026-12-02,00:36,1,trader-scanner orb,tonight_tickers,991,247,entry check (00:20 missed: Mac offline)
+2026-12-02,00:51,1,trader-scanner orb,tonight_tickers,991,247,entry check
+2026-12-02,01:06,1,trader-scanner orb,tonight_tickers,991,247,entry check
+2026-12-02,01:21,1,trader-scanner orb,tonight_tickers,991,247,entry check
+2026-12-02,01:36,1,trader-scanner orb,tonight_tickers,991,247,entry check
+2026-12-02,01:51,1,trader-scanner orb,tonight_tickers,991,247,entry check (last)
+2026-12-02,02:21,close,alpaca close-out,AMD+META,1500,375,close-out
+2026-12-02,02:31,summary,night summary,trade_log,1200,300,summary
+2026-12-02,20:02,setup,trader-scanner daily,core_tickers,620,155,daily hits SPY QQQ (already core)
+2026-12-02,20:03,setup,alpaca movers,top20,2600,650,1 gainer >=$5: JEM
+2026-12-02,20:21,1,trader-scanner orb,tonight_tickers,190,48,3 hits AMD QQQ SPY
+2026-12-02,20:21,2-6,entry/exit/tm/budget/risk,AMD,1500,375,PASS 12 sh; placed; stop tightened
+2026-12-02,20:21,2-6,entry/exit/tm/budget/risk,QQQ,1300,325,PASS 5 sh; placed
+2026-12-02,20:22,alpaca,orders+fills,AMD+QQQ,9000,2250,order/fill json
+2026-12-02,20:36,1,trader-scanner orb,tonight_tickers,190,48,no new breakouts (AMD QQQ SPY already handled)
+2026-12-02,20:51,1,trader-scanner orb,tonight_tickers,250,63,new hit TSLA
+2026-12-02,20:51,2-6,entry/exit/tm/budget/risk,TSLA,1400,350,PASS 9 sh; placed; 3rd trade -> stop entry checks
+2026-12-03,18:48,0,trader-scanner daily,core_tickers,600,150,1 hit TSLA (already core); movers >=$5: EZGO RETO JEM
+2026-12-04,20:31,setup,trader-scanner,SPY QQQ AAPL NVDA TSLA AMD MSFT META,620,155,daily scan 10:01 ET (2 hits: AMD TSLA, both core)
+2026-12-04,20:32,setup,alpaca-movers,GOVX CHPT CBRZ,3200,800,top gainers >=$5 (only 3 in top 25)
+2026-12-04,20:35,check1,trader-scanner orb,11 tickers,70,18,1 hit CBRZ
+2026-12-04,20:35,check1,trader-entry,CBRZ,260,65,TRIGGERED 9:50 last 12.39
+2026-12-04,20:35,check1,trader-exit,CBRZ,250,63,stop 11.64 target 13.71
+2026-12-04,20:35,check1,trader-timemachine,CBRZ,120,30,not run: only 4 sessions of data
+2026-12-04,20:35,check1,trader-budget,CBRZ,420,105,144 sh risk 99.36
+2026-12-04,20:35,check1,trader-risk,CBRZ,60,15,PASS
+2026-12-04,21:40,check-manual,trader-scanner orb,11 tickers,70,18,no new hits (CBRZ already traded)
+2026-12-04,21:51,check,trader-scanner orb,11 tickers,70,18,no new hits
+2026-12-04,22:06,check,trader-scanner orb,11 tickers,70,18,no new hits
+2026-12-04,22:21,check,trader-scanner orb,11 tickers,400,100,no hits (9 of 11 charts usable)
+2026-12-04,22:36,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-04,22:51,check,trader-scanner orb,11 tickers,150,38,only CBRZ (already traded)
+2026-12-04,23:06,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-04,23:21,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-04,23:36,check,trader-scanner orb,11 tickers,150,38,only CBRZ (already traded)
+2026-12-04,23:51,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,00:06,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,00:21,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,00:36,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,00:51,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,01:06,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,01:21,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,01:36,check,trader-scanner orb,11 tickers,150,38,no hits
+2026-12-05,01:51,check,trader-scanner orb,11 tickers,150,38,no hits (last check)

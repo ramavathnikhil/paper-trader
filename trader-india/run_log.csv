@@ -1,0 +1,12 @@
+time_ist,step,status,detail
+2026-12-01 11:20,setup,OK,backfilled: manual first-day setup (late start 11:20)
+2026-12-01 15:05,closeout,OK,backfilled: Mac offline 13:00-15:00; close-out ran 15:05 with 15:05 prices
+2026-12-02 11:28,setup,OK,backfilled: late start, checks were not scheduled until Nikhil asked
+2026-12-02 15:05,closeout,OK,backfilled: close-out and summary ran
+2026-12-03 12:26,setup,OK,late start 12:25 (folder was not connected); first check 12:26
+2026-12-03 12:29,check,OK,open MAXHEALTH; skipped 12 (10 failed breakouts, 2 R:R<1)
+2026-12-03 12:41,check,OK,no new signals; hold MAXHEALTH
+2026-12-03 14:26,resume,OK,stale since 12:41 (chain broke); checks resumed
+2026-12-03 14:27,check,OK,no new entries; hold MAXHEALTH (+476 open); skipped ASIANPAINT failed breakout, ONGC R:R 0.43; pipeline /tmp perm error worked around
+2026-12-03 14:39,check,OK,no new signals; hold MAXHEALTH (+680 open)
+2026-12-03 14:50,check,OK,exit-only; hold MAXHEALTH (+596 open) to 15:00 flat

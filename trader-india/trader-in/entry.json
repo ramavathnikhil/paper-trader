@@ -1,0 +1,29 @@
+{
+  "created_by": "india-entry",
+  "symbol": "ONGC",
+  "exchange": "NSE",
+  "yahoo_symbol": "ONGC.NS",
+  "currency": "INR",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-03",
+  "status": "triggered",
+  "time": "1:15 PM",
+  "bar_start": "13:10",
+  "bar_index": 47,
+  "price": 222.5,
+  "level": 222.45,
+  "interval": "5m",
+  "opening_range": {
+    "high": 222.45,
+    "low": 221.19,
+    "minutes": 15
+  },
+  "prev_close": 221.0,
+  "cas": true,
+  "session_close": "15:15",
+  "square_off": "15:12",
+  "source": "yahoo",
+  "checked_at": "2026-12-03T08:57:18Z",
+  "reason": "the 13:10 bar closed above the range high"
+}
