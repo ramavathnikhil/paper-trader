@@ -179,6 +179,26 @@
       "qty": "144",
       "price": 12.71,
       "plain": "SELL 144 CBRZ at 12.71"
+    },
+    {
+      "at": "2026-12-07T10:21:41-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "17",
+      "price": 428.2106,
+      "plain": "BUY 17 AMD at 428.21"
+    },
+    {
+      "at": "2026-12-07T10:23:12-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": "16",
+      "price": 130.4525,
+      "plain": "BUY 16 NVDA at 130.45"
     }
   ]
 }
