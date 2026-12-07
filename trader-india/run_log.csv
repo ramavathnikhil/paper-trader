@@ -17,3 +17,4 @@ time_ist,step,status,detail
 2026-12-07 11:11,check,OK,exit-only; hold GRASIM JSWSTEEL MARUTI (+688 open)
 2026-12-07 11:25,guard,SKIPPED,backup firing; India paper already running
 2026-12-07 11:41,check,OK,exit-only; hold GRASIM JSWSTEEL MARUTI (+544 open)
+2026-12-07 12:12,check,OK,close MARUTI (stop); hold GRASIM JSWSTEEL
