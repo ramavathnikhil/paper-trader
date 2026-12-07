@@ -44,6 +44,6 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-03 14:27,ASIANPAINT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2575.80 below level 2582.10
 2026-12-03 14:27,ONGC,orb 15m,buy,222.5,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.43 late
 2026-12-07 09:41,AXISBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1443.30 below level 1444.10
-2026-12-07 09:41,GRASIM,orb 15m,buy,3044.0,9:35 AM,3050.00,09:41,3020.5,3091.0,15:00,24,,,,,52.72,,,12.3,48.4,-0.068,-0.161,36,-0.025,skip,open,auto paper
-2026-12-07 09:41,JSWSTEEL,orb 15m,buy,1321.5,9:35 AM,1325.10,09:41,1311.9,1340.7,15:00,56,,,,,51.50,,,18.4,48.2,0.029,-0.067,38,-0.212,skip,open,"auto paper; total open value now above ₹1,00,000 (sizing ignores open paper positions)"
+2026-12-07 09:41,GRASIM,orb 15m,buy,3044.0,9:35 AM,3050.00,09:41,3020.5,3091.0,15:00,24,3071.70,15:05,flat-by 15:00,520.80,52.72,468.08,0.468,12.3,48.4,-0.068,-0.161,36,-0.025,skip,closed,auto paper
+2026-12-07 09:41,JSWSTEEL,orb 15m,buy,1321.5,9:35 AM,1325.10,09:41,1311.9,1340.7,15:00,56,1340.70,14:55,target,873.60,51.50,822.10,0.822,18.4,48.2,0.029,-0.067,38,-0.212,skip,closed,"auto paper; total open value now above ₹1,00,000 (sizing ignores open paper positions)"
 2026-12-07 09:41,MARUTI,orb 15m,buy,13599.0,9:35 AM,13595.00,09:41,13541.0,13715.0,15:00,5,13541.00,12:05,stop,-270.00,37.85,-307.85,-0.308,36.3,60.1,0.14,0.01,37,-0.005,skip,closed,"auto paper; total open value above ₹1,00,000 (sizing ignores open paper positions)"
