@@ -3,3 +3,4 @@ date,overall,rules,fills,schedule,trades,wins,losses,net_inr,net_pct,cum_net_inr
 2026-12-02,WARN,WARN,PASS,WARN,3,1,2,731.59,0.73,906.46,0.91,0.00,731.59,5,setup 11:28; checks not logged; MARUTI fill Rs1 under range high; TRENT target verified
 2026-12-03,FAIL,PASS,PASS,FAIL,1,0,0,0.00,0.00,906.46,0.91,0.00,0.00,14,CRITICAL MAXHEALTH still open after 15:10 (no close-out); would be ~+590 at 15:00 close 1100; setup 12:26; 105-min gap 12:41-14:26
 2026-12-04,FAIL,n/a,n/a,FAIL,0,0,0,0.00,0.00,906.46,0.91,0.00,0.00,0,CRITICAL no session: India daily task did not fire (last 03 Dec 14:25); MAXHEALTH still open from 03 Dec
+2026-12-07,WARN,WARN,PASS,WARN,3,2,1,982.33,0.98,2459.09,2.46,0.00,982.33,1,first cloud day; all fills verified on INDmoney; JSWSTEEL target 14:55 MARUTI stop 12:05 GRASIM flat-by OK; MARUTI fill Rs4 under level; open value ~2.15L on 1L capital; 13:13 ERROR; cum includes 12-03 MAXHEALTH backfill +570.30
