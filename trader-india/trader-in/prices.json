@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T08:57:19Z",
+  "as_of": "2026-12-07T04:11:39Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -16,11 +16,13 @@
     "LT": 4112.2,
     "TRENT": 3341.0,
     "M&M": 3412.7,
-    "MARUTI": 13598.0,
+    "MARUTI": 13595.0,
     "SHRIRAMFIN": 919.65,
     "MAXHEALTH": 1084.1,
     "APOLLOHOSP": 9211.5,
-    "TATACONSUM": 1124.6
+    "TATACONSUM": 1124.6,
+    "GRASIM": 3050.0,
+    "JSWSTEEL": 1325.1
   },
   "detail": {
     "EICHERMOT": {
@@ -109,10 +111,10 @@
     },
     "MARUTI": {
       "exchange": "NSE",
-      "prev_close": 13600.0,
-      "time": "2026-12-02T05:58:11Z",
+      "prev_close": 13521.0,
+      "time": "2026-12-07T04:11:35Z",
       "source": "yahoo",
-      "fetched": "2026-12-02T05:58:12Z"
+      "fetched": "2026-12-07T04:11:39Z"
     },
     "SHRIRAMFIN": {
       "exchange": "NSE",
@@ -141,6 +143,20 @@
       "time": "2026-12-03T06:59:23Z",
       "source": "yahoo",
       "fetched": "2026-12-03T06:59:26Z"
+    },
+    "GRASIM": {
+      "exchange": "NSE",
+      "prev_close": 3026.0,
+      "time": "2026-12-07T04:11:19Z",
+      "source": "yahoo",
+      "fetched": "2026-12-07T04:11:23Z"
+    },
+    "JSWSTEEL": {
+      "exchange": "NSE",
+      "prev_close": 1303.6,
+      "time": "2026-12-07T04:11:27Z",
+      "source": "yahoo",
+      "fetched": "2026-12-07T04:11:28Z"
     }
   }
 }

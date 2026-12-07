@@ -38,8 +38,12 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-03 12:29,BSE,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 4045.00 below level 4047.60
 2026-12-03 12:29,LT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 4127.70 below level 4140.00
 2026-12-03 12:29,HINDUNILVR,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2152.60 below level 2154.20
-2026-12-03 12:29,MAXHEALTH,orb 15m,buy,1077.4,9:40 AM,1084.10,12:29,1060.4,1111.4,15:00,40,,,,,45.70,,,3.2,22.0,0.041,-0.026,35,-0.032,skip,open,auto paper
+2026-12-03 12:29,MAXHEALTH,orb 15m,buy,1077.4,9:40 AM,1084.10,12:29,1060.4,1111.4,15:00,40,1099.50,15:00,flat-by 15:00,616.00,45.70,570.30,0.570,3.2,22.0,0.041,-0.026,35,-0.032,skip,closed,auto paper; exit backfilled 2026-12-07 from 12-03 5-min bars (close-out was not recorded)
 2026-12-03 12:29,APOLLOHOSP,orb 15m,buy,9178.0,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.72 late
 2026-12-03 12:29,TATACONSUM,orb 15m,buy,1121.0,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.84 late
 2026-12-03 14:27,ASIANPAINT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2575.80 below level 2582.10
 2026-12-03 14:27,ONGC,orb 15m,buy,222.5,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,R:R 0.43 late
+2026-12-07 09:41,AXISBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1443.30 below level 1444.10
+2026-12-07 09:41,GRASIM,orb 15m,buy,3044.0,9:35 AM,3050.00,09:41,3020.5,3091.0,15:00,24,,,,,52.72,,,12.3,48.4,-0.068,-0.161,36,-0.025,skip,open,auto paper
+2026-12-07 09:41,JSWSTEEL,orb 15m,buy,1321.5,9:35 AM,1325.10,09:41,1311.9,1340.7,15:00,56,,,,,51.50,,,18.4,48.2,0.029,-0.067,38,-0.212,skip,open,"auto paper; total open value now above ₹1,00,000 (sizing ignores open paper positions)"
+2026-12-07 09:41,MARUTI,orb 15m,buy,13599.0,9:35 AM,13595.00,09:41,13541.0,13715.0,15:00,5,,,,,37.85,,,36.3,60.1,0.14,0.01,37,-0.005,skip,open,"auto paper; total open value above ₹1,00,000 (sizing ignores open paper positions)"

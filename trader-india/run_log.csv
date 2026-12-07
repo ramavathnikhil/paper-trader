@@ -11,3 +11,4 @@ time_ist,step,status,detail
 2026-12-03 14:39,check,OK,no new signals; hold MAXHEALTH (+680 open)
 2026-12-03 14:50,check,OK,exit-only; hold MAXHEALTH (+596 open) to 15:00 flat
 2026-12-07 09:25,setup,OK,cloud run; 0 open; Yahoo+nsearchives OK; first check 09:40; close-out 15:05 booked
+2026-12-07 09:41,check,OK,open GRASIM JSWSTEEL MARUTI; skip AXISBANK; backfilled MAXHEALTH 12-03 exit (setup line '0 open' was wrong)
