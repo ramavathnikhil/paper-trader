@@ -1,29 +1,4 @@
 {
-  "cash": 1062.34,
-  "positions": [
-    {
-      "ticker": "AMD",
-      "shares": 17.0,
-      "lots": [
-        {
-          "id": "AMD-1",
-          "date": "2026-12-07",
-          "shares": 17.0,
-          "cost": 7279.58
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "shares": 16.0,
-      "lots": [
-        {
-          "id": "NVDA-1",
-          "date": "2026-12-07",
-          "shares": 16.0,
-          "cost": 2087.24
-        }
-      ]
-    }
-  ]
+  "cash": 10419.61,
+  "positions": []
 }
