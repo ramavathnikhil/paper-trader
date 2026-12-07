@@ -21,3 +21,4 @@ time_ist,step,status,detail
 2026-12-07 12:43,check,OK,exit-only; hold GRASIM JSWSTEEL (+401 open; realised -308)
 2026-12-07 13:13,check,ERROR,command safety check gave no verdict; retried 13:24
 2026-12-07 13:24,check,OK,exit-only; hold GRASIM JSWSTEEL (+779 open; realised -308)
+2026-12-07 13:55,check,OK,exit-only; hold GRASIM JSWSTEEL (+614 open; realised -308)
