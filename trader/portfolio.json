@@ -1,29 +1,4 @@
 {
-  "cash": 4756.91,
-  "positions": [
-    {
-      "ticker": "TSLA",
-      "shares": 9.0,
-      "lots": [
-        {
-          "id": "TSLA-1",
-          "date": "2026-12-02",
-          "shares": 9.0,
-          "cost": 3812.13
-        }
-      ]
-    },
-    {
-      "ticker": "CBRZ",
-      "shares": 144.0,
-      "lots": [
-        {
-          "id": "CBRZ-1",
-          "date": "2026-12-04",
-          "shares": 144.0,
-          "cost": 1803.73
-        }
-      ]
-    }
-  ]
+  "cash": 10429.16,
+  "positions": []
 }

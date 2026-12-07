@@ -159,6 +159,26 @@
       "qty": "144",
       "price": 12.5259,
       "plain": "BUY 144 CBRZ at 12.53"
+    },
+    {
+      "at": "2026-12-02T15:50:00-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": "9",
+      "price": 426.89,
+      "plain": "SELL 9 TSLA at 426.89"
+    },
+    {
+      "at": "2026-12-04T15:50:00-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "CBRZ",
+      "side": "sell",
+      "qty": "144",
+      "price": 12.71,
+      "plain": "SELL 144 CBRZ at 12.71"
     }
   ]
 }

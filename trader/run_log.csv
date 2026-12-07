@@ -41,3 +41,4 @@ time_ist,time_et,step,status,detail
 2026-12-05 01:51,2026-12-04 15:21,entry,OK,last check; no new breakouts; CBRZ open +3
 2026-12-07 00:10,2026-12-06 13:40,guard,SKIPPED,US market closed (Sunday); account flat; trade_log still shows TSLA 12-02 and CBRZ 12-04 as open
 2026-12-07 00:10,2026-12-06 13:40,smoke,OK,cloud clone+push test
+2026-12-07 18:47,2026-12-07 08:17,setup,OK,cloud setup; daily hit MSFT; movers JAGX GSIW GOVX WSTNU CBRZ (Friday's list); cleared stale TSLA+CBRZ from portfolio.json; 14 runs booked
