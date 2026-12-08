@@ -53,5 +53,5 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-08 09:40,BAJFINANCE,orb 15m,buy,1093.0,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,reward:risk 0.69 under 1 at 1102.00
 2026-12-08 09:40,HDFCLIFE,orb 15m,buy,589.3,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 588.80 below range high 589.15
 2026-12-08 09:40,ICICIBANK,orb 15m,buy,1667.2,9:35 AM,1667.80,09:40,1662.8,1676.0,15:00,44,1676.00,10:10,target,360.80,35.00,325.80,0.326,34.5,65.3,0.038,-0.142,38,0.196,take,closed,auto paper
-2026-12-08 09:41,INFY,orb 15m,buy,1220.5,9:35 AM,1224.00,09:41,1210.0,1241.5,15:00,61,,,,,56.55,,,8.9,56.5,-0.231,-0.319,27,-0.194,skip,open,auto paper
+2026-12-08 09:41,INFY,orb 15m,buy,1220.5,9:35 AM,1224.00,09:41,1210.0,1241.5,15:00,61,1241.50,10:30,target,1067.50,56.55,1010.95,1.011,8.9,56.5,-0.231,-0.319,27,-0.194,skip,closed,auto paper
 2026-12-08 09:41,SBIN,orb 15m,buy,1142.8,9:35 AM,1140.60,09:41,1134.9,1158.6,15:00,65,1134.90,09:50,stop,-370.50,50.53,-421.03,-0.421,16.6,49.6,0.004,-0.095,34,0.075,take,closed,auto paper
