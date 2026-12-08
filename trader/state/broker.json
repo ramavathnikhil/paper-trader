@@ -239,6 +239,36 @@
       "qty": "4",
       "price": 651.82,
       "plain": "BUY 4 QQQ at 651.82"
+    },
+    {
+      "at": "2026-12-08T10:20:33-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": "14",
+      "price": 467.636429,
+      "plain": "SELL 14 MSFT at 467.64"
+    },
+    {
+      "at": "2026-12-08T10:20:33-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": "4",
+      "price": 647.57,
+      "plain": "SELL 4 QQQ at 647.57"
+    },
+    {
+      "at": "2026-12-08T10:21:04-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "ELRY",
+      "side": "buy",
+      "qty": "188",
+      "price": 5.66,
+      "plain": "BUY 188 ELRY at 5.66"
     }
   ]
 }

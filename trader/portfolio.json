@@ -1,27 +1,15 @@
 {
-  "cash": 1166.81,
+  "cash": 9239.92,
   "positions": [
     {
-      "ticker": "MSFT",
-      "shares": 14.0,
+      "ticker": "ELRY",
+      "shares": 188.0,
       "lots": [
         {
-          "id": "MSFT-1",
+          "id": "ELRY-1",
           "date": "2026-12-08",
-          "shares": 14.0,
-          "cost": 6645.52
-        }
-      ]
-    },
-    {
-      "ticker": "QQQ",
-      "shares": 4.0,
-      "lots": [
-        {
-          "id": "QQQ-1",
-          "date": "2026-12-08",
-          "shares": 4.0,
-          "cost": 2607.28
+          "shares": 188.0,
+          "cost": 1064.08
         }
       ]
     }
