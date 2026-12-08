@@ -69,3 +69,4 @@ time_ist,time_et,step,status,detail
 2026-12-09 00:20,2026-12-08 13:50,entry,SKIPPED,3 of 3 trades used; ELRY open -55
 2026-12-09 00:50,2026-12-08 14:20,entry,SKIPPED,3 of 3 trades used; ELRY open -66
 2026-12-09 01:20,2026-12-08 14:50,entry,OK,ELRY stopped 14:32 ET (-109.04); 3 of 3 trades used; day -224.65; account flat
+2026-12-09 01:50,2026-12-08 15:20,entry,SKIPPED,last check; 3 of 3 trades used; account flat
