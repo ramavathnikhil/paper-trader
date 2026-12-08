@@ -1,17 +1,4 @@
 {
-  "cash": 9239.92,
-  "positions": [
-    {
-      "ticker": "ELRY",
-      "shares": 188.0,
-      "lots": [
-        {
-          "id": "ELRY-1",
-          "date": "2026-12-08",
-          "shares": 188.0,
-          "cost": 1064.08
-        }
-      ]
-    }
-  ]
+  "cash": 10194.96,
+  "positions": []
 }

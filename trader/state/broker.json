@@ -269,6 +269,16 @@
       "qty": "188",
       "price": 5.66,
       "plain": "BUY 188 ELRY at 5.66"
+    },
+    {
+      "at": "2026-12-08T14:50:41-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "ELRY",
+      "side": "sell",
+      "qty": "188",
+      "price": 5.08,
+      "plain": "SELL 188 ELRY at 5.08"
     }
   ]
 }
