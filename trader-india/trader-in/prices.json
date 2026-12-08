@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T04:11:39Z",
+  "as_of": "2026-12-08T04:11:01Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -22,7 +22,12 @@
     "APOLLOHOSP": 9211.5,
     "TATACONSUM": 1124.6,
     "GRASIM": 3050.0,
-    "JSWSTEEL": 1325.1
+    "JSWSTEEL": 1325.1,
+    "BAJFINANCE": 1102.0,
+    "HDFCLIFE": 588.8,
+    "ICICIBANK": 1667.8,
+    "INFY": 1224.0,
+    "SBIN": 1140.6
   },
   "detail": {
     "EICHERMOT": {
@@ -157,6 +162,41 @@
       "time": "2026-12-07T04:11:27Z",
       "source": "yahoo",
       "fetched": "2026-12-07T04:11:28Z"
+    },
+    "BAJFINANCE": {
+      "exchange": "NSE",
+      "prev_close": 1087.9,
+      "time": "2026-12-08T04:10:46Z",
+      "source": "yahoo",
+      "fetched": "2026-12-08T04:10:47Z"
+    },
+    "HDFCLIFE": {
+      "exchange": "NSE",
+      "prev_close": 586.15,
+      "time": "2026-12-08T04:10:46Z",
+      "source": "yahoo",
+      "fetched": "2026-12-08T04:10:51Z"
+    },
+    "ICICIBANK": {
+      "exchange": "NSE",
+      "prev_close": 1652.2,
+      "time": "2026-12-08T04:10:46Z",
+      "source": "yahoo",
+      "fetched": "2026-12-08T04:10:53Z"
+    },
+    "INFY": {
+      "exchange": "NSE",
+      "prev_close": 1221.9,
+      "time": "2026-12-08T04:10:56Z",
+      "source": "yahoo",
+      "fetched": "2026-12-08T04:10:57Z"
+    },
+    "SBIN": {
+      "exchange": "NSE",
+      "prev_close": 1129.8,
+      "time": "2026-12-08T04:11:00Z",
+      "source": "yahoo",
+      "fetched": "2026-12-08T04:11:01Z"
     }
   }
 }
