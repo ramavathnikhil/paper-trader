@@ -92,3 +92,6 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-08,01:21,check,trader-scanner orb,13 tickers,300,75,no new hits
 2026-12-08,01:51,check,trader-scanner orb,13 tickers,300,75,no new hits (last check)
 2026-12-08,18:47,setup,trader-scanner daily,8 tickers,643,161,hits META MSFT
+2026-12-08,20:21,check,trader-scanner orb,13 tickers,700,175,hits MSFT QQQ SPY
+2026-12-08,20:21,check,entry>exit>tm>budget>risk,MSFT,2500,625,PASS
+2026-12-08,20:21,check,entry>exit>tm>budget>risk,QQQ,2300,575,PASS

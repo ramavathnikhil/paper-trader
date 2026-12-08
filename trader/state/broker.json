@@ -219,6 +219,26 @@
       "qty": "16",
       "price": 130.7169,
       "plain": "SELL 16 NVDA at 130.72"
+    },
+    {
+      "at": "2026-12-08T09:51:02-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": "14",
+      "price": 474.68,
+      "plain": "BUY 14 MSFT at 474.68"
+    },
+    {
+      "at": "2026-12-08T09:51:18-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "buy",
+      "qty": "4",
+      "price": 651.82,
+      "plain": "BUY 4 QQQ at 651.82"
     }
   ]
 }

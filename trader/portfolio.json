@@ -1,4 +1,29 @@
 {
-  "cash": 10419.61,
-  "positions": []
+  "cash": 1166.81,
+  "positions": [
+    {
+      "ticker": "MSFT",
+      "shares": 14.0,
+      "lots": [
+        {
+          "id": "MSFT-1",
+          "date": "2026-12-08",
+          "shares": 14.0,
+          "cost": 6645.52
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "shares": 4.0,
+      "lots": [
+        {
+          "id": "QQQ-1",
+          "date": "2026-12-08",
+          "shares": 4.0,
+          "cost": 2607.28
+        }
+      ]
+    }
+  ]
 }

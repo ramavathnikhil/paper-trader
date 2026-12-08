@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NVDA",
+  "symbol": "QQQ",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "triggered",
-  "time": "10:20 AM",
-  "bar_start": "10:15",
-  "bar_index": 9,
-  "price": 130.41,
-  "level": 130.28,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 650.92,
+  "level": 649.92,
   "interval": "5m",
   "opening_range": {
-    "high": 130.28,
-    "low": 126.54,
+    "high": 649.92,
+    "low": 645.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T15:21:55Z",
-  "reason": "the 10:15 bar closed above the range high"
+  "checked_at": "2026-12-08T14:51:02Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
