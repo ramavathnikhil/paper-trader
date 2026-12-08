@@ -30,3 +30,4 @@ time_ist,step,status,detail
 2026-12-08 09:41,check,OK,open ICICIBANK INFY SBIN; skip CIPLA LT SUNPHARMA HDFCLIFE (failed breakout) BAJFINANCE (R:R<1)
 2026-12-08 10:11,check,OK,close ICICIBANK (target) SBIN (stop); hold INFY (+195 open; realised -95)
 2026-12-08 10:41,check,OK,close INFY (target); 0 open; realised +916
+2026-12-08 11:11,check,OK,exit-only; 0 open; realised +916
