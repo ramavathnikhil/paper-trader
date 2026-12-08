@@ -1,46 +1,37 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-07T20:20:30Z",
-  "mode": "orb",
-  "as_of": "2026-12-07 15:20 ET",
-  "universe": 13,
-  "scanned": 7,
+  "created_at": "2026-12-08T13:15:59Z",
+  "mode": "daily",
+  "as_of": "2026-12-07 close",
+  "universe": 8,
+  "scanned": 8,
   "failed": 0,
-  "unconfirmed": 0,
   "source": "yahoo",
-  "or_minutes": 15,
-  "interval": "5m",
   "filters": {
     "min_price": 5.0,
-    "min_volume": 0
+    "min_volume": 1000000
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "AMD",
+      "symbol": "META",
       "setups": [
-        "orb"
+        "breakout_20d"
       ],
-      "price": 427.8,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 427.3,
-      "or_low": 417.72,
-      "pct_over": 0.12
+      "price": 650.6,
+      "close_date": "2026-12-07",
+      "rsi": 55.4,
+      "volume": 15720058
     },
     {
-      "symbol": "NVDA",
+      "symbol": "MSFT",
       "setups": [
-        "orb"
+        "oversold_bounce"
       ],
-      "price": 130.41,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 130.28,
-      "or_low": 126.54,
-      "pct_over": 0.1
+      "price": 458.57,
+      "close_date": "2026-12-07",
+      "rsi": 32.4,
+      "volume": 21706517
     }
   ]
 }
