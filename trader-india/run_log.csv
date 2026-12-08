@@ -26,3 +26,4 @@ time_ist,step,status,detail
 2026-12-07 14:50,check,OK,exit-only (last); hold GRASIM JSWSTEEL (+878 open; realised -308)
 2026-12-07 15:05,closeout,OK,close GRASIM (flat-by) JSWSTEEL (target); 0 open
 2026-12-07 15:05,summary,OK,3 trades 2 wins; net +982.33
+2026-12-08 09:25,setup,OK,cloud run; 0 open; Yahoo+nsearchives OK; first check 09:40; close-out 15:05 booked
