@@ -71,3 +71,4 @@ time_ist,time_et,step,status,detail
 2026-12-09 01:20,2026-12-08 14:50,entry,OK,ELRY stopped 14:32 ET (-109.04); 3 of 3 trades used; day -224.65; account flat
 2026-12-09 01:50,2026-12-08 15:20,entry,SKIPPED,last check; 3 of 3 trades used; account flat
 2026-12-09 02:20,2026-12-08 15:50,close-out,OK,nothing to close; no open orders; account flat
+2026-12-09 02:30,2026-12-08 16:00,summary,OK,3 trades; 0 wins; -224.65 USD; account flat; usdinr 92.87
