@@ -54,3 +54,5 @@ time_ist,step,status,detail
 2026-12-09 13:41,check,OK,exit-only; 1 open BSE; realised -610
 2026-12-09 14:11,check,OK,close BSE stop -981; 0 open; realised -1591
 2026-12-09 14:41,check,OK,exit-only (last); 0 open; realised -1591
+2026-12-09 15:05,closeout,OK,0 open; nothing to close
+2026-12-09 15:05,summary,OK,3 trades 0 wins; net -1590.54
