@@ -43,3 +43,4 @@ time_ist,step,status,detail
 2026-12-08 15:05,summary,OK,3 trades 2 wins; net +915.72
 2026-12-09 09:25,setup,OK,0 open; booked 09:40 check and 15:05 close-out
 2026-12-09 09:41,check,OK,open BSE COALINDIA ONGC; skip BEL
+2026-12-09 10:11,check,OK,exit-only; 3 open; open -629
