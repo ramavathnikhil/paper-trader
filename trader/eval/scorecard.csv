@@ -5,3 +5,4 @@ date,overall,rules,records,schedule,trades,wins,losses,pnl_usd,pnl_pct,cum_pnl_u
 2026-12-03,WARN,PASS,PASS,WARN,0,0,0,0,0,402.69,4.03,0,0,150,Mac offline 9:50-11:50 ET (9 NO_MAC checks); Nikhil skipped rest of day; no orders; flat at close
 2026-12-04,WARN,WARN,PASS,WARN,1,1,0,26.51,0.27,429.2,4.29,0,0,1937,Mac offline 10:20-11:05 ET (63-min gap); late setup 10:01 ET; close-out/summary not logged; TM not run (n/a); exit backfilled 12-07
 2026-12-07,PASS,PASS,PASS,PASS,2,1,1,-9.55,-0.1,419.65,4.2,0,-9.55,3150,first cloud session; all checks in git; max gap 31 min; flat at close
+2026-12-08,WARN,WARN,PASS,PASS,3,0,3,-224.65,-2.25,195,1.95,0,-115.61,2136,"3 stop-outs; ELRY TM n/a; ELRY loss $109 (stop slipped 5.13->5.08); ELRY from day-old mover list; all checks in git; flat at close"
