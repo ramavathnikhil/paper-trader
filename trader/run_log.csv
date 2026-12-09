@@ -72,3 +72,4 @@ time_ist,time_et,step,status,detail
 2026-12-09 01:50,2026-12-08 15:20,entry,SKIPPED,last check; 3 of 3 trades used; account flat
 2026-12-09 02:20,2026-12-08 15:50,close-out,OK,nothing to close; no open orders; account flat
 2026-12-09 02:30,2026-12-08 16:00,summary,OK,3 trades; 0 wins; -224.65 USD; account flat; usdinr 92.87
+2026-12-09 20:46,2026-12-09 10:15,setup,ERROR,Alpaca Paper Trading connector refused sign-in (needs re-authorization); no orders placed
