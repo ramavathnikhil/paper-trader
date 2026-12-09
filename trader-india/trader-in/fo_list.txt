@@ -1,4 +1,4 @@
-# fetched 2026-12-01 (NSE fo_mktlots.csv: stocks with F&O = closing auction 15:15-15:35)
+# fetched 2026-12-09 from https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv
 360ONE
 ABB
 ABCAPITAL
