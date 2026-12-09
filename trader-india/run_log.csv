@@ -47,3 +47,4 @@ time_ist,step,status,detail
 2026-12-09 10:41,check,OK,close COALINDIA stop -267; 2 open; open -657
 2026-12-09 11:11,check,OK,close ONGC stop -343; 1 open; realised -610
 2026-12-09 11:25,guard,SKIPPED,backup firing; already running (last check 11:11)
+2026-12-09 11:41,check,OK,exit-only; 1 open BSE; realised -610
