@@ -81,3 +81,4 @@ time_ist,time_et,step,status,detail
 2026-12-10 21:21,2026-12-10 10:51,entry,SKIPPED,3 of 3 trades used; TSLA stopped 10:31 ET (-29.64); NUS open 0; MBX open +1
 2026-12-10 21:50,2026-12-10 11:20,entry,SKIPPED,3 of 3 trades used; NUS open -15; MBX open +3
 2026-12-10 22:20,2026-12-10 11:50,entry,SKIPPED,3 of 3 trades used; NUS open -15; MBX open +1
+2026-12-10 22:50,2026-12-10 12:20,entry,SKIPPED,3 of 3 trades used; NUS open -7; MBX open +2
