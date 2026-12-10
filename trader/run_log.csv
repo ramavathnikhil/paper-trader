@@ -88,3 +88,4 @@ time_ist,time_et,step,status,detail
 2026-12-11 00:50,2026-12-10 14:20,entry,SKIPPED,3 of 3 trades used; NUS open +15; MBX open +7
 2026-12-11 01:20,2026-12-10 14:50,entry,SKIPPED,3 of 3 trades used; NUS open +22; MBX open +1
 2026-12-11 01:50,2026-12-10 15:20,entry,SKIPPED,last check; 3 of 3 trades used; NUS open +58; MBX open +1
+2026-12-11 02:23,2026-12-10 15:53,close-out,OK,NUS +29.00 and MBX +1.48 closed; account flat

@@ -319,6 +319,26 @@
       "qty": "4",
       "price": 352.71,
       "plain": "SELL 4 TSLA at 352.71"
+    },
+    {
+      "at": "2026-12-10T15:53:32-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "NUS",
+      "side": "sell",
+      "qty": "1450",
+      "price": 5.2,
+      "plain": "SELL 1450 NUS at 5.20"
+    },
+    {
+      "at": "2026-12-10T15:53:32-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "MBX",
+      "side": "sell",
+      "qty": "2",
+      "price": 82.32,
+      "plain": "SELL 2 MBX at 82.32"
     }
   ]
 }

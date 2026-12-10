@@ -1,29 +1,4 @@
 {
-  "cash": 2491.16,
-  "positions": [
-    {
-      "ticker": "NUS",
-      "shares": 1450.0,
-      "lots": [
-        {
-          "id": "NUS-1",
-          "date": "2026-12-10",
-          "shares": 1450.0,
-          "cost": 7511.0
-        }
-      ]
-    },
-    {
-      "ticker": "MBX",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "MBX-1",
-          "date": "2026-12-10",
-          "shares": 2.0,
-          "cost": 163.16
-        }
-      ]
-    }
-  ]
+  "cash": 10195.8,
+  "positions": []
 }
