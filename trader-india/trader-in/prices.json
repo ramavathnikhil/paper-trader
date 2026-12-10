@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T04:11:12Z",
+  "as_of": "2026-12-10T04:11:01Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -28,7 +28,8 @@
     "ICICIBANK": 1667.8,
     "INFY": 1224.0,
     "SBIN": 1140.6,
-    "BEL": 415.8
+    "BEL": 420.0,
+    "HCLTECH": 1587.5
   },
   "detail": {
     "EICHERMOT": {
@@ -201,10 +202,17 @@
     },
     "BEL": {
       "exchange": "NSE",
-      "prev_close": 409.25,
-      "time": "2026-12-09T04:10:59Z",
+      "prev_close": 411.7,
+      "time": "2026-12-10T04:10:57Z",
       "source": "yahoo",
-      "fetched": "2026-12-09T04:11:01Z"
+      "fetched": "2026-12-10T04:10:58Z"
+    },
+    "HCLTECH": {
+      "exchange": "NSE",
+      "prev_close": 1604.6,
+      "time": "2026-12-10T04:10:58Z",
+      "source": "yahoo",
+      "fetched": "2026-12-10T04:11:01Z"
     }
   }
 }

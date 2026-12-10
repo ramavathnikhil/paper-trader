@@ -59,3 +59,9 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-09 09:41,BSE,orb 15m,buy,4141.0,9:35 AM,4168.00,09:41,4074.3,4274.4,15:00,10,4074.30,14:05,stop,-937.00,43.91,-980.91,-0.981,5.0,28.4,0.011,-0.055,34,0.14,take,closed,auto paper
 2026-12-09 09:41,COALINDIA,orb 15m,buy,391.3,9:35 AM,391.25,09:41,390.05,393.8,15:00,191,390.05,10:20,stop,-229.20,37.61,-266.81,-0.267,31.4,67.0,-0.034,-0.191,28,0.009,skip,closed,auto paper
 2026-12-09 09:41,ONGC,orb 15m,buy,225.9,9:35 AM,225.90,09:41,224.99,227.72,15:00,332,224.99,11:00,stop,-302.12,40.70,-342.82,-0.343,24.3,60.6,-0.048,-0.183,31,0.05,skip,closed,auto paper
+2026-12-10 09:40,BAJAJ-AUTO,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 10291.00 below level 10325.00
+2026-12-10 09:40,DRREDDY,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1442.10 below level 1447.00
+2026-12-10 09:40,NTPC,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 318.45 below level 319.65
+2026-12-10 09:40,TECHM,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 957.25 below level 958.55
+2026-12-10 09:41,BEL,orb 15m,buy,420.5,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 420.0 below range high 420.15
+2026-12-10 09:41,HCLTECH,orb 15m,buy,1587.8,9:40 AM,1587.50,09:41,1571.8,1619.8,15:00,47,,,,,62.09,,,9.0,44.4,-0.09,-0.172,36,-0.058,skip,open,auto paper

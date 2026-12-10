@@ -57,3 +57,4 @@ time_ist,step,status,detail
 2026-12-09 15:05,closeout,OK,0 open; nothing to close
 2026-12-09 15:05,summary,OK,3 trades 0 wins; net -1590.54
 2026-12-10 09:25,setup,OK,0 open; booked 09:40 check and 15:05 close-out
+2026-12-10 09:41,check,OK,open HCLTECH; skip BAJAJ-AUTO DRREDDY NTPC TECHM BEL
