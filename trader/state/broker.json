@@ -299,6 +299,16 @@
       "qty": "4",
       "price": 360.12,
       "plain": "BUY 4 TSLA at 360.12"
+    },
+    {
+      "at": "2026-12-10T10:23:51-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "MBX",
+      "side": "buy",
+      "qty": "2",
+      "price": 81.58,
+      "plain": "BUY 2 MBX at 81.58"
     }
   ]
 }
