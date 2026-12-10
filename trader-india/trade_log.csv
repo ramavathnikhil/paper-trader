@@ -64,4 +64,6 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-10 09:40,NTPC,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 318.45 below level 319.65
 2026-12-10 09:40,TECHM,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 957.25 below level 958.55
 2026-12-10 09:41,BEL,orb 15m,buy,420.5,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 420.0 below range high 420.15
-2026-12-10 09:41,HCLTECH,orb 15m,buy,1587.8,9:40 AM,1587.50,09:41,1571.8,1619.8,15:00,47,,,,,62.09,,,9.0,44.4,-0.09,-0.172,36,-0.058,skip,open,auto paper
+2026-12-10 09:41,HCLTECH,orb 15m,buy,1587.8,9:40 AM,1587.50,09:41,1571.8,1619.8,15:00,47,1571.80,09:50,stop,-737.90,62.09,-799.99,-0.800,9.0,44.4,-0.09,-0.172,36,-0.058,skip,closed,auto paper
+2026-12-10 10:12,M&M,orb 15m,buy,3423.0,10:00 AM,3427.10,10:12,3394.0,3481.0,15:00,21,,,,,54.49,,,9.1,42.1,-0.041,-0.13,35,-0.029,skip,open,auto paper
+2026-12-10 10:12,ETERNAL,orb 15m,buy,408.7,10:05 AM,408.40,10:12,405.1,415.9,15:00,183,,,,,57.54,,,14.3,46.7,-0.009,-0.096,39,0.217,skip,open,auto paper
