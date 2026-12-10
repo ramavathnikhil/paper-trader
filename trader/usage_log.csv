@@ -98,3 +98,6 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-08,20:51,check,trader-scanner orb,13 tickers,400,100,new hit ELRY
 2026-12-08,20:51,check,entry>exit>tm>budget>risk,ELRY,2000,500,PASS
 2026-12-10,18:47,setup,trader-scanner daily,8 tickers,500,125,no hits
+2026-12-10,20:20,check,trader-scanner orb,13 tickers,600,150,hits NUS TSLA
+2026-12-10,20:21,check,entry>exit>tm>budget>risk,NUS,2400,600,PASS
+2026-12-10,20:22,check,entry>exit>tm>budget>risk,TSLA,2800,700,PASS

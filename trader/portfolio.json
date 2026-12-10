@@ -1,4 +1,29 @@
 {
-  "cash": 10194.96,
-  "positions": []
+  "cash": 1243.48,
+  "positions": [
+    {
+      "ticker": "NUS",
+      "shares": 1450.0,
+      "lots": [
+        {
+          "id": "NUS-1",
+          "date": "2026-12-10",
+          "shares": 1450.0,
+          "cost": 7511.0
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "shares": 4.0,
+      "lots": [
+        {
+          "id": "TSLA-1",
+          "date": "2026-12-10",
+          "shares": 4.0,
+          "cost": 1440.48
+        }
+      ]
+    }
+  ]
 }

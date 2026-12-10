@@ -74,3 +74,4 @@ time_ist,time_et,step,status,detail
 2026-12-09 02:30,2026-12-08 16:00,summary,OK,3 trades; 0 wins; -224.65 USD; account flat; usdinr 92.87
 2026-12-09 20:46,2026-12-09 10:15,setup,ERROR,Alpaca Paper Trading connector refused sign-in (needs re-authorization); no orders placed
 2026-12-10 18:47,2026-12-10 08:17,setup,OK,cloud setup; Alpaca sign-in working again; paper account flat; no daily hits; movers XHG AVXX MBX TANH NUS (Wednesday's list); add_repo not offered - used existing clone
+2026-12-10 20:23,2026-12-10 09:53,entry,OK,trade NUS; trade TSLA; 2 of 3 trades used

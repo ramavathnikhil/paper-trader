@@ -279,6 +279,26 @@
       "qty": "188",
       "price": 5.08,
       "plain": "SELL 188 ELRY at 5.08"
+    },
+    {
+      "at": "2026-12-10T09:52:37-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "NUS",
+      "side": "buy",
+      "qty": "1450",
+      "price": 5.18,
+      "plain": "BUY 1450 NUS at 5.18"
+    },
+    {
+      "at": "2026-12-10T09:54:14-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "buy",
+      "qty": "4",
+      "price": 360.12,
+      "plain": "BUY 4 TSLA at 360.12"
     }
   ]
 }
