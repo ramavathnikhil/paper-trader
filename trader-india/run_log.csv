@@ -68,3 +68,4 @@ time_ist,step,status,detail
 2026-12-10 13:12,check,OK,exit-only; 1 open M&M; realised -1461; open -160
 2026-12-10 13:42,check,OK,exit-only; 1 open M&M; realised -1461; open -275
 2026-12-10 14:12,check,OK,exit-only; 1 open M&M; realised -1461; open -542
+2026-12-10 14:42,check,OK,close M&M stop -750; 0 open; realised -2211
