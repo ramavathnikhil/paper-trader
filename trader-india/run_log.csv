@@ -64,3 +64,4 @@ time_ist,step,status,detail
 2026-12-10 11:25,guard,SKIPPED,backup firing; already running (last check 11:12)
 2026-12-10 11:42,check,OK,close ETERNAL stop -661; 1 open M&M; realised -1461
 2026-12-10 12:12,check,OK,exit-only; 1 open M&M; realised -1461; open -189
+2026-12-10 12:42,check,OK,exit-only; 1 open M&M; realised -1461; open -86
