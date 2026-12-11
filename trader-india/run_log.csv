@@ -71,3 +71,4 @@ time_ist,step,status,detail
 2026-12-10 14:42,check,OK,close M&M stop -750; 0 open; realised -2211
 2026-12-10 15:05,closeout,OK,0 open; nothing to close
 2026-12-10 15:05,summary,OK,3 trades 0 wins; net -2211.02
+2026-12-11 09:25,setup,OK,0 open; booking 09:40 check and 15:05 close-out
