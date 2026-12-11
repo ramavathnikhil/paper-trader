@@ -1,17 +1,4 @@
 {
-  "cash": 8132.39,
-  "positions": [
-    {
-      "ticker": "META",
-      "shares": 3.0,
-      "lots": [
-        {
-          "id": "META-1",
-          "date": "2026-12-11",
-          "shares": 3.0,
-          "cost": 2030.22
-        }
-      ]
-    }
-  ]
+  "cash": 10186.41,
+  "positions": []
 }
