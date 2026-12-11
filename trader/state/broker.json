@@ -339,6 +339,16 @@
       "qty": "2",
       "price": 82.32,
       "plain": "SELL 2 MBX at 82.32"
+    },
+    {
+      "at": "2026-12-11T09:51:06-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "18",
+      "price": 410.5944,
+      "plain": "BUY 18 AMD at 410.59"
     }
   ]
 }
