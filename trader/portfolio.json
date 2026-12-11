@@ -1,18 +1,6 @@
 {
-  "cash": 1055.48,
+  "cash": 8132.39,
   "positions": [
-    {
-      "ticker": "QQQ",
-      "shares": 11.0,
-      "lots": [
-        {
-          "id": "QQQ-1",
-          "date": "2026-12-11",
-          "shares": 11.0,
-          "cost": 7024.73
-        }
-      ]
-    },
     {
       "ticker": "META",
       "shares": 3.0,

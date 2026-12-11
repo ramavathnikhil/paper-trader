@@ -379,6 +379,16 @@
       "qty": "3",
       "price": 676.74,
       "plain": "BUY 3 META at 676.74"
+    },
+    {
+      "at": "2026-12-11T11:50:52-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": "11",
+      "price": 643.3555,
+      "plain": "SELL 11 QQQ at 643.36"
     }
   ]
 }
