@@ -83,3 +83,4 @@ time_ist,step,status,detail
 2026-12-11 13:12,check,OK,exit-only; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open 566
 2026-12-11 13:42,check,OK,exit-only; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open 826
 2026-12-11 14:12,check,OK,exit-only; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open 1084
+2026-12-11 14:42,check,OK,close BAJAJ-AUTO target +600; 1 open BHARTIARTL; realised 1365; open 570
