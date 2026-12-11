@@ -78,3 +78,4 @@ time_ist,step,status,detail
 2026-12-11 11:12,check,OK,exit-only; 3 open BAJAJ-AUTO BHARTIARTL BSE; realised 0; open -187
 2026-12-11 11:25,guard,SKIPPED,backup firing; already running (last check 11:12)
 2026-12-11 11:42,check,OK,close BSE target +764; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open -407
+2026-12-11 12:12,check,OK,exit-only; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open -331
