@@ -75,3 +75,4 @@ time_ist,step,status,detail
 2026-12-11 09:41,check,OK,open BAJAJ-AUTO; open BHARTIARTL; open BSE; skip COALINDIA failed breakout; 3/3 trades used
 2026-12-11 10:12,check,OK,exit-only; 3 open BAJAJ-AUTO BHARTIARTL BSE; realised 0; open -113
 2026-12-11 10:42,check,OK,exit-only; 3 open BAJAJ-AUTO BHARTIARTL BSE; realised 0; open -806
+2026-12-11 11:12,check,OK,exit-only; 3 open BAJAJ-AUTO BHARTIARTL BSE; realised 0; open -187
