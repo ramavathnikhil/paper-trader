@@ -115,3 +115,4 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-11,01:50,check,exit check only,NUS MBX,200,50,3 of 3 used
 2026-12-11,02:20,close-out,close-out,NUS MBX,900,225,both closed
 2026-12-11,02:30,summary,night summary,3 trades,900,225,usdinr lookup
+2026-12-11,18:46,setup,daily scan + movers,core + 5 movers,500,125,0 daily hits
