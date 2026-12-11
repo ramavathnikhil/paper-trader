@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-11T15:20:33Z",
+  "created_at": "2026-12-11T15:51:23Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (SPWR orb 2026-12-11)",
+  "source": "trader/plan.json (META orb 2026-12-11)",
   "orders": [
     {
-      "symbol": "SPWR",
+      "symbol": "META",
       "side": "buy",
-      "qty": "112",
+      "qty": "3",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "10.40",
-      "stop_loss_stop_price": "7.73",
-      "why": "opening-range breakout on SPWR: 112 shares, bound by your $100 max loss per trade (112 x 0.89 = $99.68 at the stop)",
+      "take_profit_limit_price": "696.37",
+      "stop_loss_stop_price": "668.98",
+      "why": "opening-range breakout on META: 3 shares, bound by your cash after the buffer (3 x 9.13 = $27.39 at the stop)",
       "plan": {
-        "entry": 8.62,
-        "stop": 7.73,
-        "target": 10.4,
-        "risk_per_share": 0.89,
-        "max_loss": 99.68,
+        "entry": 678.11,
+        "stop": 668.98,
+        "target": 696.37,
+        "risk_per_share": 9.13,
+        "max_loss": 27.39,
         "setup": "orb",
-        "entry_time": "10:00 AM",
+        "entry_time": "10:35 AM",
         "flat_by": "15:55"
       }
     }

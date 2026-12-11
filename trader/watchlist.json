@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T15:20:23Z",
+  "created_at": "2026-12-11T15:50:37Z",
   "mode": "orb",
-  "as_of": "2026-12-11 10:20 ET",
+  "as_of": "2026-12-11 10:50 ET",
   "universe": 13,
   "scanned": 10,
   "failed": 0,
@@ -41,6 +41,58 @@
       "or_high": 8.55,
       "or_low": 6.91,
       "pct_over": 0.85
+    },
+    {
+      "symbol": "QQQ",
+      "setups": [
+        "orb"
+      ],
+      "price": 637.22,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 636.58,
+      "or_low": 631.78,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "orb"
+      ],
+      "price": 678.11,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 677.44,
+      "or_low": 660.53,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "SPY",
+      "setups": [
+        "orb"
+      ],
+      "price": 706.77,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 706.2,
+      "or_low": 702.65,
+      "pct_over": 0.08
+    },
+    {
+      "symbol": "MSFT",
+      "setups": [
+        "orb"
+      ],
+      "price": 441.11,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 440.69,
+      "or_low": 435.7,
+      "pct_over": 0.1
     }
   ]
 }

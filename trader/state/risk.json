@@ -1,48 +1,44 @@
 {
   "date": "2026-12-11",
-  "now_new_york": "2026-12-11 10:20",
+  "now_new_york": "2026-12-11 10:51",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "SPWR",
+      "symbol": "META",
       "side": "buy",
       "kind": "entry",
-      "amount": "112 shares",
-      "value_usd": 1032.64,
-      "entry_ref": 9.22,
-      "entry_ref_from": "price",
-      "stop": 7.73,
-      "target": 10.4,
-      "risk_per_share": 1.49,
-      "max_loss": 166.88,
-      "reward_risk": 0.79,
-      "fingerprint": "ae5ffceab23f5a78",
-      "verdict": "BLOCK",
-      "reasons": [
-        "loss: 112 shares x 1.49 risk a share = $166.88 at the stop, over your $100 max loss per trade",
-        "reward:risk: 0.79 (target 10.40, entry 9.22, stop 7.73) is under your minimum 1"
-      ],
+      "amount": "3 shares",
+      "value_usd": 2034.33,
+      "entry_ref": 678.11,
+      "entry_ref_from": "plan",
+      "stop": 668.98,
+      "target": 696.37,
+      "risk_per_share": 9.13,
+      "max_loss": 27.39,
+      "reward_risk": 2.0,
+      "fingerprint": "a0989db88f986ca4",
+      "verdict": "PASS",
+      "reasons": [],
       "warnings": [],
       "info": [
-        "SPWR last 9.22 is above the plan's entry 8.62: the risk is measured from 9.22",
-        "entry 9.22 (the latest price), stop 7.73, target 10.40: risk 1.49 a share",
-        "max loss $166.88 (limit $100), reward:risk 0.79 (min 1)",
+        "entry 678.11 (the plan's entry), stop 668.98, target 696.37: risk 9.13 a share",
+        "max loss $27.39 (limit $100), reward:risk 2.00 (min 1)",
         "today before this: 0 of 3 trades, $0 of $300 daily loss"
       ]
     }
   ],
-  "pass": 0,
-  "block": 1,
+  "pass": 1,
+  "block": 0,
   "warnings": [],
-  "cash_after": 10110.43,
+  "cash_after": 1051.37,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
     "loss_at_risk": 0.0,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-11T15:20:38Z",
-  "checked_at": "2026-12-11T15:20:39Z",
+  "prices_as_of": "2026-12-11T15:51:23Z",
+  "checked_at": "2026-12-11T15:51:23Z",
   "orders_file": "trader/orders.json"
 }
