@@ -72,3 +72,4 @@ time_ist,step,status,detail
 2026-12-10 15:05,closeout,OK,0 open; nothing to close
 2026-12-10 15:05,summary,OK,3 trades 0 wins; net -2211.02
 2026-12-11 09:25,setup,OK,0 open; booking 09:40 check and 15:05 close-out
+2026-12-11 09:41,check,OK,open BAJAJ-AUTO; open BHARTIARTL; open BSE; skip COALINDIA failed breakout; 3/3 trades used
