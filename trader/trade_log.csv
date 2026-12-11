@@ -25,4 +25,5 @@ date_ist,ticker,setup,side,signal_entry,my_fill,stop,target,exit_price,exit_reas
 2026-12-10 20:20,NUS,orb 15m,buy,5.17,5.18,5.13,5.25,5.20,close-out 15:51 ET,1450,29.00,0.29,92.51,2683,PASS (size capped by 75% position cap); risk at fill $72.50; time machine n/a: only 13 sessions of history,,,,,,n/a
 2026-12-10 20:22,TSLA,orb 15m,buy,357.75,360.12,353.02,367.21,352.71,stop 10:31 ET,4,-29.64,-0.30,92.51,-2742,PASS (size capped by cash buffer); risk at fill $28.40; fill 2.37 above signal,15.6,44.0,0.054,35,-0.131,skip
 2026-12-10 20:50,MBX,orb 15m,buy,81.66,81.58,78.51,87.96,82.32,close-out 15:51 ET,2,1.48,0.01,92.51,137,PASS (size capped by cash buffer); risk at fill $6.14; time machine n/a: only 7 sessions of history,,,,,,n/a
-2026-12-11 20:20,AMD,orb 15m,buy,409.98,410.59,406.11,417.72,,open,18,,,,,PASS (size capped by 75% position cap); risk at fill $80.72; reward:risk at fill 1.59,27.9,71.5,-0.154,34,0.026,skip
+2026-12-11 20:20,AMD,orb 15m,buy,409.98,410.59,406.11,417.72,405.85,stop 9:58 ET,18,-85.37,-0.85,,,PASS (size capped by 75% position cap); risk at fill $80.72; reward:risk at fill 1.59; stop slipped 406.11->405.85,27.9,71.5,-0.154,34,0.026,skip
+2026-12-11 20:50,SPWR,orb 15m,buy,8.62,,,,,not placed,0,0,0,,,"BLOCK: signal 20 min old; at 9.22 risk $166.88 > $100 and reward:risk 0.79 < 1",7.0,36.1,-0.095,12,0.318,skip

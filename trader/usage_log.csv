@@ -118,3 +118,5 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-11,18:46,setup,daily scan + movers,core + 5 movers,500,125,0 daily hits
 2026-12-11,20:21,check,scan orb,13 tickers,300,75,1 hit AMD
 2026-12-11,20:21,check,entry+exit+timemachine+budget+risk,AMD,2600,650,PASS; order placed
+2026-12-11,20:50,check,scan orb,13 tickers,300,75,AMD (done) + SPWR
+2026-12-11,20:50,check,entry+exit+timemachine+budget+risk,SPWR,4000,1000,BLOCK on refreshed price

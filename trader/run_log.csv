@@ -93,3 +93,4 @@ time_ist,time_et,step,status,detail
 2026-12-11 18:46,2026-12-11 08:16,setup,OK,cloud setup; paper account flat; no daily hits; movers ACOR SPWR NCT WHLRL VNDA (Thursday's list; ACOR +3567% looks like bad data; WHLRL is a note - check before any order); add_repo not offered - used existing clone
 2026-12-11 20:21,2026-12-11 09:51,entry,OK,trade AMD; 1 of 3 trades used
 2026-12-11 20:45,2026-12-11 10:15,guard,SKIPPED,backup firing; paper trading already running (setup OK; last check 09:51 ET)
+2026-12-11 20:50,2026-12-11 10:20,entry,OK,AMD stopped 9:58 ET (-85.37); SPWR BLOCK (late; price ran); 1 of 3 trades used; account flat

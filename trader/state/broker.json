@@ -349,6 +349,16 @@
       "qty": "18",
       "price": 410.5944,
       "plain": "BUY 18 AMD at 410.59"
+    },
+    {
+      "at": "2026-12-11T10:20:32-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "18",
+      "price": 405.8517,
+      "plain": "SELL 18 AMD at 405.85"
     }
   ]
 }
