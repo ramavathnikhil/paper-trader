@@ -80,3 +80,4 @@ time_ist,step,status,detail
 2026-12-11 11:42,check,OK,close BSE target +764; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open -407
 2026-12-11 12:12,check,OK,exit-only; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open -331
 2026-12-11 12:42,check,OK,exit-only; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open 350
+2026-12-11 13:12,check,OK,exit-only; 2 open BAJAJ-AUTO BHARTIARTL; realised 764; open 566
