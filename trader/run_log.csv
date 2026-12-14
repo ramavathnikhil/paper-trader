@@ -119,3 +119,4 @@ time_ist,time_et,step,status,detail
 2026-12-15 00:51,2026-12-14 14:21,entry,OK,no new breakout; 2 of 3 used; account flat; day -116.69
 2026-12-15 01:21,2026-12-14 14:51,entry,OK,no new breakout; 2 of 3 used; account flat; day -116.69
 2026-12-15 01:51,2026-12-14 15:21,entry,OK,last check; no new breakout; 2 of 3 used; account flat; day -116.69
+2026-12-15 02:21,2026-12-14 15:51,close-out,OK,nothing to close; account flat; day -116.69 (matches broker equity)
