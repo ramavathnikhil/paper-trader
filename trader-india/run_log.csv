@@ -89,3 +89,4 @@ time_ist,step,status,detail
 2026-12-14 09:25,setup,OK,NSE open; 0 open; entry check 09:40; close-out 15:05
 2026-12-14 09:40,check,OK,open HDFCLIFE; open BSE; skip INFY HCLTECH
 2026-12-14 10:10,check,OK,open TECHM; skip BAJAJ-AUTO TATASTEEL; 3/3 trades used
+2026-12-14 10:40,check,OK,exit-only; 3 open HDFCLIFE BSE TECHM; open 444
