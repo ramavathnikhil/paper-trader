@@ -75,3 +75,6 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-14 09:40,HCLTECH,orb 15m,buy,1544.3,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER: R:R 0.96 at 1549.20
 2026-12-14 09:40,HDFCLIFE,orb 15m,buy,600.05,9:35 AM,598.25,09:40,594.5,611.15,15:00,124,,,,,58.74,,,20.9,40.4,0.199,0.114,40,-0.058,skip,open,auto paper
 2026-12-14 09:40,BSE,orb 15m,buy,4102.0,9:40 AM,4100.50,09:40,4068.0,4170.0,15:00,18,,,,,55.32,,,23.8,57.0,-0.009,-0.099,34,0.181,skip,open,auto paper
+2026-12-14 10:10,BAJAJ-AUTO,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 10407.00 below level 10424.00
+2026-12-14 10:10,TATASTEEL,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 161.97 below level 162.64
+2026-12-14 10:10,TECHM,orb 15m,buy,959.5,9:45 AM,960.65,10:10,952.25,974.0,15:00,78,,,,,53.25,,,16.2,52.4,-0.026,-0.12,31,0.083,skip,open,auto paper
