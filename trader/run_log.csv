@@ -110,3 +110,4 @@ time_ist,time_et,step,status,detail
 2026-12-14 20:22,2026-12-14 09:52,entry,OK,trade AMD; trade SPY; 2 of 3 trades used
 2026-12-14 20:51,2026-12-14 10:21,entry,OK,AIIO SKIPPED (fell below stop); 2 of 3 used; AMD open +15; SPY open -7
 2026-12-14 21:21,2026-12-14 10:51,entry,OK,SPY stopped 10:48 ET (-14.80); no new breakout; 2 of 3 used; AMD open -6
+2026-12-14 21:51,2026-12-14 11:21,entry,OK,no new breakout; 2 of 3 used; AMD open -56 (stop 423.94 in place)
