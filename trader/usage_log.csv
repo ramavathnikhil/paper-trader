@@ -134,3 +134,6 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-11,02:22,close-out,close-out,META,900,225,closed after retry
 2026-12-11,02:30,summary,night summary,3 trades,1200,300,usdinr lookup no figure
 2026-12-14,18:46,setup,setup + daily scan,8 core + 5 movers,1200,300,booked checks
+2026-12-14,20:20,scan,orb scan,13,500,125,AMD SPY breakouts
+2026-12-14,20:21,pipeline,entry-exit-tm-budget-risk,AMD,2600,650,PASS; filled
+2026-12-14,20:21,pipeline,entry-exit-tm-budget-risk,SPY,2600,650,PASS; filled

@@ -399,6 +399,26 @@
       "qty": "3",
       "price": 684.6733,
       "plain": "SELL 3 META at 684.67"
+    },
+    {
+      "at": "2026-12-14T09:51:04-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "10",
+      "price": 433.939,
+      "plain": "BUY 10 AMD at 433.94"
+    },
+    {
+      "at": "2026-12-14T09:51:50-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": "6",
+      "price": 711.323333,
+      "plain": "BUY 6 SPY at 711.32"
     }
   ]
 }
