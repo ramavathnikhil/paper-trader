@@ -97,3 +97,4 @@ time_ist,step,status,detail
 2026-12-14 13:10,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open 72
 2026-12-14 13:40,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open 208
 2026-12-14 14:10,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open 145
+2026-12-14 14:40,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open -245
