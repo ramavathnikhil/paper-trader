@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-11T04:11:03Z",
+  "as_of": "2026-12-14T04:10:49Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
     "EICHERMOT": 8218.5,
     "COALINDIA": 391.25,
-    "BSE": 4007.9,
+    "BSE": 4100.5,
     "KOTAKBANK": 515.9,
     "ONGC": 225.9,
     "HINDUNILVR": 2157.4,
@@ -24,12 +24,12 @@
     "GRASIM": 3050.0,
     "JSWSTEEL": 1325.1,
     "BAJFINANCE": 1102.0,
-    "HDFCLIFE": 588.8,
+    "HDFCLIFE": 598.25,
     "ICICIBANK": 1667.8,
     "INFY": 1224.0,
     "SBIN": 1140.6,
     "BEL": 420.0,
-    "HCLTECH": 1587.5,
+    "HCLTECH": 1549.2,
     "ETERNAL": 408.4,
     "BAJAJ-AUTO": 10295.0,
     "BHARTIARTL": 2005.5
@@ -51,10 +51,10 @@
     },
     "BSE": {
       "exchange": "NSE",
-      "prev_close": 4039.0,
-      "time": "2026-12-11T04:11:02Z",
+      "prev_close": 4085.0,
+      "time": "2026-12-14T04:10:48Z",
       "source": "yahoo",
-      "fetched": "2026-12-11T04:11:03Z"
+      "fetched": "2026-12-14T04:10:49Z"
     },
     "KOTAKBANK": {
       "exchange": "NSE",
@@ -177,10 +177,10 @@
     },
     "HDFCLIFE": {
       "exchange": "NSE",
-      "prev_close": 586.15,
-      "time": "2026-12-08T04:10:46Z",
+      "prev_close": 591.85,
+      "time": "2026-12-14T04:10:39Z",
       "source": "yahoo",
-      "fetched": "2026-12-08T04:10:51Z"
+      "fetched": "2026-12-14T04:10:46Z"
     },
     "ICICIBANK": {
       "exchange": "NSE",
@@ -212,10 +212,10 @@
     },
     "HCLTECH": {
       "exchange": "NSE",
-      "prev_close": 1604.6,
-      "time": "2026-12-10T04:10:58Z",
+      "prev_close": 1536.1,
+      "time": "2026-12-14T04:10:39Z",
       "source": "yahoo",
-      "fetched": "2026-12-10T04:11:01Z"
+      "fetched": "2026-12-14T04:10:43Z"
     },
     "ETERNAL": {
       "exchange": "NSE",
