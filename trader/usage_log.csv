@@ -150,3 +150,4 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-14,01:20,check,orb scan + exits,13,600,150,no new breakout
 2026-12-14,01:50,check,orb scan + exits,13,600,150,last check
 2026-12-14,02:20,close-out,close-out,0,500,125,already flat
+2026-12-14,02:30,summary,night summary,2 trades,1200,300,usdinr 92.18
