@@ -1,5 +1,5 @@
 {
-  "cash": 1579.08,
+  "cash": 5832.22,
   "positions": [
     {
       "ticker": "AMD",
@@ -10,18 +10,6 @@
           "date": "2026-12-14",
           "shares": 10.0,
           "cost": 4339.39
-        }
-      ]
-    },
-    {
-      "ticker": "SPY",
-      "shares": 6.0,
-      "lots": [
-        {
-          "id": "SPY-1",
-          "date": "2026-12-14",
-          "shares": 6.0,
-          "cost": 4267.94
         }
       ]
     }

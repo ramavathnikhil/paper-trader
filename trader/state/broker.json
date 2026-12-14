@@ -419,6 +419,16 @@
       "qty": "6",
       "price": 711.323333,
       "plain": "BUY 6 SPY at 711.32"
+    },
+    {
+      "at": "2026-12-14T10:50:33-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": "6",
+      "price": 708.856667,
+      "plain": "SELL 6 SPY at 708.86"
     }
   ]
 }
