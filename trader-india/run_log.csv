@@ -94,3 +94,4 @@ time_ist,step,status,detail
 2026-12-14 11:41,check,OK,close BSE stop -640; 2 open HDFCLIFE TECHM; realised -640; open 500
 2026-12-14 12:11,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open 194
 2026-12-14 12:40,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open 585
+2026-12-14 13:10,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open 72
