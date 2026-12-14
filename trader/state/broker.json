@@ -429,6 +429,16 @@
       "qty": "6",
       "price": 708.856667,
       "plain": "SELL 6 SPY at 708.86"
+    },
+    {
+      "at": "2026-12-14T11:50:46-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "10",
+      "price": 423.75,
+      "plain": "SELL 10 AMD at 423.75"
     }
   ]
 }
