@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SPY",
+  "symbol": "AIIO",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 711.15,
-  "level": 710.93,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 9.94,
+  "level": 9.85,
   "interval": "5m",
   "opening_range": {
-    "high": 710.93,
-    "low": 706.75,
+    "high": 9.85,
+    "low": 8.6,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T14:51:04Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-14T15:20:42Z",
+  "reason": "the 9:50 bar closed above the range high"
 }

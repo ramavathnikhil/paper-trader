@@ -1,11 +1,12 @@
 {
-  "as_of": "2026-12-11T15:51:23Z",
+  "as_of": "2026-12-14T15:20:43Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
     "SPWR": 9.215,
     "QQQ": 638.43,
-    "META": 676.59
+    "META": 676.59,
+    "AIIO": 8.935
   },
   "detail": {
     "SPWR": {
@@ -25,6 +26,12 @@
       "time": "2026-12-11T15:51:20Z",
       "source": "yahoo",
       "fetched": "2026-12-11T15:51:23Z"
+    },
+    "AIIO": {
+      "prev_close": 10.63,
+      "time": "2026-12-14T15:19:45Z",
+      "source": "yahoo",
+      "fetched": "2026-12-14T15:20:43Z"
     }
   }
 }
