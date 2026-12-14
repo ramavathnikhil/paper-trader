@@ -91,3 +91,4 @@ time_ist,step,status,detail
 2026-12-14 10:10,check,OK,open TECHM; skip BAJAJ-AUTO TATASTEEL; 3/3 trades used
 2026-12-14 10:40,check,OK,exit-only; 3 open HDFCLIFE BSE TECHM; open 444
 2026-12-14 11:11,check,OK,exit-only; 3 open HDFCLIFE BSE TECHM; open 723
+2026-12-14 11:41,check,OK,close BSE stop -640; 2 open HDFCLIFE TECHM; realised -640; open 500
