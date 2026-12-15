@@ -32,3 +32,4 @@ date_ist,ticker,setup,side,signal_entry,my_fill,stop,target,exit_price,exit_reas
 2026-12-14 20:20,AMD,orb 15m,buy,432.81,433.94,423.94,451.83,423.75,stop 11:34 ET,10,-101.89,-1.02,92.18,-9392,"PASS; stop tightened 423.30->423.94 by fill-slippage guard (filled 433.94); risk at fill $99.99; stop slipped 423.94->423.75",11.9,53.7,-0.138,34,0.026,skip
 2026-12-14 20:21,SPY,orb 15m,buy,711.15,711.32,708.84,715.77,708.86,stop 10:48 ET,6,-14.80,-0.15,92.18,-1364,PASS (size capped by cash buffer); risk at fill $14.90; reward:risk at fill 1.79,22.9,71.8,-0.237,40,0.274,skip
 2026-12-14 20:50,AIIO,orb 15m,buy,9.94,,9.22,11.38,,not placed,0,0,0,,,"SKIPPED: last price 8.94 already below stop 9.22 (failed breakout; signal 9:55 ET seen 10:20 ET)",,,,,,n/a
+2026-12-15 23:51,AMD,orb 15m,buy,422.50,421.76,414.84,437.82,,open,13,,,,,"PASS (late entry: 15 min after 1:05 PM ET trigger); risk at fill $89.96 (no tighten needed); reward:risk at fill 2.2",2.9,21.9,0.071,34,-0.024,skip

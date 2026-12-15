@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AIIO",
+  "symbol": "AMD",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 9.94,
-  "level": 9.85,
+  "time": "1:05 PM",
+  "bar_start": "13:00",
+  "bar_index": 42,
+  "price": 422.5,
+  "level": 420.47,
   "interval": "5m",
   "opening_range": {
-    "high": 9.85,
-    "low": 8.6,
+    "high": 420.47,
+    "low": 409.22,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T15:20:42Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-15T18:20:43Z",
+  "reason": "the 13:00 bar closed above the range high"
 }
