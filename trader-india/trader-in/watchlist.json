@@ -1,8 +1,8 @@
 {
   "created_by": "india-scanner",
-  "created_at": "2026-12-15T04:40:48Z",
+  "created_at": "2026-12-15T05:10:41Z",
   "mode": "orb",
-  "as_of": "2026-12-15 10:10 IST",
+  "as_of": "2026-12-15 10:40 IST",
   "universe": 50,
   "scanned": 50,
   "failed": 0,
@@ -16,5 +16,32 @@
     "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
-  "hits": []
+  "hits": [
+    {
+      "symbol": "APOLLOHOSP",
+      "exchange": "NSE",
+      "setups": [
+        "orb"
+      ],
+      "price": 9550.0,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 11,
+      "or_high": 9547.0,
+      "or_low": 9454.0,
+      "pct_over": 0.03,
+      "band": null,
+      "prev_close": 9440.0,
+      "upper_circuit": null,
+      "lower_circuit": null,
+      "near_upper_circuit": false,
+      "series": "EQ",
+      "cas": true,
+      "session_close": "15:15",
+      "square_off": "15:12",
+      "flat_by_default": "15:00",
+      "no_entries_after_default": "14:45",
+      "source": "yahoo"
+    }
+  ]
 }

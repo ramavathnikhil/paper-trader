@@ -103,3 +103,4 @@ time_ist,step,status,detail
 2026-12-15 09:25,setup,OK,NSE open; 0 open; entry check 09:40; close-out 15:05
 2026-12-15 09:40,check,OK,no breakouts; 0 open; 0/3 trades
 2026-12-15 10:11,check,OK,no breakouts; 0 open; 0/3 trades
+2026-12-15 10:41,check,OK,skip APOLLOHOSP; 0 open; 0/3 trades

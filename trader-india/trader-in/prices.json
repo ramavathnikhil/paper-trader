@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T04:40:52Z",
+  "as_of": "2026-12-15T05:10:56Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -19,7 +19,7 @@
     "MARUTI": 13595.0,
     "SHRIRAMFIN": 919.65,
     "MAXHEALTH": 1084.1,
-    "APOLLOHOSP": 9211.5,
+    "APOLLOHOSP": 9612.5,
     "TATACONSUM": 1124.6,
     "GRASIM": 3050.0,
     "JSWSTEEL": 1325.1,
@@ -143,10 +143,10 @@
     },
     "APOLLOHOSP": {
       "exchange": "NSE",
-      "prev_close": 9108.0,
-      "time": "2026-12-03T06:59:21Z",
+      "prev_close": 9440.0,
+      "time": "2026-12-15T05:10:55Z",
       "source": "yahoo",
-      "fetched": "2026-12-03T06:59:22Z"
+      "fetched": "2026-12-15T05:10:56Z"
     },
     "TATACONSUM": {
       "exchange": "NSE",

@@ -78,3 +78,4 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-14 10:10,BAJAJ-AUTO,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 10407.00 below level 10424.00
 2026-12-14 10:10,TATASTEEL,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 161.97 below level 162.64
 2026-12-14 10:10,TECHM,orb 15m,buy,959.5,9:45 AM,960.65,10:10,952.25,974.0,15:00,78,953.95,15:05,flat-by 15:00,-522.60,53.25,-575.85,-0.576,16.2,52.4,-0.026,-0.12,31,0.083,skip,closed,auto paper
+2026-12-15 10:41,APOLLOHOSP,orb 15m,buy,9550.0,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER: R:R 0.33 at 9612.50
