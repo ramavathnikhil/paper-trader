@@ -100,3 +100,4 @@ time_ist,step,status,detail
 2026-12-14 14:40,check,OK,exit-only; 2 open HDFCLIFE TECHM; realised -640; open -245
 2026-12-14 15:05,closeout,OK,close HDFCLIFE flat-by +164; close TECHM flat-by -576; 0 open
 2026-12-14 15:05,summary,OK,3 trades 1 win; net -1051.71
+2026-12-15 09:25,setup,OK,NSE open; 0 open; entry check 09:40; close-out 15:05
