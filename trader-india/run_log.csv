@@ -110,3 +110,4 @@ time_ist,step,status,detail
 2026-12-15 12:10,check,OK,exit-only; 2 open TCS BAJAJ-AUTO; realised 654; open 1316
 2026-12-15 12:40,check,OK,exit-only; 2 open TCS BAJAJ-AUTO; realised 654; open 1631
 2026-12-15 13:10,check,OK,exit-only; 2 open TCS BAJAJ-AUTO; realised 654; open 1679
+2026-12-15 13:40,check,OK,close BAJAJ-AUTO target +1178; 1 open TCS; realised 1832; open 224
