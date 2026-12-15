@@ -109,3 +109,4 @@ time_ist,step,status,detail
 2026-12-15 11:40,check,OK,close EICHERMOT target +654; 2 open TCS BAJAJ-AUTO; realised 654; open 955
 2026-12-15 12:10,check,OK,exit-only; 2 open TCS BAJAJ-AUTO; realised 654; open 1316
 2026-12-15 12:40,check,OK,exit-only; 2 open TCS BAJAJ-AUTO; realised 654; open 1631
+2026-12-15 13:10,check,OK,exit-only; 2 open TCS BAJAJ-AUTO; realised 654; open 1679
