@@ -113,3 +113,5 @@ time_ist,step,status,detail
 2026-12-15 13:40,check,OK,close BAJAJ-AUTO target +1178; 1 open TCS; realised 1832; open 224
 2026-12-15 14:10,check,OK,exit-only; 1 open TCS; realised 1832; open 137
 2026-12-15 14:40,check,OK,exit-only; 1 open TCS; realised 1832; open -17
+2026-12-15 15:05,closeout,OK,close TCS flat-by -322; 0 open
+2026-12-15 15:05,summary,OK,3 trades 2 wins; net 1509.19
