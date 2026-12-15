@@ -153,3 +153,4 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-14,02:30,summary,night summary,2 trades,1200,300,usdinr 92.18
 2026-12-15,23:51,entry,scan+entry+exit+timemachine+budget+risk,AMD,4500,1125,check 13:20 ET
 2026-12-15,02:21,close-out,close-out,AMD,600,150,AMD closed
+2026-12-15,02:31,summary,night summary,1 trade,700,175,usdinr 92.18 carried over
