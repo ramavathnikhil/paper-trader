@@ -122,3 +122,4 @@ time_ist,time_et,step,status,detail
 2026-12-15 02:21,2026-12-14 15:51,close-out,OK,nothing to close; account flat; day -116.69 (matches broker equity)
 2026-12-15 02:31,2026-12-14 16:01,summary,OK,2 trades; 0 wins; -116.69 USD; account flat; usdinr 92.18
 2026-12-15 18:50,2026-12-15 08:20,setup,OK,cloud setup; paper account flat; daily hit MSFT (oversold); movers list stale pre-market, only RPGL >= $5; 14 runs booked
+2026-12-15 20:21,2026-12-15 09:51,entry,OK,no breakout yet; 0 of 3 used; account flat; day 0
