@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-15T05:10:56Z",
+  "as_of": "2026-12-15T05:41:15Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
-    "EICHERMOT": 8218.5,
+    "EICHERMOT": 8388.0,
     "COALINDIA": 391.25,
     "BSE": 4100.5,
     "KOTAKBANK": 515.9,
@@ -31,17 +31,18 @@
     "BEL": 420.0,
     "HCLTECH": 1549.2,
     "ETERNAL": 408.4,
-    "BAJAJ-AUTO": 10295.0,
+    "BAJAJ-AUTO": 10688.0,
     "BHARTIARTL": 2005.5,
-    "TECHM": 960.65
+    "TECHM": 960.65,
+    "TCS": 2649.2
   },
   "detail": {
     "EICHERMOT": {
       "exchange": "NSE",
-      "prev_close": 8070.0,
-      "time": "2026-12-01T05:41:53Z",
+      "prev_close": 8328.0,
+      "time": "2026-12-15T05:41:07Z",
       "source": "yahoo",
-      "fetched": "2026-12-01T05:41:57Z"
+      "fetched": "2026-12-15T05:41:08Z"
     },
     "COALINDIA": {
       "exchange": "NSE",
@@ -227,10 +228,10 @@
     },
     "BAJAJ-AUTO": {
       "exchange": "NSE",
-      "prev_close": 10225.0,
-      "time": "2026-12-11T04:10:52Z",
+      "prev_close": 10633.0,
+      "time": "2026-12-15T05:41:13Z",
       "source": "yahoo",
-      "fetched": "2026-12-11T04:10:55Z"
+      "fetched": "2026-12-15T05:41:15Z"
     },
     "BHARTIARTL": {
       "exchange": "NSE",
@@ -245,6 +246,13 @@
       "time": "2026-12-14T04:40:45Z",
       "source": "yahoo",
       "fetched": "2026-12-14T04:40:52Z"
+    },
+    "TCS": {
+      "exchange": "NSE",
+      "prev_close": 2614.5,
+      "time": "2026-12-15T05:41:10Z",
+      "source": "yahoo",
+      "fetched": "2026-12-15T05:41:12Z"
     }
   }
 }
