@@ -115,3 +115,4 @@ time_ist,step,status,detail
 2026-12-15 14:40,check,OK,exit-only; 1 open TCS; realised 1832; open -17
 2026-12-15 15:05,closeout,OK,close TCS flat-by -322; 0 open
 2026-12-15 15:05,summary,OK,3 trades 2 wins; net 1509.19
+2026-12-16 09:25,setup,OK,first check 09:40; close-out 15:05 booked
