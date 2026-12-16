@@ -121,3 +121,4 @@ time_ist,step,status,detail
 2026-12-16 10:42,check,OK,exit-only; 3 open JSWSTEEL TATASTEEL GRASIM; realised 0; open -247
 2026-12-16 11:12,check,OK,exit-only; 3 open JSWSTEEL TATASTEEL GRASIM; realised 0; open -826
 2026-12-16 11:25,guard,SKIPPED,already running (last line 11:12)
+2026-12-16 11:42,check,OK,close GRASIM stop -388; 2 open JSWSTEEL TATASTEEL; realised -388; open -758
