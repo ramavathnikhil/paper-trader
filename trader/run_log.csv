@@ -141,4 +141,4 @@ time_ist,time_et,step,status,detail
 2026-12-16 20:52,2026-12-16 10:22,entry,OK,trade AAPL; trade META; 2 of 3 trades used; both brackets live
 2026-12-16 21:21,2026-12-16 10:51,entry,OK,AAPL stopped 10:31 (-42.59); META stopped 10:35 (-18.28); no new breakout; 2 of 3 used; account flat; day -60.87
 2026-12-16 21:51,2026-12-16 11:21,entry,OK,no new breakout; 2 of 3 used; account flat; day -60.87
-2026-12-16 22:22,2026-12-16 11:52,entry,OK,trade SPY; 3 of 3 trades used; remaining entry checks turned off (runbook MAX-TRADES STOP); close-out and summary still booked
+2026-12-16 22:22,2026-12-16 11:52,entry,OK,trade SPY; 3 of 3 trades used; could not cancel remaining entry checks (needs user approval); they will exit short (MAX-TRADES STOP); close-out and summary booked
