@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AMD",
+  "symbol": "META",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "status": "triggered",
-  "time": "1:05 PM",
-  "bar_start": "13:00",
-  "bar_index": 42,
-  "price": 422.5,
-  "level": 420.47,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 676.58,
+  "level": 676.5,
   "interval": "5m",
   "opening_range": {
-    "high": 420.47,
-    "low": 409.22,
+    "high": 676.5,
+    "low": 661.55,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T18:20:43Z",
-  "reason": "the 13:00 bar closed above the range high"
+  "checked_at": "2026-12-16T15:21:29Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

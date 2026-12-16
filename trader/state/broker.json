@@ -449,6 +449,36 @@
       "qty": "13",
       "price": 421.76,
       "plain": "BUY 13 AMD at 421.76"
+    },
+    {
+      "at": "2026-12-16T10:20:52-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "13",
+      "price": 422.37,
+      "plain": "SELL 13 AMD at 422.37"
+    },
+    {
+      "at": "2026-12-16T10:21:29-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": "22",
+      "price": 326.93,
+      "plain": "BUY 22 AAPL at 326.93"
+    },
+    {
+      "at": "2026-12-16T10:21:59-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "META",
+      "side": "buy",
+      "qty": "2",
+      "price": 677.94,
+      "plain": "BUY 2 META at 677.94"
     }
   ]
 }

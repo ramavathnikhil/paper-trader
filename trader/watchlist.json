@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-16T14:50:25Z",
+  "created_at": "2026-12-16T15:20:40Z",
   "mode": "orb",
-  "as_of": "2026-12-16 09:50 ET",
+  "as_of": "2026-12-16 10:20 ET",
   "universe": 13,
-  "scanned": 10,
+  "scanned": 9,
   "failed": 0,
   "unconfirmed": 0,
   "source": "yahoo",
@@ -15,5 +15,32 @@
     "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
-  "hits": []
+  "hits": [
+    {
+      "symbol": "AAPL",
+      "setups": [
+        "orb"
+      ],
+      "price": 326.68,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 326.65,
+      "or_low": 323.2,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "orb"
+      ],
+      "price": 676.58,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 676.5,
+      "or_low": 661.55,
+      "pct_over": 0.01
+    }
+  ]
 }
