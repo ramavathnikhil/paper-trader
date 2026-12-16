@@ -125,3 +125,4 @@ time_ist,step,status,detail
 2026-12-16 12:12,check,OK,exit-only; 2 open JSWSTEEL TATASTEEL; realised -388; open -965
 2026-12-16 12:42,check,OK,exit-only; 2 open JSWSTEEL TATASTEEL; realised -388; open -1129
 2026-12-16 13:12,check,OK,exit-only; 2 open JSWSTEEL TATASTEEL; realised -388; open -954
+2026-12-16 13:42,check,OK,exit-only; 2 open JSWSTEEL TATASTEEL; realised -388; open -961
