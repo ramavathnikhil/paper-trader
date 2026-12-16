@@ -479,6 +479,26 @@
       "qty": "2",
       "price": 677.94,
       "plain": "BUY 2 META at 677.94"
+    },
+    {
+      "at": "2026-12-16T10:50:46-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": "22",
+      "price": 324.99,
+      "plain": "SELL 22 AAPL at 324.99"
+    },
+    {
+      "at": "2026-12-16T10:50:46-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "META",
+      "side": "sell",
+      "qty": "2",
+      "price": 668.8,
+      "plain": "SELL 2 META at 668.80"
     }
   ]
 }

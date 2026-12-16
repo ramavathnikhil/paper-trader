@@ -139,3 +139,4 @@ time_ist,time_et,step,status,detail
 2026-12-16 18:47,2026-12-16 08:17,setup,OK,cloud setup; paper account flat; daily hit MSFT (oversold); movers list stale pre-market (prior session): FIV NWGL MCA BYND XNDX; 14 runs booked; add_repo tool unavailable so existing clone used
 2026-12-16 20:21,2026-12-16 09:51,entry,OK,no breakout; 10 of 13 charts usable; 0 of 3 used; account flat; day 0
 2026-12-16 20:52,2026-12-16 10:22,entry,OK,trade AAPL; trade META; 2 of 3 trades used; both brackets live
+2026-12-16 21:21,2026-12-16 10:51,entry,OK,AAPL stopped 10:31 (-42.59); META stopped 10:35 (-18.28); no new breakout; 2 of 3 used; account flat; day -60.87
