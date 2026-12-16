@@ -1,17 +1,4 @@
 {
-  "cash": 3094.99,
-  "positions": [
-    {
-      "ticker": "SPY",
-      "shares": 10.0,
-      "lots": [
-        {
-          "id": "SPY-1",
-          "date": "2026-12-16",
-          "shares": 10.0,
-          "cost": 6921.7
-        }
-      ]
-    }
-  ]
+  "cash": 10046.09,
+  "positions": []
 }
