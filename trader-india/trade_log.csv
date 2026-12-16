@@ -83,3 +83,7 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-15 11:11,TCS,orb 15m,buy,2647.0,10:50 AM,2649.20,11:11,2622.0,2697.0,15:00,28,2639.80,15:05,flat-by 15:00,-263.20,59.16,-322.36,-0.322,3.8,35.4,-0.109,-0.193,33,-0.219,skip,closed,auto paper
 2026-12-15 11:11,BAJAJ-AUTO,orb 15m,buy,10706.0,11:00 AM,10688.00,11:11,10627.0,10864.0,15:00,7,10864.00,13:10,target,1232.00,53.95,1178.05,1.178,7.3,48.2,-0.173,-0.271,29,0.29,skip,closed,auto paper
 2026-12-15 11:11,HINDALCO,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,trade limit: 3/3 used
+2026-12-16 09:40,ETERNAL,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 412.30 below level 412.45
+2026-12-16 09:40,JIOFIN,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 212.70 below level 213.31
+2026-12-16 09:40,TATACONSUM,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1149.40 below level 1150.40
+2026-12-16 09:40,NESTLEIND,orb 15m,buy,1290.1,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER: R:R 0.30 at 1297.00
