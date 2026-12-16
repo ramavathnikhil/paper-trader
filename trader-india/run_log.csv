@@ -119,3 +119,4 @@ time_ist,step,status,detail
 2026-12-16 09:40,check,OK,skip ETERNAL JIOFIN TATACONSUM NESTLEIND; 0 open; 0/3 trades
 2026-12-16 10:11,check,OK,open JSWSTEEL TATASTEEL GRASIM; 3/3 trades used
 2026-12-16 10:42,check,OK,exit-only; 3 open JSWSTEEL TATASTEEL GRASIM; realised 0; open -247
+2026-12-16 11:12,check,OK,exit-only; 3 open JSWSTEEL TATASTEEL GRASIM; realised 0; open -826
