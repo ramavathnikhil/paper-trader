@@ -148,3 +148,4 @@ time_ist,time_et,step,status,detail
 2026-12-17 00:21,2026-12-16 13:51,entry,OK,SPY target hit 13:46 ET (+29.39); 3 of 3 used; account flat; day -31.48
 2026-12-17 00:50,2026-12-16 14:20,entry,SKIPPED,3 of 3 trades used; account flat; day -31.48
 2026-12-17 01:20,2026-12-16 14:50,entry,SKIPPED,3 of 3 trades used; account flat; day -31.48
+2026-12-17 01:50,2026-12-16 15:20,entry,SKIPPED,last check; 3 of 3 trades used; account flat; day -31.48
