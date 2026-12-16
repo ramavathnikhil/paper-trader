@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T04:10:48Z",
+  "as_of": "2026-12-16T04:41:08Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -21,8 +21,8 @@
     "MAXHEALTH": 1084.1,
     "APOLLOHOSP": 9612.5,
     "TATACONSUM": 1124.6,
-    "GRASIM": 3050.0,
-    "JSWSTEEL": 1325.1,
+    "GRASIM": 3156.9,
+    "JSWSTEEL": 1325.0,
     "BAJFINANCE": 1102.0,
     "HDFCLIFE": 598.25,
     "ICICIBANK": 1667.8,
@@ -35,7 +35,8 @@
     "BHARTIARTL": 2005.5,
     "TECHM": 960.65,
     "TCS": 2649.2,
-    "NESTLEIND": 1297.0
+    "NESTLEIND": 1297.0,
+    "TATASTEEL": 162.79
   },
   "detail": {
     "EICHERMOT": {
@@ -159,17 +160,17 @@
     },
     "GRASIM": {
       "exchange": "NSE",
-      "prev_close": 3026.0,
-      "time": "2026-12-07T04:11:19Z",
+      "prev_close": 3144.7,
+      "time": "2026-12-16T04:41:05Z",
       "source": "yahoo",
-      "fetched": "2026-12-07T04:11:23Z"
+      "fetched": "2026-12-16T04:41:08Z"
     },
     "JSWSTEEL": {
       "exchange": "NSE",
-      "prev_close": 1303.6,
-      "time": "2026-12-07T04:11:27Z",
+      "prev_close": 1302.5,
+      "time": "2026-12-16T04:40:56Z",
       "source": "yahoo",
-      "fetched": "2026-12-07T04:11:28Z"
+      "fetched": "2026-12-16T04:41:02Z"
     },
     "BAJFINANCE": {
       "exchange": "NSE",
@@ -261,6 +262,13 @@
       "time": "2026-12-16T04:10:46Z",
       "source": "yahoo",
       "fetched": "2026-12-16T04:10:48Z"
+    },
+    "TATASTEEL": {
+      "exchange": "NSE",
+      "prev_close": 160.0,
+      "time": "2026-12-16T04:41:04Z",
+      "source": "yahoo",
+      "fetched": "2026-12-16T04:41:05Z"
     }
   }
 }

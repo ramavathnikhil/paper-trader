@@ -117,3 +117,4 @@ time_ist,step,status,detail
 2026-12-15 15:05,summary,OK,3 trades 2 wins; net 1509.19
 2026-12-16 09:25,setup,OK,first check 09:40; close-out 15:05 booked
 2026-12-16 09:40,check,OK,skip ETERNAL JIOFIN TATACONSUM NESTLEIND; 0 open; 0/3 trades
+2026-12-16 10:11,check,OK,open JSWSTEEL TATASTEEL GRASIM; 3/3 trades used
