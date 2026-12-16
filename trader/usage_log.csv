@@ -161,3 +161,4 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-16,22:22,entry,scan+entry+exit+timemachine+budget+risk,SPY,4500,1125,check 11:50 ET
 2026-12-17,00:21,entry,exit record,SPY,900,225,target hit
 2026-12-17,02:21,close-out,close-out,0,500,125,already flat
+2026-12-17,02:31,summary,night summary,3 trades,900,225,usdinr 92.10
