@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-16T16:20:40Z",
+  "created_at": "2026-12-16T16:50:37Z",
   "mode": "orb",
-  "as_of": "2026-12-16 11:20 ET",
+  "as_of": "2026-12-16 11:50 ET",
   "universe": 13,
   "scanned": 9,
   "failed": 0,
@@ -41,6 +41,19 @@
       "or_high": 676.5,
       "or_low": 661.55,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "SPY",
+      "setups": [
+        "orb"
+      ],
+      "price": 692.74,
+      "at": "11:50 AM",
+      "bar_start": "11:45",
+      "bar_index": 27,
+      "or_high": 692.39,
+      "or_low": 690.83,
+      "pct_over": 0.05
     }
   ]
 }

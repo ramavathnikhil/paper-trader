@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "META",
+  "symbol": "SPY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-16",
   "status": "triggered",
-  "time": "10:20 AM",
-  "bar_start": "10:15",
-  "bar_index": 9,
-  "price": 676.58,
-  "level": 676.5,
+  "time": "11:50 AM",
+  "bar_start": "11:45",
+  "bar_index": 27,
+  "price": 692.74,
+  "level": 692.39,
   "interval": "5m",
   "opening_range": {
-    "high": 676.5,
-    "low": 661.55,
+    "high": 692.39,
+    "low": 690.83,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-16T15:21:29Z",
-  "reason": "the 10:15 bar closed above the range high"
+  "checked_at": "2026-12-16T16:50:44Z",
+  "reason": "the 11:45 bar closed above the range high"
 }

@@ -499,6 +499,16 @@
       "qty": "2",
       "price": 668.8,
       "plain": "SELL 2 META at 668.80"
+    },
+    {
+      "at": "2026-12-16T11:51:26-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": "10",
+      "price": 692.17,
+      "plain": "BUY 10 SPY at 692.17"
     }
   ]
 }
