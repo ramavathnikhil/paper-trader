@@ -88,5 +88,5 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-16 09:40,TATACONSUM,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1149.40 below level 1150.40
 2026-12-16 09:40,NESTLEIND,orb 15m,buy,1290.1,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER: R:R 0.30 at 1297.00
 2026-12-16 10:11,JSWSTEEL,orb 15m,buy,1326.8,9:55 AM,1325.00,10:11,1311.6,1357.2,15:00,56,1311.60,13:45,stop,-750.40,66.86,-817.26,-0.817,2.1,28.2,-0.071,-0.15,38,-0.177,skip,closed,auto paper
-2026-12-16 10:11,TATASTEEL,orb 15m,buy,162.27,9:55 AM,162.79,10:11,160.95,164.91,15:00,460,,,,,54.99,,,12.4,53.4,-0.153,-0.244,37,0.017,skip,open,auto paper
+2026-12-16 10:11,TATASTEEL,orb 15m,buy,162.27,9:55 AM,162.79,10:11,160.95,164.91,15:00,460,161.86,15:05,flat-by 15:00,-427.80,54.99,-482.79,-0.483,12.4,53.4,-0.153,-0.244,37,0.017,skip,closed,auto paper
 2026-12-16 10:11,GRASIM,orb 15m,buy,3157.5,10:00 AM,3156.90,10:11,3141.9,3188.7,15:00,23,3141.90,11:35,stop,-345.00,42.56,-387.56,-0.388,20.3,67.5,-0.209,-0.327,36,0.077,skip,closed,auto paper

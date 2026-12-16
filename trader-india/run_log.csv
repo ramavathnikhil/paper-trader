@@ -128,3 +128,5 @@ time_ist,step,status,detail
 2026-12-16 13:42,check,OK,exit-only; 2 open JSWSTEEL TATASTEEL; realised -388; open -961
 2026-12-16 14:12,check,OK,close JSWSTEEL stop -817; 1 open TATASTEEL; realised -1205; open -446
 2026-12-16 14:42,check,OK,exit-only;  realised net ₹-1205; open ₹-465
+2026-12-16 15:05,closeout,OK,close TATASTEEL flat-by -483; 0 open
+2026-12-16 15:05,summary,OK,3 trades 0 wins; net -1687.61
