@@ -1,27 +1,19 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-16T13:15:53Z",
-  "mode": "daily",
-  "as_of": "2026-12-14 close",
-  "universe": 8,
-  "scanned": 8,
+  "created_at": "2026-12-16T14:50:25Z",
+  "mode": "orb",
+  "as_of": "2026-12-16 09:50 ET",
+  "universe": 13,
+  "scanned": 10,
   "failed": 0,
+  "unconfirmed": 0,
   "source": "yahoo",
+  "or_minutes": 15,
+  "interval": "5m",
   "filters": {
     "min_price": 5.0,
-    "min_volume": 1000000
+    "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
-  "hits": [
-    {
-      "symbol": "MSFT",
-      "setups": [
-        "oversold"
-      ],
-      "price": 428.19,
-      "close_date": "2026-12-14",
-      "rsi": 29.2,
-      "volume": 30524685
-    }
-  ]
+  "hits": []
 }
