@@ -136,3 +136,4 @@ time_ist,step,status,detail
 2026-12-17 10:41,check,OK,open TECHM; 3/3 trades; hold KOTAKBANK SBIN; positions ~199% of capital
 2026-12-17 11:10,check,OK,close KOTAKBANK stop -427; exit-only; 2 open SBIN TECHM; realised -427; open +308
 2026-12-17 11:25,guard,SKIPPED,already running (last line 11:10)
+2026-12-17 11:40,check,OK,exit-only; 2 open SBIN TECHM; realised -427; open +505
