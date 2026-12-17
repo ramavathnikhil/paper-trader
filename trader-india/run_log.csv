@@ -143,3 +143,5 @@ time_ist,step,status,detail
 2026-12-17 13:40,check,OK,exit-only; 1 open TECHM; realised +289; open -352
 2026-12-17 14:10,check,OK,exit-only; 1 open TECHM; realised +289; open -594
 2026-12-17 14:40,check,OK,exit-only; 1 open TECHM; realised +289; open -461
+2026-12-17 15:05,closeout,OK,close TECHM flat-by -647; 0 open
+2026-12-17 15:05,summary,OK,3 trades 1 wins; net -357.86
