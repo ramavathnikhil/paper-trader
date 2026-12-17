@@ -130,3 +130,4 @@ time_ist,step,status,detail
 2026-12-16 14:42,check,OK,exit-only;  realised net ₹-1205; open ₹-465
 2026-12-16 15:05,closeout,OK,close TATASTEEL flat-by -483; 0 open
 2026-12-16 15:05,summary,OK,3 trades 0 wins; net -1687.61
+2026-12-17 09:25,setup,OK,setup OK; 0 open; checks from 09:40; close-out 15:05
