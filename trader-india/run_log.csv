@@ -131,3 +131,4 @@ time_ist,step,status,detail
 2026-12-16 15:05,closeout,OK,close TATASTEEL flat-by -483; 0 open
 2026-12-16 15:05,summary,OK,3 trades 0 wins; net -1687.61
 2026-12-17 09:25,setup,OK,setup OK; 0 open; checks from 09:40; close-out 15:05
+2026-12-17 09:41,check,OK,open KOTAKBANK SBIN; skip COALINDIA; note: 2 positions ~149% of capital
