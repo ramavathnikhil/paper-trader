@@ -154,3 +154,4 @@ time_ist,time_et,step,status,detail
 2026-12-17 18:45,2026-12-17 08:15,setup,OK,cloud setup; paper account flat; daily hits NVDA AMD MSFT (all core); movers list stale pre-market (prior session): WLDSW MB GVAI FBYD JBLG; booking 14 runs; add_repo tool unavailable so existing clone used
 2026-12-17 20:25,2026-12-17 09:55,entry,OK,trade AMD; trade GVAI; trade MB; 3 of 3 trades used; all brackets live; META NVDA QQQ SPY TSLA also broke out (not taken: max trades)
 2026-12-17 20:51,2026-12-17 10:21,entry,OK,MB stopped 9:57 (-43.52); GVAI stopped 10:19 @5.50 (-170.10; over $100 risk from stop slippage); AMD open +26; 3 of 3 used; day realised -213.62
+2026-12-17 21:21,2026-12-17 10:51,entry,SKIPPED,3 of 3 trades used; AMD open +30 (stop 479.86 and target 499.55 live); day realised -213.62

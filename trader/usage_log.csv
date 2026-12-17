@@ -165,3 +165,4 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-17,18:45,setup,guard+daily scan+movers,3 daily hits,9000,2250,cloud setup
 2026-12-17,20:25,entry,scan+entry+exit+timemachine+budget+risk,AMD GVAI MB,48000,12000,check 9:50 ET (includes reading skill files)
 2026-12-17,20:51,entry,exit record,MB GVAI,9000,2250,max trades used
+2026-12-17,21:21,entry,exit record,AMD,2500,625,max trades used
