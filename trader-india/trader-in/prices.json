@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T04:11:03Z",
+  "as_of": "2026-12-17T04:41:03Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -18,7 +18,7 @@
     "M&M": 3427.1,
     "MARUTI": 13595.0,
     "SHRIRAMFIN": 919.65,
-    "MAXHEALTH": 1084.1,
+    "MAXHEALTH": 1123.2,
     "APOLLOHOSP": 9612.5,
     "TATACONSUM": 1124.6,
     "GRASIM": 3156.9,
@@ -139,10 +139,10 @@
     },
     "MAXHEALTH": {
       "exchange": "NSE",
-      "prev_close": 1048.0,
-      "time": "2026-12-03T06:59:16Z",
+      "prev_close": 1106.5,
+      "time": "2026-12-17T04:40:58Z",
       "source": "yahoo",
-      "fetched": "2026-12-03T06:59:18Z"
+      "fetched": "2026-12-17T04:41:03Z"
     },
     "APOLLOHOSP": {
       "exchange": "NSE",

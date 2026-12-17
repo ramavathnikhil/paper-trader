@@ -132,3 +132,4 @@ time_ist,step,status,detail
 2026-12-16 15:05,summary,OK,3 trades 0 wins; net -1687.61
 2026-12-17 09:25,setup,OK,setup OK; 0 open; checks from 09:40; close-out 15:05
 2026-12-17 09:41,check,OK,open KOTAKBANK SBIN; skip COALINDIA; note: 2 positions ~149% of capital
+2026-12-17 10:11,check,OK,hold KOTAKBANK SBIN; skip TCS AXISBANK ICICIBANK MAXHEALTH

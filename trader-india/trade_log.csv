@@ -93,3 +93,7 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-17 09:40,COALINDIA,orb 15m,buy,385.4,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 385.30 below range high 385.35
 2026-12-17 09:41,KOTAKBANK,orb 15m,buy,520.65,9:40 AM,521.25,09:41,518.55,524.85,15:00,143,,,,,40.42,,,40.5,56.4,0.262,0.128,36,0.222,take,open,auto paper
 2026-12-17 09:41,SBIN,orb 15m,buy,1080.4,9:40 AM,1080.00,09:41,1075.1,1091.0,15:00,69,,,,,43.60,,,23.7,65.2,-0.116,-0.235,32,0.075,skip,open,auto paper
+2026-12-17 10:11,TCS,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2539.90 below level 2551.00
+2026-12-17 10:11,AXISBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1436.10 below level 1439.80
+2026-12-17 10:11,ICICIBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1641.10 below level 1643.90
+2026-12-17 10:11,MAXHEALTH,orb 15m,buy,1117.9,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER: R:R 0.43 at 1123.20
