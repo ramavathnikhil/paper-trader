@@ -1,5 +1,5 @@
 {
-  "cash": 1005.97,
+  "cash": 3014.47,
   "positions": [
     {
       "ticker": "AMD",
@@ -10,30 +10,6 @@
           "date": "2026-12-17",
           "shares": 14.0,
           "cost": 6818.0
-        }
-      ]
-    },
-    {
-      "ticker": "GVAI",
-      "shares": 243.0,
-      "lots": [
-        {
-          "id": "GVAI-1",
-          "date": "2026-12-17",
-          "shares": 243.0,
-          "cost": 1506.6
-        }
-      ]
-    },
-    {
-      "ticker": "MB",
-      "shares": 128.0,
-      "lots": [
-        {
-          "id": "MB-1",
-          "date": "2026-12-17",
-          "shares": 128.0,
-          "cost": 715.52
         }
       ]
     }
