@@ -162,3 +162,4 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-17,00:21,entry,exit record,SPY,900,225,target hit
 2026-12-17,02:21,close-out,close-out,0,500,125,already flat
 2026-12-17,02:31,summary,night summary,3 trades,900,225,usdinr 92.10
+2026-12-17,18:45,setup,guard+daily scan+movers,3 daily hits,9000,2250,cloud setup
