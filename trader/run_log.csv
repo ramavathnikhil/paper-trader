@@ -164,3 +164,4 @@ time_ist,time_et,step,status,detail
 2026-12-18 00:50,2026-12-17 14:20,entry,SKIPPED,3 of 3 trades used; account flat; day -36.35
 2026-12-18 01:20,2026-12-17 14:50,entry,SKIPPED,3 of 3 trades used; account flat; day -36.35
 2026-12-18 01:50,2026-12-17 15:20,entry,SKIPPED,last check; 3 of 3 trades used; account flat; day -36.35
+2026-12-18 02:20,2026-12-17 15:50,close-out,OK,nothing to close; account flat; no open orders; day -36.35 (matches broker equity)
