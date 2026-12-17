@@ -152,3 +152,4 @@ time_ist,time_et,step,status,detail
 2026-12-17 02:21,2026-12-16 15:51,close-out,OK,nothing to close; account flat; day -31.48 (matches broker equity)
 2026-12-17 02:31,2026-12-16 16:01,summary,OK,3 trades; 1 win; -31.48 USD; account flat (equity matches broker); usdinr 92.10 (FXStreet 2026-12-14; no newer rate found)
 2026-12-17 18:45,2026-12-17 08:15,setup,OK,cloud setup; paper account flat; daily hits NVDA AMD MSFT (all core); movers list stale pre-market (prior session): WLDSW MB GVAI FBYD JBLG; booking 14 runs; add_repo tool unavailable so existing clone used
+2026-12-17 20:25,2026-12-17 09:55,entry,OK,trade AMD; trade GVAI; trade MB; 3 of 3 trades used; all brackets live; META NVDA QQQ SPY TSLA also broke out (not taken: max trades)

@@ -163,3 +163,4 @@ date_ist,time_ist,step,skill,symbols,output_chars,approx_tokens,notes
 2026-12-17,02:21,close-out,close-out,0,500,125,already flat
 2026-12-17,02:31,summary,night summary,3 trades,900,225,usdinr 92.10
 2026-12-17,18:45,setup,guard+daily scan+movers,3 daily hits,9000,2250,cloud setup
+2026-12-17,20:25,entry,scan+entry+exit+timemachine+budget+risk,AMD GVAI MB,48000,12000,check 9:50 ET (includes reading skill files)

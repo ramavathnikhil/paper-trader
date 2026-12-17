@@ -1,37 +1,40 @@
 {
-  "date": "2026-12-16",
-  "now_new_york": "2026-12-16 11:50",
+  "date": "2026-12-17",
+  "now_new_york": "2026-12-17 09:52",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "SPY",
+      "symbol": "MB",
       "side": "buy",
       "kind": "entry",
-      "amount": "10 shares",
-      "value_usd": 6927.4,
-      "entry_ref": 692.74,
+      "amount": "128 shares",
+      "value_usd": 716.8,
+      "entry_ref": 5.6,
       "entry_ref_from": "plan",
-      "stop": 691.61,
-      "target": 695.0,
-      "risk_per_share": 1.13,
-      "max_loss": 11.3,
+      "stop": 5.27,
+      "target": 6.26,
+      "risk_per_share": 0.33,
+      "max_loss": 42.24,
       "reward_risk": 2.0,
-      "fingerprint": "1034b7d7462ab9ab",
+      "fingerprint": "1ae05b45bfffbd92",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 692.74 (the plan's entry), stop 691.61, target 695.00: risk 1.13 a share",
-        "max loss $11.30 (limit $100), reward:risk 2.00 (min 1)",
+        "entry 5.60 (the plan's entry), stop 5.27, target 6.26: risk 0.33 a share",
+        "max loss $42.24 (limit $100), reward:risk 2.00 (min 1)",
         "today before this: 0 of 3 trades, $0 of $300 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
-  "warnings": [],
-  "cash_after": 3089.29,
+  "warnings": [
+    "no price for AMD: valued at its cost basis $6,818",
+    "no price for GVAI: valued at its cost basis $1,506.60"
+  ],
+  "cash_after": 1004.69,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
@@ -39,6 +42,6 @@
     "day_trades_5d": null
   },
   "prices_as_of": "2026-12-14T15:20:43Z",
-  "checked_at": "2026-12-16T16:50:46Z",
+  "checked_at": "2026-12-17T14:52:29Z",
   "orders_file": "trader/orders.json"
 }
