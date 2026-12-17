@@ -137,3 +137,4 @@ time_ist,step,status,detail
 2026-12-17 11:10,check,OK,close KOTAKBANK stop -427; exit-only; 2 open SBIN TECHM; realised -427; open +308
 2026-12-17 11:25,guard,SKIPPED,already running (last line 11:10)
 2026-12-17 11:40,check,OK,exit-only; 2 open SBIN TECHM; realised -427; open +505
+2026-12-17 12:11,check,OK,close SBIN target +715; 1 open TECHM; realised +289; open -117
