@@ -140,3 +140,4 @@ time_ist,step,status,detail
 2026-12-17 12:11,check,OK,close SBIN target +715; 1 open TECHM; realised +289; open -117
 2026-12-17 12:40,check,OK,exit-only; 1 open TECHM; realised +289; open -178
 2026-12-17 13:10,check,OK,exit-only; 1 open TECHM; realised +289; open -74
+2026-12-17 13:40,check,OK,exit-only; 1 open TECHM; realised +289; open -352
