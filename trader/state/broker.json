@@ -569,6 +569,16 @@
       "qty": "243",
       "price": 5.5,
       "plain": "SELL 243 GVAI at 5.50"
+    },
+    {
+      "at": "2026-12-17T13:20:41-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "14",
+      "price": 499.662143,
+      "plain": "SELL 14 AMD at 499.66"
     }
   ]
 }
