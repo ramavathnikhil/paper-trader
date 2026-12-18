@@ -150,3 +150,4 @@ time_ist,step,status,detail
 2026-12-18 10:12,check,OK,exit-only; close SUNPHARMA target +658; 2 open CIPLA INFY; open +255
 2026-12-18 10:43,check,OK,exit-only; 2 open CIPLA INFY; realised +658; open +482
 2026-12-18 11:14,check,OK,exit-only; close CIPLA target +665; 1 open INFY; realised +1322
+2026-12-18 11:25,backup,SKIPPED,already running
