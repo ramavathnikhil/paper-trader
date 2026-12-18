@@ -147,3 +147,4 @@ time_ist,step,status,detail
 2026-12-17 15:05,summary,OK,3 trades 1 wins; net -357.86
 2026-12-18 09:25,setup,OK,setup OK; 0 open; close-out 15:05 and first check 09:40 booked
 2026-12-18 09:41,check,OK,open CIPLA INFY SUNPHARMA; 3 trades used; TCS left (no trades)
+2026-12-18 10:12,check,OK,exit-only; close SUNPHARMA target +658; 2 open CIPLA INFY; open +255
