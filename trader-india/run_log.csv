@@ -155,3 +155,4 @@ time_ist,step,status,detail
 2026-12-18 12:16,check,OK,exit-only; 1 open INFY; realised +1322; open -67
 2026-12-18 12:47,check,OK,exit-only; 1 open INFY; realised +1322; open -13
 2026-12-18 13:18,check,OK,exit-only; 1 open INFY; realised +1322; open -194
+2026-12-18 13:49,check,OK,exit-only; 1 open INFY; realised +1322; open -268
