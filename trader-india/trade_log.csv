@@ -102,3 +102,6 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-17 10:41,CIPLA,orb 15m,buy,1516.7,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,"NOORDER No order: reward:risk 0.22 (target 1527.50, entry 1524.60, stop 1511.30) is under "
 2026-12-17 10:41,TRENT,orb 15m,buy,3190.0,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER size.py: the target 3230.40 is not above the entry 3236.00: the move has already h
 2026-12-17 10:41,TECHM,orb 15m,buy,945.45,10:20 AM,949.05,10:41,931.25,973.85,15:00,53,937.85,15:05,flat-by 15:00,-593.60,53.14,-646.74,-0.647,0.2,17.1,-0.064,-0.135,31,0.087,skip,closed,auto paper
+2026-12-18 09:40,CIPLA,orb 15m,buy,1526.6,9:35 AM,1524.80,09:40,1520.3,1539.2,15:00,49,,,,,41.00,,,38.7,58.3,0.205,0.072,34,-0.167,skip,open,auto paper
+2026-12-18 09:40,INFY,orb 15m,buy,1104.5,9:40 AM,1106.00,09:40,1095.8,1121.9,15:00,67,,,,,53.82,,,11.2,58.4,-0.217,-0.31,30,-0.152,skip,open,auto paper
+2026-12-18 09:41,SUNPHARMA,orb 15m,buy,2088.3,9:40 AM,2088.50,09:41,2078.2,2108.5,15:00,35,,,,,42.45,,,31.7,55.7,0.131,0.011,37,0.059,take,open,auto paper

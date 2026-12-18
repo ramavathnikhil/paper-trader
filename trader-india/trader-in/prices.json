@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T05:11:22Z",
+  "as_of": "2026-12-18T04:10:59Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -26,7 +26,7 @@
     "BAJFINANCE": 1102.0,
     "HDFCLIFE": 598.25,
     "ICICIBANK": 1667.8,
-    "INFY": 1224.0,
+    "INFY": 1106.0,
     "SBIN": 1080.0,
     "BEL": 420.0,
     "HCLTECH": 1549.2,
@@ -37,7 +37,8 @@
     "TCS": 2649.2,
     "NESTLEIND": 1297.0,
     "TATASTEEL": 162.79,
-    "CIPLA": 1524.6
+    "CIPLA": 1524.8,
+    "SUNPHARMA": 2088.5
   },
   "detail": {
     "EICHERMOT": {
@@ -196,10 +197,10 @@
     },
     "INFY": {
       "exchange": "NSE",
-      "prev_close": 1221.9,
-      "time": "2026-12-08T04:10:56Z",
+      "prev_close": 1095.2,
+      "time": "2026-12-18T04:10:55Z",
       "source": "yahoo",
-      "fetched": "2026-12-08T04:10:57Z"
+      "fetched": "2026-12-18T04:10:56Z"
     },
     "SBIN": {
       "exchange": "NSE",
@@ -273,10 +274,17 @@
     },
     "CIPLA": {
       "exchange": "NSE",
-      "prev_close": 1508.4,
-      "time": "2026-12-17T05:11:15Z",
+      "prev_close": 1520.5,
+      "time": "2026-12-18T04:10:49Z",
       "source": "yahoo",
-      "fetched": "2026-12-17T05:11:17Z"
+      "fetched": "2026-12-18T04:10:50Z"
+    },
+    "SUNPHARMA": {
+      "exchange": "NSE",
+      "prev_close": 2075.0,
+      "time": "2026-12-18T04:10:57Z",
+      "source": "yahoo",
+      "fetched": "2026-12-18T04:10:59Z"
     }
   }
 }
