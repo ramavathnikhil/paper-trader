@@ -166,3 +166,4 @@ time_ist,time_et,step,status,detail
 2026-12-18 01:50,2026-12-17 15:20,entry,SKIPPED,last check; 3 of 3 trades used; account flat; day -36.35
 2026-12-18 02:20,2026-12-17 15:50,close-out,OK,nothing to close; account flat; no open orders; day -36.35 (matches broker equity)
 2026-12-18 02:30,2026-12-17 16:00,summary,OK,3 trades; 1 win; -36.35 USD; account flat (equity matches broker); usdinr 92.10 (last known; search returned no 2026 rate)
+2026-12-18 18:45,2026-12-18 08:15,setup,OK,setup OK; paper account (equity 100007.13, flat); daily scan 4 hits (all core); movers feed stale (Dec 17 data) -> added OCC, BIII.U (>=$5); 14 runs booked
