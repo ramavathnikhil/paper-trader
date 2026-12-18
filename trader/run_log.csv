@@ -180,3 +180,4 @@ time_ist,time_et,step,status,detail
 2026-12-19 00:50,2026-12-18 14:20,entry,SKIPPED,3 of 3 trades used; TSLA -26.01 and AAPL +38.80 open with brackets
 2026-12-19 01:20,2026-12-18 14:50,entry,SKIPPED,3 of 3 trades used; TSLA -24.03 and AAPL +42.48 open with brackets
 2026-12-19 01:50,2026-12-18 15:20,entry,SKIPPED,last check; 3 of 3 trades used; TSLA -26.06 and AAPL +27.12 open with brackets
+2026-12-19 02:20,2026-12-18 15:50,close-out,OK,orders canceled; AAPL closed 337.225 (+27.20), TSLA closed 389.17 (-22.50); account flat; day +31.60 (SPY +26.90)

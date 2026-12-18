@@ -619,6 +619,26 @@
       "qty": "16",
       "price": 335.525,
       "plain": "BUY 16 AAPL at 335.52"
+    },
+    {
+      "at": "2026-12-18T15:51:55-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": "16",
+      "price": 337.225,
+      "plain": "SELL 16 AAPL at 337.23"
+    },
+    {
+      "at": "2026-12-18T15:51:55-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": "9",
+      "price": 389.17,
+      "plain": "SELL 9 TSLA at 389.17"
     }
   ]
 }

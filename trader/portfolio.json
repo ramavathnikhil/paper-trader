@@ -1,29 +1,4 @@
 {
-  "cash": 1143.26,
-  "positions": [
-    {
-      "ticker": "TSLA",
-      "shares": 9.0,
-      "lots": [
-        {
-          "id": "TSLA-1",
-          "date": "2026-12-18",
-          "shares": 9.0,
-          "cost": 3525.03
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "shares": 16.0,
-      "lots": [
-        {
-          "id": "AAPL-1",
-          "date": "2026-12-18",
-          "shares": 16.0,
-          "cost": 5368.4
-        }
-      ]
-    }
-  ]
+  "cash": 10041.39,
+  "positions": []
 }
