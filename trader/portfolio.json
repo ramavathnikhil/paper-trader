@@ -1,5 +1,5 @@
 {
-  "cash": 6484.71,
+  "cash": 1449.68,
   "positions": [
     {
       "ticker": "TSLA",
@@ -10,6 +10,18 @@
           "date": "2026-12-18",
           "shares": 9.0,
           "cost": 3525.03
+        }
+      ]
+    },
+    {
+      "ticker": "SPY",
+      "shares": 7.0,
+      "lots": [
+        {
+          "id": "SPY-1",
+          "date": "2026-12-18",
+          "shares": 7.0,
+          "cost": 5035.03
         }
       ]
     }

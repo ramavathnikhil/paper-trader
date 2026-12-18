@@ -589,6 +589,16 @@
       "qty": "9",
       "price": 391.67,
       "plain": "BUY 9 TSLA at 391.67"
+    },
+    {
+      "at": "2026-12-18T09:51:55-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": "7",
+      "price": 719.29,
+      "plain": "BUY 7 SPY at 719.29"
     }
   ]
 }
