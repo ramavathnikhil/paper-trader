@@ -599,6 +599,26 @@
       "qty": "7",
       "price": 719.29,
       "plain": "BUY 7 SPY at 719.29"
+    },
+    {
+      "at": "2026-12-18T10:50:48-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": "7",
+      "price": 723.14,
+      "plain": "SELL 7 SPY at 723.14"
+    },
+    {
+      "at": "2026-12-18T10:51:15-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": "16",
+      "price": 335.525,
+      "plain": "BUY 16 AAPL at 335.52"
     }
   ]
 }

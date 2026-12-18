@@ -40,4 +40,5 @@ date_ist,ticker,setup,side,signal_entry,my_fill,stop,target,exit_price,exit_reas
 2026-12-17 20:21,GVAI,orb 15m,buy,6.08,6.20,5.79,6.90,5.50,stop 10:19 ET,243,-170.10,-1.70,92.10,-15666,PASS; stop tightened 5.67->5.79 (fill slippage +2%); risk at fill $99.63; reward:risk at fill 1.71; thin stock,,,,,,n/a
 2026-12-17 20:22,MB,orb 15m,buy,5.60,5.59,5.27,6.26,5.25,stop 9:57 ET,128,-43.52,-0.44,92.10,-4008,PASS (size capped by cash left); risk at fill $40.96; reward:risk at fill 2.09,,,,,,n/a
 2026-12-18 20:21,TSLA,orb 15m,buy,391.29,391.67,380.81,412.25,,,9,,,,,PASS; OPEN bracket id 6c76e030; risk at fill $97.74; stop not tightened (<$100),0.4,14.8,-0.029,32,-0.076,skip
-2026-12-18 20:21,SPY,orb 15m,buy,718.64,719.29,716.41,723.10,,,7,,,,,PASS; OPEN bracket id d7e4cc6b; risk at fill $20.2; no stop change,24.8,72.2,-0.213,41,0.285,skip
+2026-12-18 20:21,SPY,orb 15m,buy,718.64,719.29,716.41,723.10,723.14,target 10:47 ET,7,26.90,0.27,92.10,2477,PASS; bracket id d7e4cc6b; risk at fill $20.2; no stop change,24.8,72.2,-0.213,41,0.285,skip
+2026-12-18 21:21,AAPL,orb 15m,buy,333.27,335.53,329.57,340.67,,,16,,,,,PASS; OPEN bracket id c060a1fd; late entry (signal 10:20 ET); risk at fill $95.28; reward:risk at fill 0.86,1.2,30.6,-0.159,24,-0.159,skip
