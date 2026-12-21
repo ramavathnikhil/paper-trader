@@ -689,6 +689,16 @@
       "qty": "3",
       "price": 462.3433,
       "plain": "SELL 3 MSFT at 462.34"
+    },
+    {
+      "at": "2026-12-21T15:51:03-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": "21",
+      "price": 342.381,
+      "plain": "SELL 21 AAPL at 342.38"
     }
   ]
 }

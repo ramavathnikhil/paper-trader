@@ -1,17 +1,4 @@
 {
-  "cash": 2811.57,
-  "positions": [
-    {
-      "ticker": "AAPL",
-      "shares": 21.0,
-      "lots": [
-        {
-          "id": "AAPL-1",
-          "date": "2026-12-21",
-          "shares": 21.0,
-          "cost": 7159.53
-        }
-      ]
-    }
-  ]
+  "cash": 10001.57,
+  "positions": []
 }
