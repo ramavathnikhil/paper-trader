@@ -184,3 +184,4 @@ time_ist,time_et,step,status,detail
 2026-12-19 02:30,2026-12-18 16:00,summary,OK,3 trades; 2 wins; +31.60 USD; account flat (equity 100038.73 matches broker); usdinr 92.10 (last known); week 13 trades 5 wins -144.99 USD; usage report skipped (no explain-usage skill here)
 2026-12-21 18:48,2026-12-21 08:18,setup,OK,daily scan hits NVDA QQQ TSLA AMD META; tonight list core+LIS (movers feed stale from Fri); 14 runs booked via send_later
 2026-12-21 20:21,2026-12-21 09:51,entry,OK,no breakout above opening range (9 tickers, 8 usable); 0 of 3 trades used; no positions
+2026-12-21 20:52,2026-12-21 10:22,entry,OK,trade META 10 sh fill 734.24 stop 728.12 target 744.53; trade MSFT 3 sh fill 465.14 stop 462.33 target 470.79 (cash-capped); 2 of 3 trades used
