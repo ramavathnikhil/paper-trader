@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T05:43:57Z",
+  "as_of": "2026-12-21T08:21:26Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -15,7 +15,7 @@
     "ADANIPORTS": 1899.0,
     "LT": 4112.2,
     "TRENT": 3236.0,
-    "M&M": 3427.1,
+    "M&M": 3481.8,
     "MARUTI": 13595.0,
     "SHRIRAMFIN": 919.65,
     "MAXHEALTH": 1123.2,
@@ -38,7 +38,8 @@
     "NESTLEIND": 1297.0,
     "TATASTEEL": 162.79,
     "CIPLA": 1524.8,
-    "SUNPHARMA": 2088.5
+    "SUNPHARMA": 2088.5,
+    "ASIANPAINT": 2551.0
   },
   "detail": {
     "EICHERMOT": {
@@ -120,10 +121,10 @@
     },
     "M&M": {
       "exchange": "NSE",
-      "prev_close": 3366.0,
-      "time": "2026-12-10T04:41:56Z",
+      "prev_close": 3462.0,
+      "time": "2026-12-21T08:21:25Z",
       "source": "yahoo",
-      "fetched": "2026-12-10T04:41:58Z"
+      "fetched": "2026-12-21T08:21:26Z"
     },
     "MARUTI": {
       "exchange": "NSE",
@@ -285,6 +286,13 @@
       "time": "2026-12-18T04:10:57Z",
       "source": "yahoo",
       "fetched": "2026-12-18T04:10:59Z"
+    },
+    "ASIANPAINT": {
+      "exchange": "NSE",
+      "prev_close": 2536.7,
+      "time": "2026-12-21T08:21:16Z",
+      "source": "yahoo",
+      "fetched": "2026-12-21T08:21:20Z"
     }
   }
 }
