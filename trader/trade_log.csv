@@ -43,5 +43,5 @@ date_ist,ticker,setup,side,signal_entry,my_fill,stop,target,exit_price,exit_reas
 2026-12-18 20:21,SPY,orb 15m,buy,718.64,719.29,716.41,723.10,723.14,target 10:47 ET,7,26.90,0.27,92.10,2477,PASS; bracket id d7e4cc6b; risk at fill $20.2; no stop change,24.8,72.2,-0.213,41,0.285,skip
 2026-12-18 21:21,AAPL,orb 15m,buy,333.27,335.53,329.57,340.67,337.23,close-out 15:50 ET,16,27.20,0.27,92.10,2505,PASS; bracket id c060a1fd; late entry (signal 10:20 ET); risk at fill $95.28; reward:risk at fill 0.86,1.2,30.6,-0.159,24,-0.159,skip
 2026-12-21 20:50,META,orb 15m,buy,733.59,734.24,728.12,744.53,728.05,stop 11:59 ET,10,-61.90,-0.62,92.10,-5701,PASS; bracket id 90834555; risk at fill $61.20; stop not tightened (<$100),27.4,61.1,-0.019,27,-0.233,skip
-2026-12-21 20:50,MSFT,orb 15m,buy,465.15,465.14,462.33,470.79,,,3,,,,,PASS (size capped by cash left); bracket id 3787ebe1; risk at fill $8.43; no stop change,18.9,66.5,-0.227,32,-0.212,skip
+2026-12-21 20:50,MSFT,orb 15m,buy,465.15,465.14,462.33,470.79,462.34,stop 11:54 ET,3,-8.39,-0.08,92.10,-773,PASS (size capped by cash left); bracket id 3787ebe1; risk at fill $8.43; no stop change,18.9,66.5,-0.227,32,-0.212,skip
 2026-12-21 21:51,AAPL,orb 15m,buy,341.49,340.93,338.77,346.93,,,21,,,,,PASS; bracket id 9e4d1ab3; late entry (signal 11:00 ET); risk at fill $45.36; no stop change,3.6,38.9,-0.130,24,0.150,skip

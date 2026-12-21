@@ -1,18 +1,6 @@
 {
-  "cash": 1424.54,
+  "cash": 2811.57,
   "positions": [
-    {
-      "ticker": "MSFT",
-      "shares": 3.0,
-      "lots": [
-        {
-          "id": "MSFT-1",
-          "date": "2026-12-21",
-          "shares": 3.0,
-          "cost": 1395.42
-        }
-      ]
-    },
     {
       "ticker": "AAPL",
       "shares": 21.0,
