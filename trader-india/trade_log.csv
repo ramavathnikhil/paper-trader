@@ -111,3 +111,4 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-21 10:11,SUNPHARMA,orb 15m,buy,2088.3,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2174.70 below level 2177.10
 2026-12-21 11:13,BHARTIARTL,orb 15m,buy,2011.1,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER: reward:risk 0.69 below 1 at latest price
 2026-12-21 11:14,HDFCLIFE,orb 15m,buy,598.65,11:05 AM,599.00,11:14,596.0,603.95,15:00,125,596.00,11:35,stop,-375.00,42.03,-417.03,-0.417,29.6,61.5,0.023,-0.104,38,-0.127,skip,closed,auto paper
+2026-12-21 12:17,APOLLOHOSP,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 9640.00 below level 9653.50

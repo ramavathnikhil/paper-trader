@@ -166,3 +166,4 @@ time_ist,step,status,detail
 2026-12-21 10:42,check,OK,no new signals (4 seen skipped); 0 open
 2026-12-21 11:14,check,OK,open HDFCLIFE; skip BHARTIARTL
 2026-12-21 11:45,check,OK,close HDFCLIFE stop -417; no new signals; 0 open
+2026-12-21 12:17,check,OK,skip APOLLOHOSP failed breakout; 0 open
