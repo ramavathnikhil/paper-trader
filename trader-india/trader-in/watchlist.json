@@ -1,10 +1,10 @@
 {
   "created_by": "india-scanner",
-  "created_at": "2026-12-21T08:20:49Z",
+  "created_at": "2026-12-21T08:52:35Z",
   "mode": "orb",
-  "as_of": "2026-12-21 13:50 IST",
+  "as_of": "2026-12-21 14:22 IST",
   "universe": 50,
-  "scanned": 49,
+  "scanned": 48,
   "failed": 0,
   "unconfirmed": 0,
   "source": "yahoo",

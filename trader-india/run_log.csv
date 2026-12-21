@@ -170,3 +170,4 @@ time_ist,step,status,detail
 2026-12-21 12:48,check,OK,no new signals; 0 open
 2026-12-21 13:19,check,OK,no new signals; 0 open
 2026-12-21 13:51,check,OK,open ASIANPAINT; skip M&M
+2026-12-21 14:23,check,OK,hold ASIANPAINT -29; no new signals
