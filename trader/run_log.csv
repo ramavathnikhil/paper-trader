@@ -182,3 +182,4 @@ time_ist,time_et,step,status,detail
 2026-12-19 01:50,2026-12-18 15:20,entry,SKIPPED,last check; 3 of 3 trades used; TSLA -26.06 and AAPL +27.12 open with brackets
 2026-12-19 02:20,2026-12-18 15:50,close-out,OK,orders canceled; AAPL closed 337.225 (+27.20), TSLA closed 389.17 (-22.50); account flat; day +31.60 (SPY +26.90)
 2026-12-19 02:30,2026-12-18 16:00,summary,OK,3 trades; 2 wins; +31.60 USD; account flat (equity 100038.73 matches broker); usdinr 92.10 (last known); week 13 trades 5 wins -144.99 USD; usage report skipped (no explain-usage skill here)
+2026-12-21 18:48,2026-12-21 08:18,setup,OK,daily scan hits NVDA QQQ TSLA AMD META; tonight list core+LIS (movers feed stale from Fri); 14 runs booked via send_later
