@@ -1,8 +1,8 @@
 {
   "created_by": "india-scanner",
-  "created_at": "2026-12-21T04:10:41Z",
+  "created_at": "2026-12-21T04:41:25Z",
   "mode": "orb",
-  "as_of": "2026-12-21 09:40 IST",
+  "as_of": "2026-12-21 10:11 IST",
   "universe": 50,
   "scanned": 50,
   "failed": 0,
@@ -16,5 +16,110 @@
     "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
-  "hits": []
+  "hits": [
+    {
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "setups": [
+        "orb"
+      ],
+      "price": 1118.6,
+      "at": "9:45 AM",
+      "bar_start": "09:40",
+      "bar_index": 5,
+      "or_high": 1116.5,
+      "or_low": 1105.9,
+      "pct_over": 0.19,
+      "band": null,
+      "prev_close": 1098.9,
+      "upper_circuit": null,
+      "lower_circuit": null,
+      "near_upper_circuit": false,
+      "series": "EQ",
+      "cas": true,
+      "session_close": "15:15",
+      "square_off": "15:12",
+      "flat_by_default": "15:00",
+      "no_entries_after_default": "14:45",
+      "source": "yahoo"
+    },
+    {
+      "symbol": "TITAN",
+      "exchange": "NSE",
+      "setups": [
+        "orb"
+      ],
+      "price": 4675.9,
+      "at": "9:45 AM",
+      "bar_start": "09:40",
+      "bar_index": 5,
+      "or_high": 4670.8,
+      "or_low": 4628.0,
+      "pct_over": 0.11,
+      "band": null,
+      "prev_close": 4662.6,
+      "upper_circuit": null,
+      "lower_circuit": null,
+      "near_upper_circuit": false,
+      "series": "EQ",
+      "cas": true,
+      "session_close": "15:15",
+      "square_off": "15:12",
+      "flat_by_default": "15:00",
+      "no_entries_after_default": "14:45",
+      "source": "yahoo"
+    },
+    {
+      "symbol": "TRENT",
+      "exchange": "NSE",
+      "setups": [
+        "orb"
+      ],
+      "price": 3211.6,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 7,
+      "or_high": 3209.7,
+      "or_low": 3152.7,
+      "pct_over": 0.06,
+      "band": null,
+      "prev_close": 3195.9,
+      "upper_circuit": null,
+      "lower_circuit": null,
+      "near_upper_circuit": false,
+      "series": "EQ",
+      "cas": true,
+      "session_close": "15:15",
+      "square_off": "15:12",
+      "flat_by_default": "15:00",
+      "no_entries_after_default": "14:45",
+      "source": "yahoo"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "exchange": "NSE",
+      "setups": [
+        "orb"
+      ],
+      "price": 2181.5,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 9,
+      "or_high": 2177.1,
+      "or_low": 2155.8,
+      "pct_over": 0.2,
+      "band": null,
+      "prev_close": 2170.8,
+      "upper_circuit": null,
+      "lower_circuit": null,
+      "near_upper_circuit": false,
+      "series": "EQ",
+      "cas": true,
+      "session_close": "15:15",
+      "square_off": "15:12",
+      "flat_by_default": "15:00",
+      "no_entries_after_default": "14:45",
+      "source": "yahoo"
+    }
+  ]
 }
