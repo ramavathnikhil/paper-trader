@@ -659,6 +659,26 @@
       "qty": "3",
       "price": 465.14,
       "plain": "BUY 3 MSFT at 465.14"
+    },
+    {
+      "at": "2026-12-21T11:20:50-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "META",
+      "side": "sell",
+      "qty": "10",
+      "price": 728.05,
+      "plain": "SELL 10 META at 728.05"
+    },
+    {
+      "at": "2026-12-21T11:21:05-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": "21",
+      "price": 340.93,
+      "plain": "BUY 21 AAPL at 340.93"
     }
   ]
 }

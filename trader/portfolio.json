@@ -1,18 +1,6 @@
 {
-  "cash": 1303.57,
+  "cash": 1424.54,
   "positions": [
-    {
-      "ticker": "META",
-      "shares": 10.0,
-      "lots": [
-        {
-          "id": "META-1",
-          "date": "2026-12-21",
-          "shares": 10.0,
-          "cost": 7342.4
-        }
-      ]
-    },
     {
       "ticker": "MSFT",
       "shares": 3.0,
@@ -22,6 +10,18 @@
           "date": "2026-12-21",
           "shares": 3.0,
           "cost": 1395.42
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "shares": 21.0,
+      "lots": [
+        {
+          "id": "AAPL-1",
+          "date": "2026-12-21",
+          "shares": 21.0,
+          "cost": 7159.53
         }
       ]
     }
