@@ -1,4 +1,29 @@
 {
-  "cash": 10001.57,
-  "positions": []
+  "cash": 1153.29,
+  "positions": [
+    {
+      "ticker": "NVDA",
+      "shares": 55.0,
+      "lots": [
+        {
+          "id": "NVDA-1",
+          "date": "2026-12-22",
+          "shares": 55.0,
+          "cost": 7462.4
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "shares": 3.0,
+      "lots": [
+        {
+          "id": "MSFT-1",
+          "date": "2026-12-22",
+          "shares": 3.0,
+          "cost": 1385.88
+        }
+      ]
+    }
+  ]
 }

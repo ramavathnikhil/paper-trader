@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-21T16:20:52Z",
+  "created_at": "2026-12-22T15:21:06Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (AAPL orb 2026-12-21)",
+  "source": "trader/plan.json (MSFT orb 2026-12-22)",
   "orders": [
     {
-      "symbol": "AAPL",
+      "symbol": "MSFT",
       "side": "buy",
-      "qty": "21",
+      "qty": "3",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "346.93",
-      "stop_loss_stop_price": "338.77",
-      "why": "opening-range breakout on AAPL: 21 shares, bound by your position cap (21 x 2.72 = $57.12 at the stop)",
+      "take_profit_limit_price": "465.41",
+      "stop_loss_stop_price": "458.75",
+      "why": "opening-range breakout on MSFT: 3 shares, bound by your cash after the buffer (3 x 2.22 = $6.66 at the stop)",
       "plan": {
-        "entry": 341.49,
-        "stop": 338.77,
-        "target": 346.93,
-        "risk_per_share": 2.72,
-        "max_loss": 57.12,
+        "entry": 460.97,
+        "stop": 458.75,
+        "target": 465.41,
+        "risk_per_share": 2.22,
+        "max_loss": 6.66,
         "setup": "orb",
-        "entry_time": "11:00 AM",
+        "entry_time": "10:15 AM",
         "flat_by": "15:55"
       }
     }

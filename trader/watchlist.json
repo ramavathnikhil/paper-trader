@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-22T14:50:25Z",
+  "created_at": "2026-12-22T15:20:36Z",
   "mode": "orb",
-  "as_of": "2026-12-22 09:50 ET",
+  "as_of": "2026-12-22 10:20 ET",
   "universe": 8,
   "scanned": 8,
   "failed": 0,
@@ -15,5 +15,45 @@
     "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
-  "hits": []
+  "hits": [
+    {
+      "symbol": "NVDA",
+      "setups": [
+        "orb"
+      ],
+      "price": 136.35,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 136.22,
+      "or_low": 133.89,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "MSFT",
+      "setups": [
+        "orb"
+      ],
+      "price": 460.97,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 460.68,
+      "or_low": 456.83,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "TSLA",
+      "setups": [
+        "orb"
+      ],
+      "price": 390.99,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 389.51,
+      "or_low": 382.68,
+      "pct_over": 0.38
+    }
+  ]
 }
