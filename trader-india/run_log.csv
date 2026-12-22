@@ -185,3 +185,4 @@ time_ist,step,status,detail
 2026-12-22 13:10,check,OK,hold TITAN -315; no new signals
 2026-12-22 13:40,check,OK,hold TITAN +45; no new signals
 2026-12-22 14:10,check,OK,hold TITAN -181; no new signals
+2026-12-22 14:40,check,OK,hold TITAN -253; no new signals; last check, close-out 15:05 booked
