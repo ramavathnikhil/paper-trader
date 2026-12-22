@@ -181,3 +181,4 @@ time_ist,step,status,detail
 2026-12-22 11:10,check,OK,hold TITAN +26; no new signals
 2026-12-22 11:40,check,OK,hold TITAN -373; no new signals
 2026-12-22 12:10,check,OK,hold TITAN -280; no new signals
+2026-12-22 12:40,check,OK,hold TITAN -541; no new signals
