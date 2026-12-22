@@ -749,6 +749,16 @@
       "qty": "19",
       "price": 388.113684,
       "plain": "BUY 19 TSLA at 388.11"
+    },
+    {
+      "at": "2026-12-22T15:51:33-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": "19",
+      "price": 392.212631,
+      "plain": "SELL 19 TSLA at 392.21"
     }
   ]
 }
