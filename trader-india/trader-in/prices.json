@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T08:21:26Z",
+  "as_of": "2026-12-22T04:10:47Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -39,7 +39,8 @@
     "TATASTEEL": 162.79,
     "CIPLA": 1524.8,
     "SUNPHARMA": 2088.5,
-    "ASIANPAINT": 2551.0
+    "ASIANPAINT": 2551.0,
+    "TITAN": 4789.9
   },
   "detail": {
     "EICHERMOT": {
@@ -293,6 +294,13 @@
       "time": "2026-12-21T08:21:16Z",
       "source": "yahoo",
       "fetched": "2026-12-21T08:21:20Z"
+    },
+    "TITAN": {
+      "exchange": "NSE",
+      "prev_close": 4742.0,
+      "time": "2026-12-22T04:10:46Z",
+      "source": "yahoo",
+      "fetched": "2026-12-22T04:10:47Z"
     }
   }
 }
