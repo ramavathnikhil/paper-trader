@@ -177,3 +177,4 @@ time_ist,step,status,detail
 2026-12-22 09:25,setup,OK,no open positions; close-out 15:05 + first check 09:40 booked
 2026-12-22 09:40,check,OK,open TITAN; skip BSE failed breakout
 2026-12-22 10:10,check,OK,hold TITAN -384; no new signals
+2026-12-22 10:40,check,OK,hold TITAN -181; skip ADANIENT JSWSTEEL failed breakout
