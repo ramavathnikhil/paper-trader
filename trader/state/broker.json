@@ -719,6 +719,36 @@
       "qty": "3",
       "price": 461.96,
       "plain": "BUY 3 MSFT at 461.96"
+    },
+    {
+      "at": "2026-12-22T11:20:42-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": "55",
+      "price": 135.117273,
+      "plain": "SELL 55 NVDA at 135.12"
+    },
+    {
+      "at": "2026-12-22T11:20:42-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": "3",
+      "price": 458.743333,
+      "plain": "SELL 3 MSFT at 458.74"
+    },
+    {
+      "at": "2026-12-22T11:20:57-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "buy",
+      "qty": "19",
+      "price": 388.113684,
+      "plain": "BUY 19 TSLA at 388.11"
     }
   ]
 }
