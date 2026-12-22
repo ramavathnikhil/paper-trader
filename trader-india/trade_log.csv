@@ -115,6 +115,6 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-21 13:51,ASIANPAINT,orb 15m,buy,2551.5,1:20 PM,2551.00,13:51,2531.9,2590.7,15:00,29,2553.40,15:05,flat-by 15:00,69.60,52.92,16.68,0.017,3.5,10.4,0.138,0.045,33,-0.025,skip,closed,auto paper
 2026-12-21 13:51,M&M,orb 15m,buy,3482.9,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 3481.8 below range high 3482.0
 2026-12-22 09:40,BSE,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 4305.50 below level 4310.00
-2026-12-22 09:40,TITAN,orb 15m,buy,4787.2,9:40 AM,4789.90,09:40,4744.3,4873.0,15:00,15,,,,,56.09,,,7.4,40.0,-0.011,-0.098,32,0.295,skip,open,auto paper
+2026-12-22 09:40,TITAN,orb 15m,buy,4787.2,9:40 AM,4789.90,09:40,4744.3,4873.0,15:00,15,4772.90,15:05,flat-by 15:00,-255.00,56.09,-311.09,-0.311,7.4,40.0,-0.011,-0.098,32,0.295,skip,closed,auto paper
 2026-12-22 10:40,ADANIENT,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2278.90 below level 2280.00
 2026-12-22 10:40,JSWSTEEL,orb 15m,buy,1306.2,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER: failed breakout: last 1303.3 below range high 1305.0

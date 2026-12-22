@@ -186,3 +186,5 @@ time_ist,step,status,detail
 2026-12-22 13:40,check,OK,hold TITAN +45; no new signals
 2026-12-22 14:10,check,OK,hold TITAN -181; no new signals
 2026-12-22 14:40,check,OK,hold TITAN -253; no new signals; last check, close-out 15:05 booked
+2026-12-22 15:05,closeout,OK,close TITAN flat-by -311.09; 0 open
+2026-12-22 15:05,summary,OK,1 trade 0 wins; net -311.09
