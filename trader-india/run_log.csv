@@ -195,3 +195,4 @@ time_ist,step,status,detail
 2026-12-23 11:10,check,OK,hold 3 open +581; next 11:40
 2026-12-23 11:40,check,OK,hold 3 open +136; next 12:10
 2026-12-23 12:10,check,OK,hold 3 open +587; next 12:40
+2026-12-23 12:40,check,OK,hold 3 open +517; next 13:10
