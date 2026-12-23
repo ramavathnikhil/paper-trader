@@ -212,3 +212,4 @@ time_ist,time_et,step,status,detail
 2026-12-23 02:21,2026-12-22 15:51,close-out,OK,TSLA take-profit canceled; TSLA closed 392.21 (+77.88); account flat; day +37.28 (NVDA -30.95, MSFT -9.65, TSLA +77.88)
 2026-12-23 02:31,2026-12-22 16:01,summary,OK,3 trades; 1 win; +37.28 USD (+0.37%); account flat (equity 100035.55 matches broker); usdinr 92.10 (last known, web lookup gave no rate); take trades 0, skip trades 3 (+37.28); usage report skipped (not Friday)
 2026-12-23 18:50,2026-12-23 08:20,setup,OK,daily scan hits QQQ META; tonight list = core (movers feed stale from Dec 22 session: updated 00:59Z; only SIF/DFSC >= $5, skipped); 14 runs booked via send_later
+2026-12-23 20:21,2026-12-23 09:51,entry,OK,no breakout above opening range (8 tickers, 8 usable); 0 of 3 trades used; no positions
