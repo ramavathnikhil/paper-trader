@@ -1,29 +1,4 @@
 {
-  "cash": 1353.55,
-  "positions": [
-    {
-      "ticker": "QQQ",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "QQQ-1",
-          "date": "2026-12-23",
-          "shares": 2.0,
-          "cost": 1340.08
-        }
-      ]
-    },
-    {
-      "ticker": "SPY",
-      "shares": 10.0,
-      "lots": [
-        {
-          "id": "SPY-1",
-          "date": "2026-12-23",
-          "shares": 10.0,
-          "cost": 7317.92
-        }
-      ]
-    }
-  ]
+  "cash": 10042.93,
+  "positions": []
 }

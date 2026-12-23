@@ -799,6 +799,26 @@
       "qty": "10",
       "price": 731.792,
       "plain": "BUY 10 SPY at 731.79"
+    },
+    {
+      "at": "2026-12-23T15:51:51-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": "10",
+      "price": 733.754,
+      "plain": "SELL 10 SPY at 733.75"
+    },
+    {
+      "at": "2026-12-23T15:51:51-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": "2",
+      "price": 675.92,
+      "plain": "SELL 2 QQQ at 675.92"
     }
   ]
 }
