@@ -190,3 +190,4 @@ time_ist,step,status,detail
 2026-12-22 15:05,summary,OK,1 trade 0 wins; net -311.09
 2026-12-23 09:25,setup,OK,setup OK; 0 open; close-out 15:05 and first check 09:40 booked
 2026-12-23 09:40,check,OK,open AXISBANK CIPLA DRREDDY; 3 trades used; next 10:10
+2026-12-23 10:10,check,OK,hold 3 open +395; entries stopped; next 10:40
