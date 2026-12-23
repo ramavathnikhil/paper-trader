@@ -219,3 +219,4 @@ time_ist,time_et,step,status,detail
 2026-12-23 22:21,2026-12-23 11:51,entry,SKIPPED,TSLA breakout (11:35 ET, 392.70) BLOCKED by trader-risk: 19 sh = 75.0% of 9948 account, over 75% cap (no order); 2 of 3 trades used; QQQ +3.44 open with bracket; AMD closed -27.30
 2026-12-23 22:51,2026-12-23 12:21,entry,SKIPPED,no new breakout (TSLA 11:35 already blocked by 75% cap); 2 of 3 trades used; QQQ +4.31 open with bracket; AMD closed -27.30
 2026-12-23 23:21,2026-12-23 12:51,entry,OK,trade SPY 10 sh fill 731.79 stop 729.25 target 736.54; NVDA breakout (12:30) PASS but skipped, last slot used; 3 of 3 trades used; QQQ +8.20 open with bracket; AMD closed -27.30
+2026-12-23 23:51,2026-12-23 13:21,entry,SKIPPED,3 of 3 trades used; QQQ +8.06 and SPY +0.03 open with brackets; AMD closed -27.30
