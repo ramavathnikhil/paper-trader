@@ -48,3 +48,5 @@ date_ist,ticker,setup,side,signal_entry,my_fill,stop,target,exit_price,exit_reas
 2026-12-22 20:50,NVDA,orb 15m,buy,136.35,135.68,135.05,138.95,135.12,stop 11:20 ET,55,-30.95,-0.31,92.10,-2851,PASS; bracket id c7d6732b; late entry (signal 10:00 ET); risk at fill $34.65; no stop change,22.1,72.2,-0.252,26,-0.188,skip
 2026-12-22 20:52,MSFT,orb 15m,buy,460.97,461.96,458.75,465.41,458.74,stop 10:58 ET,3,-9.65,-0.10,92.10,-889,PASS (size capped by cash left); bracket id e9680ff1; risk at fill $9.63; no stop change,24.1,71.9,-0.217,32,-0.274,skip
 2026-12-22 21:51,TSLA,orb 15m,buy,390.99,388.11,386.09,400.79,392.21,close-out 15:50 ET,19,77.88,0.78,92.10,7172,PASS; bracket id fcf94074; late entry (signal 10:20 ET); risk at fill $38.38; no stop change,11.0,44.8,-0.054,33,-0.067,skip
+2026-12-23 20:51,AMD,orb 15m,buy,479.16,474.66,473.26,490.96,,open,15,,,,,PASS; bracket id 98dcc31b; risk at fill $21.00; no stop change,29.3,63.5,-0.011,36,0.107,skip
+2026-12-23 20:51,QQQ,orb 15m,buy,673.06,670.04,669.67,679.84,,open,2,,,,,PASS (size capped by cash left); bracket id fee591c2; risk at fill $0.74; no stop change,23.7,66.0,-0.141,40,0.032,skip

@@ -759,6 +759,26 @@
       "qty": "19",
       "price": 392.212631,
       "plain": "SELL 19 TSLA at 392.21"
+    },
+    {
+      "at": "2026-12-23T10:20:55-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "15",
+      "price": 474.66,
+      "plain": "BUY 15 AMD at 474.66"
+    },
+    {
+      "at": "2026-12-23T10:21:11-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "QQQ",
+      "side": "buy",
+      "qty": "2",
+      "price": 670.04,
+      "plain": "BUY 2 QQQ at 670.04"
     }
   ]
 }
