@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TSLA",
+  "symbol": "SPY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "11:35 AM",
-  "bar_start": "11:30",
-  "bar_index": 24,
-  "price": 392.7,
-  "level": 391.89,
+  "time": "12:45 PM",
+  "bar_start": "12:40",
+  "bar_index": 38,
+  "price": 731.68,
+  "level": 731.57,
   "interval": "5m",
   "opening_range": {
-    "high": 391.89,
-    "low": 386.18,
+    "high": 731.57,
+    "low": 726.94,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T16:50:43Z",
-  "reason": "the 11:30 bar closed above the range high"
+  "checked_at": "2026-12-23T17:50:50Z",
+  "reason": "the 12:40 bar closed above the range high"
 }

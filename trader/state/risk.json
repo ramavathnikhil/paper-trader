@@ -1,39 +1,37 @@
 {
   "date": "2026-12-23",
-  "now_new_york": "2026-12-23 11:50",
+  "now_new_york": "2026-12-23 12:50",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "TSLA",
+      "symbol": "SPY",
       "side": "buy",
       "kind": "entry",
-      "amount": "19 shares",
-      "value_usd": 7461.3,
-      "entry_ref": 392.7,
+      "amount": "10 shares",
+      "value_usd": 7316.8,
+      "entry_ref": 731.68,
       "entry_ref_from": "plan",
-      "stop": 389.03,
-      "target": 400.04,
-      "risk_per_share": 3.67,
-      "max_loss": 69.73,
+      "stop": 729.25,
+      "target": 736.54,
+      "risk_per_share": 2.43,
+      "max_loss": 24.3,
       "reward_risk": 2.0,
-      "fingerprint": "9f9ddf532d05f414",
-      "verdict": "BLOCK",
-      "reasons": [
-        "position: TSLA would be $7,461.30, 75.0% of the $9,948.33 account, over your 75% cap"
-      ],
+      "fingerprint": "24d80fd07fcebac2",
+      "verdict": "PASS",
+      "reasons": [],
       "warnings": [],
       "info": [
-        "entry 392.70 (the plan's entry), stop 389.03, target 400.04: risk 3.67 a share",
-        "max loss $69.73 (limit $100), reward:risk 2.00 (min 1)",
+        "entry 731.68 (the plan's entry), stop 729.25, target 736.54: risk 2.43 a share",
+        "max loss $24.30 (limit $100), reward:risk 2.00 (min 1)",
         "today before this: 0 of 3 trades, $0 of $300 daily loss"
       ]
     }
   ],
-  "pass": 0,
-  "block": 1,
+  "pass": 1,
+  "block": 0,
   "warnings": [],
-  "cash_after": 8671.47,
+  "cash_after": 1354.67,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
@@ -41,6 +39,6 @@
     "day_trades_5d": null
   },
   "prices_as_of": "2026-12-14T15:20:43Z",
-  "checked_at": "2026-12-23T16:50:44Z",
+  "checked_at": "2026-12-23T17:50:51Z",
   "orders_file": "trader/orders.json"
 }
