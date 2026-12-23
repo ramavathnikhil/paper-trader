@@ -216,3 +216,4 @@ time_ist,time_et,step,status,detail
 2026-12-23 20:51,2026-12-23 10:21,entry,OK,trade AMD 15 sh fill 474.66 stop 473.26 target 490.96; trade QQQ 2 sh fill 670.04 stop 669.67 target 679.84 (cash-capped); 2 of 3 trades used
 2026-12-23 21:21,2026-12-23 10:51,entry,OK,no new breakout (AMD, QQQ already traded); AMD stopped out -27.30; QQQ +2.81 open with bracket; 2 of 3 trades used
 2026-12-23 21:51,2026-12-23 11:21,entry,SKIPPED,no new breakout (AMD, QQQ already traded); 2 of 3 trades used; QQQ +4.16 open with bracket; AMD closed -27.30
+2026-12-23 22:21,2026-12-23 11:51,entry,SKIPPED,TSLA breakout (11:35 ET, 392.70) BLOCKED by trader-risk: 19 sh = 75.0% of 9948 account, over 75% cap (no order); 2 of 3 trades used; QQQ +3.44 open with bracket; AMD closed -27.30

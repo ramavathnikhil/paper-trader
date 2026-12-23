@@ -779,6 +779,16 @@
       "qty": "2",
       "price": 670.04,
       "plain": "BUY 2 QQQ at 670.04"
+    },
+    {
+      "at": "2026-12-23T11:50:43-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "15",
+      "price": 472.84,
+      "plain": "SELL 15 AMD at 472.84"
     }
   ]
 }

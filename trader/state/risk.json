@@ -1,41 +1,39 @@
 {
   "date": "2026-12-23",
-  "now_new_york": "2026-12-23 10:20",
+  "now_new_york": "2026-12-23 11:50",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "QQQ",
+      "symbol": "TSLA",
       "side": "buy",
       "kind": "entry",
-      "amount": "2 shares",
-      "value_usd": 1346.12,
-      "entry_ref": 673.06,
+      "amount": "19 shares",
+      "value_usd": 7461.3,
+      "entry_ref": 392.7,
       "entry_ref_from": "plan",
-      "stop": 669.67,
-      "target": 679.84,
-      "risk_per_share": 3.39,
-      "max_loss": 6.78,
+      "stop": 389.03,
+      "target": 400.04,
+      "risk_per_share": 3.67,
+      "max_loss": 69.73,
       "reward_risk": 2.0,
-      "fingerprint": "8f845d3aaffa9007",
-      "verdict": "PASS",
-      "reasons": [],
-      "warnings": [
-        "the QQQ price in trader/prices.json is older than 15 minutes: not used"
+      "fingerprint": "9f9ddf532d05f414",
+      "verdict": "BLOCK",
+      "reasons": [
+        "position: TSLA would be $7,461.30, 75.0% of the $9,948.33 account, over your 75% cap"
       ],
+      "warnings": [],
       "info": [
-        "entry 673.06 (the plan's entry), stop 669.67, target 679.84: risk 3.39 a share",
-        "max loss $6.78 (limit $100), reward:risk 2.00 (min 1)",
+        "entry 392.70 (the plan's entry), stop 389.03, target 400.04: risk 3.67 a share",
+        "max loss $69.73 (limit $100), reward:risk 2.00 (min 1)",
         "today before this: 0 of 3 trades, $0 of $300 daily loss"
       ]
     }
   ],
-  "pass": 1,
-  "block": 0,
-  "warnings": [
-    "no price for AMD: valued at its cost basis $7,119.90"
-  ],
-  "cash_after": 1572.83,
+  "pass": 0,
+  "block": 1,
+  "warnings": [],
+  "cash_after": 8671.47,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
@@ -43,6 +41,6 @@
     "day_trades_5d": null
   },
   "prices_as_of": "2026-12-14T15:20:43Z",
-  "checked_at": "2026-12-23T15:20:55Z",
+  "checked_at": "2026-12-23T16:50:44Z",
   "orders_file": "trader/orders.json"
 }

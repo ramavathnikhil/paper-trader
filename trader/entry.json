@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "QQQ",
+  "symbol": "TSLA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "10:15 AM",
-  "bar_start": "10:10",
-  "bar_index": 8,
-  "price": 673.06,
-  "level": 672.95,
+  "time": "11:35 AM",
+  "bar_start": "11:30",
+  "bar_index": 24,
+  "price": 392.7,
+  "level": 391.89,
   "interval": "5m",
   "opening_range": {
-    "high": 672.95,
-    "low": 666.4,
+    "high": 391.89,
+    "low": 386.18,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T15:20:55Z",
-  "reason": "the 10:10 bar closed above the range high"
+  "checked_at": "2026-12-23T16:50:43Z",
+  "reason": "the 11:30 bar closed above the range high"
 }

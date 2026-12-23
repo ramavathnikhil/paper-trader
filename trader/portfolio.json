@@ -1,18 +1,6 @@
 {
-  "cash": 1578.87,
+  "cash": 8671.47,
   "positions": [
-    {
-      "ticker": "AMD",
-      "shares": 15.0,
-      "lots": [
-        {
-          "id": "AMD-1",
-          "date": "2026-12-23",
-          "shares": 15.0,
-          "cost": 7119.9
-        }
-      ]
-    },
     {
       "ticker": "QQQ",
       "shares": 2.0,
