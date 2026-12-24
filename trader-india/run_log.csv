@@ -210,3 +210,4 @@ time_ist,step,status,detail
 2026-12-24 11:40,check,OK,0 open; no entries (3 trades used); next 12:10
 2026-12-24 12:10,check,OK,0 open; no entries; next 12:40
 2026-12-24 12:40,check,OK,0 open; no entries; next 13:10
+2026-12-24 13:10,check,OK,0 open; no entries; next 13:40
