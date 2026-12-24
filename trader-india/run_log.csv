@@ -202,3 +202,4 @@ time_ist,step,status,detail
 2026-12-23 14:40,check,OK,last check; hold; close-out 15:05 booked
 2026-12-23 15:05,closeout,OK,close AXISBANK CIPLA DRREDDY flat-by; 0 open
 2026-12-23 15:05,summary,OK,3 trades 2 wins; net +787.40
+2026-12-24 09:25,setup,OK,no open positions; close-out 15:05 booked; first check 09:40
