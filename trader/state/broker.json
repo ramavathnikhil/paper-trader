@@ -849,6 +849,36 @@
       "qty": "1",
       "price": 344.42,
       "plain": "BUY 1 AAPL at 344.42"
+    },
+    {
+      "at": "2026-12-24T12:40:56-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": "47",
+      "price": 141.86,
+      "plain": "SELL 47 NVDA at 141.86"
+    },
+    {
+      "at": "2026-12-24T12:40:56-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "4",
+      "price": 485.28,
+      "plain": "SELL 4 AMD at 485.28"
+    },
+    {
+      "at": "2026-12-24T12:40:56-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": "1",
+      "price": 344.59,
+      "plain": "SELL 1 AAPL at 344.59"
     }
   ]
 }

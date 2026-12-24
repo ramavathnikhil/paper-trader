@@ -233,3 +233,4 @@ time_ist,time_et,step,status,detail
 2026-12-24 21:50,2026-12-24 11:20,entry,SKIPPED,3 of 3 trades used; NVDA +0.20, AMD -1.75, AAPL +0.32 open with brackets
 2026-12-24 22:21,2026-12-24 11:51,entry,SKIPPED,3 of 3 trades used; NVDA -26.36, AMD -11.38, AAPL +0.17 open with brackets
 2026-12-24 22:51,2026-12-24 12:21,entry,SKIPPED,last check; 3 of 3 trades used; NVDA -18.60, AMD -11.64, AAPL +0.58 open with brackets
+2026-12-24 23:11,2026-12-24 12:41,close-out,OK,AMD stopped 485.28 (-16.92) at 11:31 ET; NVDA take-profit canceled, closed 141.86 (-49.15); AAPL take-profit canceled, closed 344.59 (+0.17); account flat; day -65.90

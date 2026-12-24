@@ -1,41 +1,4 @@
 {
-  "cash": 1023.7,
-  "positions": [
-    {
-      "ticker": "NVDA",
-      "shares": 47.0,
-      "lots": [
-        {
-          "id": "NVDA-1",
-          "date": "2026-12-24",
-          "shares": 47.0,
-          "cost": 6716.77
-        }
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "shares": 4.0,
-      "lots": [
-        {
-          "id": "AMD-1",
-          "date": "2026-12-24",
-          "shares": 4.0,
-          "cost": 1958.04
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "AAPL-1",
-          "date": "2026-12-24",
-          "shares": 1.0,
-          "cost": 344.42
-        }
-      ]
-    }
-  ]
+  "cash": 9976.83,
+  "positions": []
 }
