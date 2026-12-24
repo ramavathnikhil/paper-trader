@@ -204,3 +204,4 @@ time_ist,step,status,detail
 2026-12-23 15:05,summary,OK,3 trades 2 wins; net +787.40
 2026-12-24 09:25,setup,OK,no open positions; close-out 15:05 booked; first check 09:40
 2026-12-24 09:41,check,OK,open ADANIENT HDFCLIFE SBILIFE; 3 trades used; next 10:10
+2026-12-24 10:10,check,OK,close SBILIFE stop -378; hold 2 open; next 11:10

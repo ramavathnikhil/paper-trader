@@ -127,4 +127,4 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-24 09:41,HINDALCO,orb 15m,buy,920.05,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER failed breakout: last 919.7 below range high 920.0
 2026-12-24 09:41,KOTAKBANK,orb 15m,buy,515.3,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER failed breakout: last 513.5 below range high 514.6
 2026-12-24 09:41,HDFCLIFE,orb 15m,buy,592.4,9:40 AM,592.05,09:41,586.85,603.5,15:00,126,,,,,59.35,,,15.6,43.1,0.073,-0.012,38,-0.125,skip,open,auto paper
-2026-12-24 09:41,SBILIFE,orb 15m,buy,1752.4,9:40 AM,1752.20,09:41,1744.2,1768.8,15:00,42,,,,,42.32,,,32.2,63.3,0.034,-0.089,34,-0.049,skip,open,auto paper
+2026-12-24 09:41,SBILIFE,orb 15m,buy,1752.4,9:40 AM,1752.20,09:41,1744.2,1768.8,15:00,42,1744.20,09:45,stop,-336.00,42.32,-378.32,-0.378,32.2,63.3,0.034,-0.089,34,-0.049,skip,closed,auto paper
