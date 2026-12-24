@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T04:10:47Z",
+  "as_of": "2026-12-24T04:11:12Z",
   "currency": "INR",
   "source": "yahoo",
   "note": "Yahoo quotes are free and delayed; kite prices came from the Zerodha Kite MCP. For alerts and sizing checks: the exchange price is the one that fills. detail.fetched is when each price was read.",
@@ -7,11 +7,11 @@
     "EICHERMOT": 8388.0,
     "COALINDIA": 385.3,
     "BSE": 4100.5,
-    "KOTAKBANK": 521.25,
+    "KOTAKBANK": 513.5,
     "ONGC": 225.9,
     "HINDUNILVR": 2157.4,
     "AXISBANK": 1404.1,
-    "HINDALCO": 915.0,
+    "HINDALCO": 919.7,
     "ADANIPORTS": 1899.0,
     "LT": 4112.2,
     "TRENT": 3236.0,
@@ -24,7 +24,7 @@
     "GRASIM": 3156.9,
     "JSWSTEEL": 1303.3,
     "BAJFINANCE": 1102.0,
-    "HDFCLIFE": 599.0,
+    "HDFCLIFE": 592.05,
     "ICICIBANK": 1667.8,
     "INFY": 1106.0,
     "SBIN": 1080.0,
@@ -41,7 +41,9 @@
     "SUNPHARMA": 2088.5,
     "ASIANPAINT": 2551.0,
     "TITAN": 4789.9,
-    "DRREDDY": 1335.5
+    "DRREDDY": 1335.5,
+    "ADANIENT": 2305.0,
+    "SBILIFE": 1752.2
   },
   "detail": {
     "EICHERMOT": {
@@ -67,10 +69,10 @@
     },
     "KOTAKBANK": {
       "exchange": "NSE",
-      "prev_close": 517.0,
-      "time": "2026-12-17T04:10:53Z",
+      "prev_close": 510.6,
+      "time": "2026-12-24T04:11:00Z",
       "source": "yahoo",
-      "fetched": "2026-12-17T04:10:59Z"
+      "fetched": "2026-12-24T04:11:04Z"
     },
     "ONGC": {
       "exchange": "NSE",
@@ -95,10 +97,10 @@
     },
     "HINDALCO": {
       "exchange": "NSE",
-      "prev_close": 910.3,
-      "time": "2026-12-02T05:57:56Z",
+      "prev_close": 917.75,
+      "time": "2026-12-24T04:10:54Z",
       "source": "yahoo",
-      "fetched": "2026-12-02T05:57:59Z"
+      "fetched": "2026-12-24T04:11:01Z"
     },
     "ADANIPORTS": {
       "exchange": "NSE",
@@ -186,10 +188,10 @@
     },
     "HDFCLIFE": {
       "exchange": "NSE",
-      "prev_close": 596.7,
-      "time": "2026-12-21T05:43:55Z",
+      "prev_close": 587.3,
+      "time": "2026-12-24T04:11:07Z",
       "source": "yahoo",
-      "fetched": "2026-12-21T05:43:57Z"
+      "fetched": "2026-12-24T04:11:08Z"
     },
     "ICICIBANK": {
       "exchange": "NSE",
@@ -309,6 +311,20 @@
       "time": "2026-12-23T04:10:45Z",
       "source": "yahoo",
       "fetched": "2026-12-23T04:10:47Z"
+    },
+    "ADANIENT": {
+      "exchange": "NSE",
+      "prev_close": 2260.0,
+      "time": "2026-12-24T04:10:56Z",
+      "source": "yahoo",
+      "fetched": "2026-12-24T04:10:57Z"
+    },
+    "SBILIFE": {
+      "exchange": "NSE",
+      "prev_close": 1743.9,
+      "time": "2026-12-24T04:11:10Z",
+      "source": "yahoo",
+      "fetched": "2026-12-24T04:11:12Z"
     }
   }
 }

@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-23",
-  "now_ist": "2026-12-23 09:40",
+  "date": "2026-12-24",
+  "now_ist": "2026-12-24 09:41",
   "paper": true,
   "currency": "INR",
   "results": [
     {
       "index": 1,
-      "symbol": "DRREDDY",
+      "symbol": "SBILIFE",
       "exchange": "NSE",
       "side": "buy",
       "product": "MIS",
       "kind": "entry",
-      "amount": "44 shares",
-      "value_inr": 58762.0,
-      "entry_ref": 1335.5,
+      "amount": "42 shares",
+      "value_inr": 73600.8,
+      "entry_ref": 1752.4,
       "entry_ref_from": "plan",
-      "stop": 1314.3,
-      "target": 1371.6,
-      "risk_per_share": 21.2,
-      "charges": 61.72,
-      "max_loss": 994.52,
-      "reward_risk": 1.7,
+      "stop": 1744.2,
+      "target": 1768.8,
+      "risk_per_share": 8.2,
+      "charges": 73.04,
+      "max_loss": 417.44,
+      "reward_risk": 2.0,
       "upper_circuit": null,
       "lower_circuit": null,
       "series": "EQ",
@@ -29,13 +29,13 @@
       "session_close": "15:15",
       "price_source": "plan",
       "circuit_source": null,
-      "fingerprint": "1fc48c3fbbcc1159",
+      "fingerprint": "1dcaf561c7ccf974",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 1335.50 (the plan's entry), stop 1314.30, target 1371.60: risk 21.20 a share",
-        "max loss ₹994.52 incl. ₹61.72 charges (limit ₹1,000), reward:risk 1.70 (min 1)",
+        "entry 1752.40 (the plan's entry), stop 1744.20, target 1768.80: risk 8.20 a share",
+        "max loss ₹417.44 incl. ₹73.04 charges (limit ₹1,000), reward:risk 2.00 (min 1)",
         "today before this: 0 of 3 trades, ₹0 of ₹3,000 daily loss"
       ]
     }
@@ -43,13 +43,13 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 41238.0,
+  "cash_after": 26399.2,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
     "loss_at_risk": 0.0
   },
-  "prices_as_of": "2026-12-23T04:10:47Z",
-  "checked_at": "2026-12-23T04:10:48Z",
+  "prices_as_of": "2026-12-24T04:11:12Z",
+  "checked_at": "2026-12-24T04:11:13Z",
   "orders_file": "trader-in/orders.json"
 }

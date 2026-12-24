@@ -121,3 +121,10 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-23 09:40,AXISBANK,orb 15m,buy,1405.2,9:40 AM,1404.10,09:40,1396.4,1422.8,15:00,53,1401.90,15:05,flat-by 15:00,-116.60,48.39,-164.99,-0.165,27.2,48.2,0.188,0.084,34,0.051,take,closed,auto paper
 2026-12-23 09:40,CIPLA,orb 15m,buy,1536.0,9:40 AM,1536.50,09:40,1522.7,1562.6,15:00,48,1553.00,15:05,flat-by 15:00,792.00,56.19,735.81,0.736,15.0,36.1,0.147,0.059,34,-0.079,skip,closed,auto paper
 2026-12-23 09:40,DRREDDY,orb 15m,buy,1333.4,9:40 AM,1335.50,09:40,1314.3,1371.6,15:00,44,1341.80,15:05,flat-by 15:00,277.20,60.62,216.58,0.217,1.2,18.1,0.014,-0.058,38,-0.062,skip,closed,auto paper
+2026-12-24 09:40,ADANIPORTS,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1819.00 below level 1824.40
+2026-12-24 09:40,NTPC,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 319.80 below level 321.05
+2026-12-24 09:41,ADANIENT,orb 15m,buy,2319.8,9:35 AM,2305.00,09:41,2275.3,2408.8,15:00,21,,,,,51.66,,,0.4,25.4,-0.188,-0.243,29,-0.122,skip,open,auto paper
+2026-12-24 09:41,HINDALCO,orb 15m,buy,920.05,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER failed breakout: last 919.7 below range high 920.0
+2026-12-24 09:41,KOTAKBANK,orb 15m,buy,515.3,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER failed breakout: last 513.5 below range high 514.6
+2026-12-24 09:41,HDFCLIFE,orb 15m,buy,592.4,9:40 AM,592.05,09:41,586.85,603.5,15:00,126,,,,,59.35,,,15.6,43.1,0.073,-0.012,38,-0.125,skip,open,auto paper
+2026-12-24 09:41,SBILIFE,orb 15m,buy,1752.4,9:40 AM,1752.20,09:41,1744.2,1768.8,15:00,42,,,,,42.32,,,32.2,63.3,0.034,-0.089,34,-0.049,skip,open,auto paper
