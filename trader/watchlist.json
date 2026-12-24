@@ -1,85 +1,37 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-23T17:50:41Z",
-  "mode": "orb",
-  "as_of": "2026-12-23 12:50 ET",
+  "created_at": "2026-12-24T13:15:59Z",
+  "mode": "daily",
+  "as_of": "2026-12-23 close",
   "universe": 8,
   "scanned": 8,
   "failed": 0,
-  "unconfirmed": 0,
   "source": "yahoo",
-  "or_minutes": 15,
-  "interval": "5m",
   "filters": {
     "min_price": 5.0,
-    "min_volume": 0
+    "min_volume": 1000000
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "AMD",
-      "setups": [
-        "orb"
-      ],
-      "price": 479.16,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 479.13,
-      "or_low": 467.4,
-      "pct_over": 0.01
-    },
-    {
-      "symbol": "QQQ",
-      "setups": [
-        "orb"
-      ],
-      "price": 673.06,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 672.95,
-      "or_low": 666.4,
-      "pct_over": 0.02
-    },
-    {
-      "symbol": "TSLA",
-      "setups": [
-        "orb"
-      ],
-      "price": 392.7,
-      "at": "11:35 AM",
-      "bar_start": "11:30",
-      "bar_index": 24,
-      "or_high": 391.89,
-      "or_low": 386.18,
-      "pct_over": 0.21
-    },
-    {
       "symbol": "NVDA",
       "setups": [
-        "orb"
+        "reclaim_ma20"
       ],
-      "price": 136.58,
-      "at": "12:30 PM",
-      "bar_start": "12:25",
-      "bar_index": 35,
-      "or_high": 136.58,
-      "or_low": 133.61,
-      "pct_over": 0.0
+      "price": 140.81,
+      "close_date": "2026-12-23",
+      "rsi": 46.7,
+      "volume": 196558036
     },
     {
-      "symbol": "SPY",
+      "symbol": "MSFT",
       "setups": [
-        "orb"
+        "reclaim_ma20"
       ],
-      "price": 731.68,
-      "at": "12:45 PM",
-      "bar_start": "12:40",
-      "bar_index": 38,
-      "or_high": 731.57,
-      "or_low": 726.94,
-      "pct_over": 0.02
+      "price": 460.21,
+      "close_date": "2026-12-23",
+      "rsi": 46.9,
+      "volume": 12419035
     }
   ]
 }
