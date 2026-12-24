@@ -206,3 +206,4 @@ time_ist,step,status,detail
 2026-12-24 09:41,check,OK,open ADANIENT HDFCLIFE SBILIFE; 3 trades used; next 10:10
 2026-12-24 10:10,check,OK,close SBILIFE stop -378; hold 2 open; next 11:10
 2026-12-24 10:40,check,OK,hold 2 open -1128; next 11:10
+2026-12-24 11:10,check,OK,close ADANIENT HDFCLIFE stop; 0 open; net -1768; next 11:40
