@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SPY",
+  "symbol": "AMD",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "status": "triggered",
-  "time": "12:45 PM",
-  "bar_start": "12:40",
-  "bar_index": 38,
-  "price": 731.68,
-  "level": 731.57,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 489.07,
+  "level": 489.0,
   "interval": "5m",
   "opening_range": {
-    "high": 731.57,
-    "low": 726.94,
+    "high": 489.0,
+    "low": 481.76,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T17:50:50Z",
-  "reason": "the 12:40 bar closed above the range high"
+  "checked_at": "2026-12-24T14:50:57Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

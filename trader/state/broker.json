@@ -819,6 +819,26 @@
       "qty": "2",
       "price": 675.92,
       "plain": "SELL 2 QQQ at 675.92"
+    },
+    {
+      "at": "2026-12-24T09:50:57-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": "47",
+      "price": 142.91,
+      "plain": "BUY 47 NVDA at 142.91"
+    },
+    {
+      "at": "2026-12-24T09:51:16-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "4",
+      "price": 489.51,
+      "plain": "BUY 4 AMD at 489.51"
     }
   ]
 }
