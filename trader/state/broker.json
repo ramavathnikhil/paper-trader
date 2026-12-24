@@ -839,6 +839,16 @@
       "qty": "4",
       "price": 489.51,
       "plain": "BUY 4 AMD at 489.51"
+    },
+    {
+      "at": "2026-12-24T10:20:57-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": "1",
+      "price": 344.42,
+      "plain": "BUY 1 AAPL at 344.42"
     }
   ]
 }

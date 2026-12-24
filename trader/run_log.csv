@@ -228,3 +228,4 @@ time_ist,time_et,step,status,detail
 2026-12-24 02:31,2026-12-23 16:01,summary,OK,3 trades; 2 wins; +4.08 USD (+0.04%); account flat (equity 100039.28 matches broker); usdinr 92.10 (last known, web lookup gave no rate); take trades 0, skip trades 3 (+4.08); usage report skipped (not Friday)
 2026-12-24 18:50,2026-12-24 08:20,setup,OK,daily scan hits NVDA MSFT (in core); movers feed stale (Dec 23 session, only TMKR >= $5, skipped); tonight list = core; EARLY CLOSE 13:00 ET: 6 entry checks 9:50-12:20, close-out 12:40, summary 13:05 ET; 8 runs booked via send_later
 2026-12-24 20:22,2026-12-24 09:52,entry,OK,trade NVDA 47 sh fill 142.91 stop 141.12 target 147.39; trade AMD 4 sh fill 489.51 stop 485.38 target 496.45 (cash-capped); 2 of 3 trades used
+2026-12-24 20:52,2026-12-24 10:22,entry,OK,trade AAPL 1 sh fill 344.42 stop 343.21 target 345.25 (cash-capped); QQQ and SPY breakouts no cash (0 shares); 3 of 3 trades used; NVDA -18 and AMD -5 open with brackets

@@ -1,5 +1,5 @@
 {
-  "cash": 1368.12,
+  "cash": 1023.7,
   "positions": [
     {
       "ticker": "NVDA",
@@ -22,6 +22,18 @@
           "date": "2026-12-24",
           "shares": 4.0,
           "cost": 1958.04
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "shares": 1.0,
+      "lots": [
+        {
+          "id": "AAPL-1",
+          "date": "2026-12-24",
+          "shares": 1.0,
+          "cost": 344.42
         }
       ]
     }
