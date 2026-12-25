@@ -216,3 +216,4 @@ time_ist,step,status,detail
 2026-12-24 14:40,check,OK,0 open; last check; close-out 15:05 booked
 2026-12-24 15:05,closeout,OK,0 open
 2026-12-24 15:05,summary,OK,3 trades 0 wins; net -1768.23
+2026-12-25 09:25,guard,SKIPPED,NSE holiday: Christmas
