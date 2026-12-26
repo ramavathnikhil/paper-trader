@@ -41,3 +41,28 @@ Bar for a candidate: at least 8 trades AND stop-out rate ≥ 65% or avg R ≤ �
 - **ETF (QQQ/SPY):** n = 7, 57% stopped; +0.51R only because of one +5.22R SPY trade (−0.27R without it).
 - **Tight stops (< 0.5%):** n = 6, 67% stopped; −0.55R without the same SPY trade.
 - **Time Machine "take":** n = 1 (+5.22R). Cannot be judged.
+
+## 2026-12-26 — weekly update (44 trades, 11-30 → 12-24; all trades: 45% stop-out, +0.37R, −$22.90; without the two tiny-stop outliers −0.11R)
+
+### Candidate 1 (update): no new entries before 10:00 ET — back over the bar
+- **Evidence now:** n = 18 (2 more this week: NVDA and AMD 12-24, −$66.07 together); stop-out **61%**, win 28%, avg **−0.34R** (bar: ≤ −0.3R), total **−$323.62**.
+  Entries after 10:00 ET: n = 26, stop-out 35%, avg +0.87R (+0.07R without the outliers), **+$300.72**.
+- **Proposed rule (unchanged):** `no_entries_before` 09:45 → **10:00**; the 9:50 check only records signals, the 10:20 check may take them if price is still above the breakout level and the risk and R:R checks pass at the live price.
+- **What the last trades would have looked like:** remove the 18 → since 11-30 **+$300.72 instead of −$22.90**; this week **+$1.71 instead of −$64.36** (avoids NVDA −49.15, AMD −16.92 on 12-24).
+- **Caution:** later re-entries of the same names were not simulated. Best tested as a 2-week trial.
+
+### Process fix (repeat — now 3 cases): re-check reward:risk at the live price before placing
+- TSLA 12-10 R:R 0.999, AAPL 12-18 0.86 (31 min late), **AAPL 12-24 0.69** (21 min late, 1 share). Rule: if (target − last price) / (last price − stop) < min_reward_risk, skip. Cost on past trades: AAPL 12-18 +$27.20 and AAPL 12-24 +$0.17 would be skipped.
+
+### Not candidates (looked at, did not qualify)
+- **Tight stops (< 0.5%):** n = 12 tagged, 58% stopped, +1.45R; only without the two outliers does it reach −0.38R. In dollars it is +$1.93 — removing them changes almost nothing. Watching.
+- **Low volume breakout:** n = 10, 50% stopped, +1.30R (−0.32R without the QQQ outlier), −$40.44. Borderline only after removing an outlier. Watching.
+- **fast-reversal / never-moved:** clearly bad, but they describe what happened after entry, so they can't be used as entry rules.
+- **weak-market:** hindsight (rejected 12-19).
+
+## Watching (fewer than 8 trades)
+- **Gap-down stock bought on a bounce:** n = 4, 75% stopped, −0.95R, −$124.32 (all 4 since 12-22). Possible rule: skip a long when the stock opened ≥ 1% below the prior close. Needs 4+ more trades.
+- **Stop slippage on thin names:** n = 3, all stopped, −1.26R.
+- **Stale movers / TM n/a:** n = 5–6, about −0.5 to −0.6R. No mover traded since 12-17.
+- **Half days:** n = 3, −0.49R (one day only).
+- **Time Machine "take":** n = 2 (+5.22R, +0.14R). Cannot be judged.
