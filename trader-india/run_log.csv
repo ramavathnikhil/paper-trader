@@ -220,3 +220,4 @@ time_ist,step,status,detail
 2026-12-25 11:25,guard,SKIPPED,NSE holiday: Christmas
 2026-12-28 09:25,setup,OK,no open positions; close-out 15:05 booked; first check 09:40
 2026-12-28 09:41,check,OK,open DRREDDY; 4 skipped failed breakout; next 10:10
+2026-12-28 10:11,check,OK,open BAJAJFINSV ITC; 3 trades used; hold 3 open; next 11:10
