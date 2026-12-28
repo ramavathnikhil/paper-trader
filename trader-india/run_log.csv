@@ -225,3 +225,4 @@ time_ist,step,status,detail
 2026-12-28 11:10,check,OK,hold 3 open +395; next 11:40
 2026-12-28 11:25,guard,SKIPPED,already running; last line 11:10
 2026-12-28 11:40,check,OK,close ITC stop -266; hold 2 open +230; next 12:10
+2026-12-28 12:10,check,OK,hold 2 open -125; no entries; next 12:40
