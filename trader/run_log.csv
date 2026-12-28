@@ -238,3 +238,4 @@ time_ist,time_et,step,status,detail
 2026-12-28 18:50,2026-12-28 08:20,setup,OK,daily scan 4 hits (SPY QQQ AAPL META); movers stale (Dec 24 data), only XIFR >= $5; 14 send_later booked
 2026-12-28 20:21,2026-12-28 09:51,entry,SKIPPED,no opening-range breakout yet; 0 trades; account flat
 2026-12-28 20:52,2026-12-28 10:22,entry,OK,trade NVDA 53 sh bracket 138.62/142.13; 1 of 3 trades used
+2026-12-28 21:22,2026-12-28 10:52,entry,OK,trade META 10 sh bracket 725.46/740.49; NVDA open (-35); 2 of 3 trades used

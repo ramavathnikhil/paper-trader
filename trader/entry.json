@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NVDA",
+  "symbol": "META",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-28",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 139.79,
-  "level": 139.42,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 730.47,
+  "level": 728.92,
   "interval": "5m",
   "opening_range": {
-    "high": 139.42,
-    "low": 137.83,
+    "high": 728.92,
+    "low": 722.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-28T15:20:50Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-28T15:50:54Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
