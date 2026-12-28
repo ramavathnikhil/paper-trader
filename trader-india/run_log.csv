@@ -231,3 +231,5 @@ time_ist,step,status,detail
 2026-12-28 13:40,check,OK,hold 2 open +132; no entries; next 14:10
 2026-12-28 14:10,check,OK,hold 2 open +243; no entries; next 14:40
 2026-12-28 14:40,check,OK,hold 2 open +177; last check; close-out 15:05 booked
+2026-12-28 15:05,closeout,OK,close DRREDDY BAJAJFINSV flat-by; 0 open
+2026-12-28 15:05,summary,OK,3 trades 1 win; net -200.64

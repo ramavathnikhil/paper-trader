@@ -132,6 +132,6 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-28 09:41,KOTAKBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 509.90 below level 510.15
 2026-12-28 09:41,MAXHEALTH,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1095.80 below level 1100.50
 2026-12-28 09:41,SUNPHARMA,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2138.40 below level 2143.40
-2026-12-28 09:41,DRREDDY,orb 15m,buy,1357.0,9:35 AM,1353.00,09:41,1331.8,1407.4,15:00,37,,,,,53.24,,,0.2,9.3,0.018,-0.039,38,-0.06,skip,open,auto paper
-2026-12-28 10:11,BAJAJFINSV,orb 15m,buy,1814.4,9:45 AM,1814.70,10:11,1807.1,1829.0,15:00,41,,,,,40.45,,,32.9,64.7,0.024,-0.111,34,0.124,take,open,auto paper
+2026-12-28 09:41,DRREDDY,orb 15m,buy,1357.0,9:35 AM,1353.00,09:41,1331.8,1407.4,15:00,37,1353.30,15:05,flat-by 15:00,11.10,53.24,-42.14,-0.042,0.2,9.3,0.018,-0.039,38,-0.06,skip,closed,auto paper
+2026-12-28 10:11,BAJAJFINSV,orb 15m,buy,1814.4,9:45 AM,1814.70,10:11,1807.1,1829.0,15:00,41,1818.30,15:05,flat-by 15:00,147.60,40.45,107.15,0.107,32.9,64.7,0.024,-0.111,34,0.124,take,closed,auto paper
 2026-12-28 10:11,ITC,orb 15m,buy,296.7,9:50 AM,296.55,10:11,295.65,298.8,15:00,252,295.65,11:15,stop,-226.80,38.85,-265.65,-0.266,32.2,66.1,-0.01,-0.157,31,-0.094,skip,closed,auto paper
