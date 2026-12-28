@@ -128,3 +128,8 @@ date_ist,ticker,setup,side,signal_entry,signal_time,my_fill,fill_time,stop,targe
 2026-12-24 09:41,KOTAKBANK,orb 15m,buy,515.3,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,NOORDER failed breakout: last 513.5 below range high 514.6
 2026-12-24 09:41,HDFCLIFE,orb 15m,buy,592.4,9:40 AM,592.05,09:41,586.85,603.5,15:00,126,586.85,10:55,stop,-655.20,59.35,-714.55,-0.715,15.6,43.1,0.073,-0.012,38,-0.125,skip,closed,auto paper
 2026-12-24 09:41,SBILIFE,orb 15m,buy,1752.4,9:40 AM,1752.20,09:41,1744.2,1768.8,15:00,42,1744.20,09:45,stop,-336.00,42.32,-378.32,-0.378,32.2,63.3,0.034,-0.089,34,-0.049,skip,closed,auto paper
+2026-12-28 09:41,GRASIM,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 3097.50 below level 3104.00
+2026-12-28 09:41,KOTAKBANK,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 509.90 below level 510.15
+2026-12-28 09:41,MAXHEALTH,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 1095.80 below level 1100.50
+2026-12-28 09:41,SUNPHARMA,orb 15m,buy,,,,,,,,0,,,not placed,,,,,,,,,,,,skipped,failed breakout: last 2138.40 below level 2143.40
+2026-12-28 09:41,DRREDDY,orb 15m,buy,1357.0,9:35 AM,1353.00,09:41,1331.8,1407.4,15:00,37,,,,,53.24,,,0.2,9.3,0.018,-0.039,38,-0.06,skip,open,auto paper
