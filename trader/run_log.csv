@@ -237,3 +237,4 @@ time_ist,time_et,step,status,detail
 2026-12-24 23:36,2026-12-24 13:06,summary,OK,3 trades; 1 win; -65.90 USD (-0.66%); account flat (equity 99973.04 matches broker); usdinr 92.10 (last known); take trades 1 (+0.17), skip trades 2 (-66.07); usage report skipped (not Friday)
 2026-12-28 18:50,2026-12-28 08:20,setup,OK,daily scan 4 hits (SPY QQQ AAPL META); movers stale (Dec 24 data), only XIFR >= $5; 14 send_later booked
 2026-12-28 20:21,2026-12-28 09:51,entry,SKIPPED,no opening-range breakout yet; 0 trades; account flat
+2026-12-28 20:52,2026-12-28 10:22,entry,OK,trade NVDA 53 sh bracket 138.62/142.13; 1 of 3 trades used

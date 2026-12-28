@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-28T14:50:39Z",
+  "created_at": "2026-12-28T15:20:39Z",
   "mode": "orb",
-  "as_of": "2026-12-28 09:50 ET",
+  "as_of": "2026-12-28 10:20 ET",
   "universe": 9,
   "scanned": 9,
   "failed": 0,
@@ -15,5 +15,58 @@
     "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
-  "hits": []
+  "hits": [
+    {
+      "symbol": "META",
+      "setups": [
+        "orb"
+      ],
+      "price": 730.47,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 728.92,
+      "or_low": 722.0,
+      "pct_over": 0.21
+    },
+    {
+      "symbol": "NVDA",
+      "setups": [
+        "orb"
+      ],
+      "price": 139.79,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 139.42,
+      "or_low": 137.83,
+      "pct_over": 0.27
+    },
+    {
+      "symbol": "QQQ",
+      "setups": [
+        "orb"
+      ],
+      "price": 677.01,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 676.44,
+      "or_low": 672.19,
+      "pct_over": 0.08
+    },
+    {
+      "symbol": "SPY",
+      "setups": [
+        "orb"
+      ],
+      "price": 737.53,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 737.34,
+      "or_low": 734.78,
+      "pct_over": 0.03
+    }
+  ]
 }
