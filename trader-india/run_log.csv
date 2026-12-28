@@ -228,3 +228,4 @@ time_ist,step,status,detail
 2026-12-28 12:10,check,OK,hold 2 open -125; no entries; next 12:40
 2026-12-28 12:40,check,OK,hold 2 open +110; no entries; next 13:10
 2026-12-28 13:10,check,OK,hold 2 open +115; no entries; next 13:40
+2026-12-28 13:40,check,OK,hold 2 open +132; no entries; next 14:10
