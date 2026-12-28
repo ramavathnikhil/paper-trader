@@ -249,3 +249,4 @@ time_ist,time_et,step,status,detail
 2026-12-29 01:21,2026-12-28 14:51,entry,SKIPPED,3 of 3 trades used; NVDA +70.24 open with brackets (target 142.13); day realised -19.20
 2026-12-29 01:51,2026-12-28 15:21,entry,SKIPPED,last check; 3 of 3 trades used; NVDA target hit 142.13 (+99.92) at 15:11 ET; account flat; day realised +80.72
 2026-12-29 02:21,2026-12-28 15:51,close-out,OK,nothing to close; no open positions or orders; account flat; day realised +80.72
+2026-12-29 02:31,2026-12-28 16:01,summary,OK,3 trades; 1 win; +80.72 USD (+0.81% of 10k); account flat (equity 100053.56 matches broker); usdinr 92.10 (last known); take trades 0, skip trades 3 (+80.72); usage report skipped (not Friday)
