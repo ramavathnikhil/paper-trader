@@ -240,3 +240,4 @@ time_ist,time_et,step,status,detail
 2026-12-28 20:52,2026-12-28 10:22,entry,OK,trade NVDA 53 sh bracket 138.62/142.13; 1 of 3 trades used
 2026-12-28 21:22,2026-12-28 10:52,entry,OK,trade META 10 sh bracket 725.46/740.49; NVDA open (-35); 2 of 3 trades used
 2026-12-28 21:52,2026-12-28 11:22,entry,OK,trade QQQ 11 sh bracket 674.31/682.41; META stopped 725.31 (-17.40); NVDA open (-26); 3 of 3 trades used - stop chaining entries
+2026-12-28 22:21,2026-12-28 11:51,entry,SKIPPED,3 of 3 trades used; QQQ stopped 674.37 (-1.80) at 11:23 ET; META -17.40; NVDA +27.90 open with brackets; day realised -19.20
