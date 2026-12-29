@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "QQQ",
+  "symbol": "META",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "triggered",
   "time": "10:15 AM",
   "bar_start": "10:10",
   "bar_index": 8,
-  "price": 677.01,
-  "level": 676.44,
+  "price": 727.52,
+  "level": 727.42,
   "interval": "5m",
   "opening_range": {
-    "high": 676.44,
-    "low": 672.19,
+    "high": 727.42,
+    "low": 722.96,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-28T16:20:54Z",
+  "checked_at": "2026-12-29T15:20:38Z",
   "reason": "the 10:10 bar closed above the range high"
 }
