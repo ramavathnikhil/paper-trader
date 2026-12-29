@@ -251,3 +251,4 @@ time_ist,time_et,step,status,detail
 2026-12-29 02:21,2026-12-28 15:51,close-out,OK,nothing to close; no open positions or orders; account flat; day realised +80.72
 2026-12-29 02:31,2026-12-28 16:01,summary,OK,3 trades; 1 win; +80.72 USD (+0.81% of 10k); account flat (equity 100053.56 matches broker); usdinr 92.10 (last known); take trades 0, skip trades 3 (+80.72); usage report skipped (not Friday)
 2026-12-29 18:50,2026-12-29 08:20,setup,OK,scan 1 hit META; movers 1 gainer >=$5 (BIII.U); paper acct equity 100053.09
+2026-12-29 18:57,2026-12-29 08:27,setup,OK,booked 12 entry checks 09:50-15:20 ET + close-out 15:50 + summary 16:00 via send_later
