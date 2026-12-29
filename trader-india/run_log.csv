@@ -237,3 +237,4 @@ time_ist,step,status,detail
 2026-12-29 09:41,check,OK,open ADANIENT APOLLOHOSP BHARTIARTL; skip ADANIPORTS ITC; 3 trades used; next 10:10
 2026-12-29 10:10,check,OK,hold 3 open +60; no entries; next 11:10
 2026-12-29 10:41,check,OK,close ADANIENT stop -433; hold 2 open +361; next 11:10
+2026-12-29 11:10,check,OK,hold 2 open -51; realised -433; next 11:40
