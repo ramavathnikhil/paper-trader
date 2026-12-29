@@ -254,3 +254,4 @@ time_ist,time_et,step,status,detail
 2026-12-29 18:57,2026-12-29 08:27,setup,OK,booked 12 entry checks 09:50-15:20 ET + close-out 15:50 + summary 16:00 via send_later
 2026-12-29 20:21,2026-12-29 09:51,entry,OK,no breakout above opening range; 0 of 3 trades used; no positions or open orders (BIII.U no chart data)
 2026-12-29 20:51,2026-12-29 10:21,entry,OK,trade META 10 sh @727.44 stop 725.19 target 732.18; 1 of 3 trades used
+2026-12-29 21:21,2026-12-29 10:51,entry,SKIPPED,no new breakout (META already traded); 1 of 3 trades used; META open 726.60 (-8.38) brackets in place
