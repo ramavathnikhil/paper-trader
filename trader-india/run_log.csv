@@ -241,3 +241,5 @@ time_ist,step,status,detail
 2026-12-29 11:40,check,OK,close BHARTIARTL stop -340; hold 1 open +52; realised -773; next 12:10
 2026-12-29 12:10,check,OK,hold 1 open -80; realised -773; next 12:40
 2026-12-29 12:40,check,OK,close APOLLOHOSP stop -191; 0 open; realised -964; no more checks needed, close-out 15:05 booked
+2026-12-29 15:05,closeout,OK,0 open
+2026-12-29 15:05,summary,OK,3 trades 0 win; net -963.69
