@@ -244,3 +244,4 @@ time_ist,step,status,detail
 2026-12-29 15:05,closeout,OK,0 open
 2026-12-29 15:05,summary,OK,3 trades 0 win; net -963.69
 2026-12-30 09:25,setup,OK,no open positions; close-out 15:05 booked; first check 09:40
+2026-12-30 09:41,check,OK,open APOLLOHOSP BAJFINANCE CIPLA; skip BSE SBIN BHARTIARTL; 3 trades used; next 10:10
