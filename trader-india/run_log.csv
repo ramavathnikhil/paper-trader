@@ -248,3 +248,4 @@ time_ist,step,status,detail
 2026-12-30 10:10,check,OK,close CIPLA stop -609; hold 2 open +256; realised -609; next 10:40
 2026-12-30 10:40,check,OK,hold 2 open -715; realised -609; next 11:10
 2026-12-30 11:10,check,OK,hold 2 open -1179; realised -609; next 11:40
+2026-12-30 11:40,check,OK,close APOLLOHOSP stop -441; close BAJFINANCE stop -984; 0 open; realised -2034; no more checks needed, close-out 15:05 booked
