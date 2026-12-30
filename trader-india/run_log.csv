@@ -243,3 +243,4 @@ time_ist,step,status,detail
 2026-12-29 12:40,check,OK,close APOLLOHOSP stop -191; 0 open; realised -964; no more checks needed, close-out 15:05 booked
 2026-12-29 15:05,closeout,OK,0 open
 2026-12-29 15:05,summary,OK,3 trades 0 win; net -963.69
+2026-12-30 09:25,setup,OK,no open positions; close-out 15:05 booked; first check 09:40
